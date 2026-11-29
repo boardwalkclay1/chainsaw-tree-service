@@ -1,7 +1,7 @@
-const API = "https://api.chainsawclay.com";
+const API = "/api";
 
 /* ==========================================
-   CHAINSAW CLAY MAIN SCRIPT
+   VIDEO
 ========================================== */
 
 function initVideo() {
@@ -67,7 +67,7 @@ function initVideo() {
         "show-controls"
       );
 
-    }, 2500);
+    },2500);
 
   }
 
@@ -87,25 +87,25 @@ function initVideo() {
       "click",
       async () => {
 
-        if (video.paused) {
+        try {
 
-          try {
+          if (video.paused) {
 
             await video.play();
 
-          } catch (err) {
+          } else {
 
-            console.error(err);
+            video.pause();
 
           }
 
-        } else {
+          updateButtons();
 
-          video.pause();
+        } catch(error) {
+
+          console.error(error);
 
         }
-
-        updateButtons();
 
       }
     );
@@ -175,9 +175,7 @@ function initVideo() {
 function initScroll() {
 
   document
-  .querySelectorAll(
-    "[data-scroll]"
-  )
+  .querySelectorAll("[data-scroll]")
   .forEach(link => {
 
     link.addEventListener(
@@ -245,15 +243,19 @@ function initEstimateForm() {
           }
         );
 
+        const result =
+        await response.text();
+
+        console.log(
+          "Estimate Response:",
+          result
+        );
+
         if (!response.ok) {
 
-          const error =
-          await response.text();
-
-          console.error(error);
-
           throw new Error(
-            `Estimate failed (${response.status})`
+            result ||
+            `HTTP ${response.status}`
           );
 
         }
@@ -266,17 +268,22 @@ function initEstimateForm() {
 
       } catch(error) {
 
-        console.error(error);
-
-        alert(
-          "Estimate request failed."
+        console.error(
+          "Estimate Error:",
+          error
         );
 
-      }
+        alert(
+          `Estimate Error: ${error.message}`
+        );
 
-      if (submitBtn) {
+      } finally {
 
-        submitBtn.disabled = false;
+        if (submitBtn) {
+
+          submitBtn.disabled = false;
+
+        }
 
       }
 
@@ -326,15 +333,19 @@ function initReviewForm() {
           }
         );
 
+        const result =
+        await response.text();
+
+        console.log(
+          "Review Response:",
+          result
+        );
+
         if (!response.ok) {
 
-          const error =
-          await response.text();
-
-          console.error(error);
-
           throw new Error(
-            `Review failed (${response.status})`
+            result ||
+            `HTTP ${response.status}`
           );
 
         }
@@ -347,17 +358,22 @@ function initReviewForm() {
 
       } catch(error) {
 
-        console.error(error);
-
-        alert(
-          "Review submission failed."
+        console.error(
+          "Review Error:",
+          error
         );
 
-      }
+        alert(
+          `Review Error: ${error.message}`
+        );
 
-      if (submitBtn) {
+      } finally {
 
-        submitBtn.disabled = false;
+        if (submitBtn) {
+
+          submitBtn.disabled = false;
+
+        }
 
       }
 
@@ -435,7 +451,7 @@ function initContactPopup() {
 }
 
 /* ==========================================
-   MAIN MENU
+   MENU
 ========================================== */
 
 function initMenu() {
@@ -507,17 +523,12 @@ async function loadPricing() {
 
     if (!response.ok) return;
 
-    const html =
-    await response.text();
-
     container.innerHTML =
-    html;
+    await response.text();
 
   } catch(error) {
 
-    console.error(
-      error
-    );
+    console.error(error);
 
   }
 
