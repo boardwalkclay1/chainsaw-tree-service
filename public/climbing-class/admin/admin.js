@@ -1,439 +1,461 @@
-// admin.js
-// Chainsaw Clay Admin — Unified Admin Controller
-// Talks directly to ONE Worker (public + admin routes)
+const API = "/api";
 
-// POINT THIS TO YOUR WORKER
-const API_BASE = 'https://api.chainsawclay.com/api';
+// =====================================================
+// HELPERS
+// =====================================================
 
-// =========================
-// UTIL
-// =========================
+async function getJson(url){
 
-async function apiRequest(path, options = {}) {
-  const res = await fetch(`${API_BASE}${path}`, {
-    headers: { 'Content-Type': 'application/json' },
-    credentials: 'include',
-    ...options,
-    body: options.body ? JSON.stringify(options.body) : undefined,
-  });
+  try{
 
-  const text = await res.text();
-  try {
-    return JSON.parse(text);
-  } catch (e) {
-    console.error('Non‑JSON response:', text);
-    throw new Error(`API error: ${res.status}`);
+    const response =
+    await fetch(url);
+
+    if(!response.ok){
+
+      throw new Error(
+        url
+      );
+
+    }
+
+    return await response.json();
+
   }
+  catch(error){
+
+    console.error(error);
+
+    return [];
+
+  }
+
 }
 
-const qs = (sel) => document.querySelector(sel);
-const qsa = (sel) => Array.from(document.querySelectorAll(sel));
+function setText(
+  id,
+  value
+){
 
-// =========================
-// AUTH
-// =========================
+  const el =
+  document.getElementById(id);
 
-async function loginAdmin(email, password) {
-  return apiRequest('/auth/login', {
-    method: 'POST',
-    body: { email, password },
-  });
+  if(el){
+
+    el.textContent =
+    value;
+
+  }
+
 }
 
-async function getCurrentUser() {
-  return apiRequest('/auth/me', { method: 'GET' });
+// =====================================================
+// DASHBOARD
+// =====================================================
+
+async function loadDashboard(){
+
+  const stats =
+  await getJson(
+    `${API}/dashboard`
+  );
+
+  setText(
+    "estimateCount",
+    stats.estimates || 0
+  );
+
+  setText(
+    "studentCount",
+    stats.enrollments || 0
+  );
+
+  setText(
+    "messageCount",
+    stats.messages || 0
+  );
+
 }
 
-// =========================
-// ADMIN DASHBOARD
-// =========================
-
-async function loadAdminDashboard() {
-  return apiRequest('/admin/dashboard', { method: 'GET' });
-}
-
-// =========================
-// ANALYTICS
-// =========================
-
-async function loadAnalyticsSummary() {
-  return apiRequest('/admin/analytics/summary', { method: 'GET' });
-}
-
-// =========================
-// PAYMENTS
-// =========================
-
-async function listPayments() {
-  return apiRequest('/admin/payments/list', { method: 'GET' });
-}
-
-async function loadPaymentsSummary() {
-  return apiRequest('/admin/payments/summary', { method: 'GET' });
-}
-
-// =========================
-// VIDEO UPLOADS (R2)
-// =========================
-
-async function getVideoUploadUrl(meta) {
-  return apiRequest('/admin/videos/upload-url', {
-    method: 'POST',
-    body: meta,
-  });
-}
-
-async function uploadVideoFile(file, meta) {
-  const { uploadUrl, videoId } = await getVideoUploadUrl(meta);
-
-  const res = await fetch(uploadUrl, {
-    method: 'PUT',
-    body: file,
-  });
-
-  if (!res.ok) throw new Error('Video upload failed');
-
-  return { videoId };
-}
-
-async function listVideos() {
-  return apiRequest('/admin/videos/list', { method: 'GET' });
-}
-
-async function deleteVideo(videoId) {
-  return apiRequest('/admin/videos/delete', {
-    method: 'POST',
-    body: { videoId },
-  });
-}
-
-// =========================
-// LESSONS
-// =========================
-
-async function listLessons() {
-  return apiRequest('/admin/lessons/list', { method: 'GET' });
-}
-
-async function createLesson(data) {
-  return apiRequest('/admin/lessons/create', {
-    method: 'POST',
-    body: data,
-  });
-}
-
-async function updateLesson(id, data) {
-  return apiRequest('/admin/lessons/update', {
-    method: 'POST',
-    body: { id, ...data },
-  });
-}
-
-async function deleteLesson(id) {
-  return apiRequest('/admin/lessons/delete', {
-    method: 'POST',
-    body: { id },
-  });
-}
-
-// =========================
-// RESERVATIONS
-// =========================
-
-async function listReservations() {
-  return apiRequest('/admin/reservations/list', { method: 'GET' });
-}
-
-async function createReservation(data) {
-  return apiRequest('/admin/reservations/create', {
-    method: 'POST',
-    body: data,
-  });
-}
-
-async function updateReservation(id, data) {
-  return apiRequest('/admin/reservations/update', {
-    method: 'POST',
-    body: { id, ...data },
-  });
-}
-
-// =========================
+// =====================================================
 // CLIENTS
-// =========================
+// =====================================================
 
-async function listClients() {
-  return apiRequest('/admin/clients/list', { method: 'GET' });
+async function loadClients(){
+
+  const clients =
+  await getJson(
+    `${API}/estimates`
+  );
+
+  const container =
+  document.getElementById(
+    "clientList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  clients.map(client => `
+
+    <div class="admin-card">
+
+      <h3>
+        ${client.name || ""}
+      </h3>
+
+      <p>
+        ${client.phone || ""}
+      </p>
+
+      <p>
+        ${client.email || ""}
+      </p>
+
+      <p>
+        ${client.address || ""}
+      </p>
+
+      <p>
+        ${client.description || ""}
+      </p>
+
+    </div>
+
+  `).join("");
+
 }
 
-async function createClient(data) {
-  return apiRequest('/admin/clients/create', {
-    method: 'POST',
-    body: data,
-  });
-}
-
-async function updateClient(id, data) {
-  return apiRequest('/admin/clients/update', {
-    method: 'POST',
-    body: { id, ...data },
-  });
-}
-
-async function sendEstimate(data) {
-  return apiRequest('/admin/clients/estimate', {
-    method: 'POST',
-    body: data,
-  });
-}
-
-// =========================
+// =====================================================
 // STUDENTS
-// =========================
+// =====================================================
 
-async function listStudents() {
-  return apiRequest('/admin/students/list', { method: 'GET' });
+async function loadStudents(){
+
+  const students =
+  await getJson(
+    `${API}/enrollments`
+  );
+
+  const container =
+  document.getElementById(
+    "studentList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  students.map(student => `
+
+    <div class="admin-card">
+
+      <h3>
+
+        ${student.name}
+
+      </h3>
+
+      <p>
+
+        ${student.email}
+
+      </p>
+
+      <p>
+
+        ${student.phone}
+
+      </p>
+
+      <p>
+
+        ${student.course}
+
+      </p>
+
+      <p>
+
+        ${student.date}
+
+      </p>
+
+    </div>
+
+  `).join("");
+
 }
 
-async function createStudent(data) {
-  return apiRequest('/admin/students/create', {
-    method: 'POST',
-    body: data,
-  });
+// =====================================================
+// ESTIMATES
+// =====================================================
+
+async function loadEstimates(){
+
+  const estimates =
+  await getJson(
+    `${API}/estimates`
+  );
+
+  const container =
+  document.getElementById(
+    "estimateList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  estimates.map(item => `
+
+    <div class="admin-card">
+
+      <h3>
+
+        ${item.name}
+
+      </h3>
+
+      <p>
+
+        ${item.phone}
+
+      </p>
+
+      <p>
+
+        ${item.email}
+
+      </p>
+
+      <p>
+
+        ${item.address}
+
+      </p>
+
+    </div>
+
+  `).join("");
+
 }
 
-async function updateStudent(id, data) {
-  return apiRequest('/admin/students/update', {
-    method: 'POST',
-    body: { id, ...data },
-  });
+// =====================================================
+// ENROLLMENTS
+// =====================================================
+
+async function loadEnrollments(){
+
+  const enrollments =
+  await getJson(
+    `${API}/enrollments`
+  );
+
+  const container =
+  document.getElementById(
+    "enrollmentList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  enrollments.map(item => `
+
+    <div class="admin-card">
+
+      <h3>
+
+        ${item.name}
+
+      </h3>
+
+      <p>
+
+        ${item.course}
+
+      </p>
+
+      <p>
+
+        ${item.date}
+
+      </p>
+
+    </div>
+
+  `).join("");
+
 }
 
-// =========================
-// CITIES
-// =========================
-
-async function listCities() {
-  return apiRequest('/admin/cities/list', { method: 'GET' });
-}
-
-async function addCity(data) {
-  return apiRequest('/admin/cities/create', {
-    method: 'POST',
-    body: data,
-  });
-}
-
-// =========================
+// =====================================================
 // MESSAGES
-// =========================
+// =====================================================
 
-async function sendMessage(data) {
-  return apiRequest('/admin/messages/send', {
-    method: 'POST',
-    body: data,
-  });
-}
+async function loadMessages(){
 
-async function listMessages() {
-  return apiRequest('/admin/messages/list', { method: 'GET' });
-}
+  const container =
+  document.getElementById(
+    "messageList"
+  );
 
-// =========================
-// UI INITIALIZATION
-// =========================
+  if(!container) return;
 
-async function initAdminDashboard() {
-  try {
-    const user = await getCurrentUser();
-    console.log('Admin logged in:', user.email);
+  container.innerHTML =
 
-    const dashboard = await loadAdminDashboard();
+  `
+  <div class="admin-card">
 
-    renderAnalytics(dashboard.analytics);
-    renderStudents(dashboard.students);
-    renderClients(dashboard.clients);
-    renderLessons(dashboard.lessons);
-    renderReservations(dashboard.reservations);
+    Messaging API
+    Coming Soon
 
-    wireForms();
-  } catch (err) {
-    console.error('Admin init failed:', err);
-  }
-}
-
-// =========================
-// RENDER HELPERS
-// =========================
-
-function renderAnalytics(data) {
-  const el = qs('#admin-analytics');
-  if (!el) return;
-
-  el.innerHTML = `
-    <div class="card"><h3>Views</h3><p>${data.view ?? 0}</p></div>
-    <div class="card"><h3>Logins</h3><p>${data.login ?? 0}</p></div>
-    <div class="card"><h3>Video Plays</h3><p>${data['video-play'] ?? 0}</p></div>
+  </div>
   `;
+
 }
 
-function renderStudents(students) {
-  const el = qs('#admin-students');
-  if (!el) return;
+// =====================================================
+// PAYMENTS
+// =====================================================
 
-  el.innerHTML = students
-    .map(s => `
-      <div class="card">
-        <h4>${s.name}</h4>
-        <p>Email: ${s.email}</p>
-        <p>Level: ${s.level}</p>
-      </div>
-    `)
-    .join('');
+async function loadPayments(){
+
+  const container =
+  document.getElementById(
+    "transactionList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  `
+  <div class="admin-card">
+
+    Payments Module
+    Coming Soon
+
+  </div>
+  `;
+
 }
 
-function renderClients(clients) {
-  const el = qs('#admin-clients');
-  if (!el) return;
+// =====================================================
+// COURSES
+// =====================================================
 
-  el.innerHTML = clients
-    .map(c => `
-      <div class="card">
-        <h4>${c.name}</h4>
-        <p>${c.phone}</p>
-        <p>${c.address}</p>
-      </div>
-    `)
-    .join('');
+async function loadCourses(){
+
+  const container =
+  document.getElementById(
+    "courseList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  `
+  <div class="admin-card">
+    Gear & Safety Fundamentals
+  </div>
+
+  <div class="admin-card">
+    Throwline Mastery
+  </div>
+
+  <div class="admin-card">
+    Knots & Hitches
+  </div>
+
+  <div class="admin-card">
+    Rigging
+  </div>
+  `;
+
 }
 
-function renderLessons(lessons) {
-  const el = qs('#admin-lessons');
-  if (!el) return;
+// =====================================================
+// CALENDAR
+// =====================================================
 
-  el.innerHTML = lessons
-    .map(l => `
-      <div class="card">
-        <h4>${l.title}</h4>
-        <p>Level: ${l.level}</p>
-      </div>
-    `)
-    .join('');
+async function loadCalendar(){
+
+  const container =
+  document.getElementById(
+    "calendarContainer"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  `
+  <div class="admin-card">
+
+    Academy Calendar
+
+    Connect Classes API
+    Next
+
+  </div>
+  `;
+
 }
 
-function renderReservations(reservations) {
-  const el = qs('#admin-reservations');
-  if (!el) return;
+// =====================================================
+// NOTIFICATIONS
+// =====================================================
 
-  el.innerHTML = reservations
-    .map(r => `
-      <div class="card">
-        <h4>Reservation</h4>
-        <p>Student: ${r.studentId}</p>
-        <p>Class: ${r.classId}</p>
-        <p>Date: ${r.date}</p>
-        <p>Status: ${r.status}</p>
-      </div>
-    `)
-    .join('');
+async function loadNotifications(){
+
+  const container =
+  document.getElementById(
+    "notificationList"
+  );
+
+  if(!container) return;
+
+  container.innerHTML =
+
+  `
+  <div class="admin-card">
+
+    Notifications
+
+  </div>
+  `;
+
 }
 
-// =========================
-// FORM WIRING
-// =========================
+// =====================================================
+// AUTO LOAD
+// =====================================================
 
-function wireForms() {
-  wireEstimateForm();
-  wireReservationForm();
-  wireVideoUploadForm();
-  wireMessageForm();
-}
+document.addEventListener(
+  "DOMContentLoaded",
+  () => {
 
-function wireEstimateForm() {
-  const form = qs('#estimate-form');
-  if (!form) return;
+    loadDashboard();
 
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const payload = Object.fromEntries(new FormData(form).entries());
+    loadClients();
 
-    try {
-      await sendEstimate(payload);
-      alert('Estimate sent.');
-      form.reset();
-    } catch {
-      alert('Error sending estimate.');
-    }
-  });
-}
+    loadStudents();
 
-function wireReservationForm() {
-  const form = qs('#class-reservation-form');
-  if (!form) return;
+    loadEstimates();
 
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const payload = Object.fromEntries(new FormData(form).entries());
+    loadEnrollments();
 
-    try {
-      await createReservation(payload);
-      alert('Reservation created.');
-      form.reset();
-    } catch {
-      alert('Error creating reservation.');
-    }
-  });
-}
+    loadMessages();
 
-function wireVideoUploadForm() {
-  const form = qs('#video-upload-form');
-  if (!form) return;
+    loadPayments();
 
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
+    loadCourses();
 
-    const file = qs('#video-file').files[0];
-    if (!file) return alert('Select a video.');
+    loadCalendar();
 
-    const fd = new FormData(form);
-    const meta = {
-      title: fd.get('title'),
-      lessonId: fd.get('lessonId'),
-      category: fd.get('category'),
-    };
+    loadNotifications();
 
-    try {
-      await uploadVideoFile(file, meta);
-      alert('Video uploaded.');
-      form.reset();
-    } catch {
-      alert('Error uploading video.');
-    }
-  });
-}
-
-function wireMessageForm() {
-  const form = qs('#message-form');
-  if (!form) return;
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const payload = Object.fromEntries(new FormData(form).entries());
-
-    try {
-      await sendMessage(payload);
-      alert('Message sent.');
-      form.reset();
-    } catch {
-      alert('Error sending message.');
-    }
-  });
-}
-
-// =========================
-// INIT
-// =========================
-
-document.addEventListener('DOMContentLoaded', () => {
-  initAdminDashboard();
-});
+  }
+);
