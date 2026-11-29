@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>Settings</title>
+
+<link rel="stylesheet"
+href="../admin.css">
+
+</head>
+
+<body>
+
+<header class="admin-header">
+
+<h1>Settings</h1>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="settings.html">Settings</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="card">
+
+<h2>Business Information</h2>
+
+<form id="businessSettings">
+
+<input
+type="text"
+id="businessName"
+placeholder="Business Name">
+
+<input
+type="email"
+id="businessEmail"
+placeholder="Business Email">
+
+<input
+type="tel"
+id="businessPhone"
+placeholder="Business Phone">
+
+<button type="submit">
+
+Save Settings
+
+</button>
+
+</form>
+
+</section>
+
+<section class="card">
+
+<h2>Notification Settings</h2>
+
+<div id="notificationSettings">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Security</h2>
+
+<button id="changePassword">
+
+Change Password
+
+</button>
+
+</section>
+
+</main>
+
+<script type="module"
+src="../js/admin.js"></script>
+
+</body>
+</html>
