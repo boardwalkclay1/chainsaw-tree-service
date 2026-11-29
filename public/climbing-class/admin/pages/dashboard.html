@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="../admin.css">
+
+</head>
+
+<body>
+
+<header class="admin-header">
+
+<h1>Chainsaw Clay Admin</h1>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="clients.html">Clients</a>
+<a href="students.html">Students</a>
+<a href="messages.html">Messages</a>
+<a href="calendar.html">Calendar</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<section class="card">
+
+<h2>Overview</h2>
+
+<div id="dashboard-stats">
+
+<div class="stat-card">
+<h3>Estimates</h3>
+<span id="estimateCount">0</span>
+</div>
+
+<div class="stat-card">
+<h3>Students</h3>
+<span id="studentCount">0</span>
+</div>
+
+<div class="stat-card">
+<h3>Messages</h3>
+<span id="messageCount">0</span>
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>Recent Activity</h2>
+
+<div id="activityFeed">
+
+Loading...
+
+</div>
+
+</section>
+
+</main>
+
+<script type="module"
+src="../js/admin.js"></script>
+
+</body>
+</html>
