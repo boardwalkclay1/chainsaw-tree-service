@@ -1,0 +1,131 @@
+========================================================
+COMPLETE EQUIPMENT INSPECTION CHECKLIST
+========================================================
+
+PRE-CLIMB INSPECTION
+
+[ ] Harness inspected.
+
+[ ] Bridge inspected.
+
+[ ] Leg loops inspected.
+
+[ ] Waist belt inspected.
+
+[ ] Side D-rings inspected.
+
+[ ] Buckles inspected.
+
+[ ] Webbing inspected.
+
+[ ] Stitching inspected.
+
+--------------------------------------------------------
+
+[ ] Lifeline inspected.
+
+[ ] Rope inspected by sight.
+
+[ ] Rope inspected by touch.
+
+[ ] Eye splices inspected.
+
+[ ] Terminations inspected.
+
+[ ] Rope labels inspected.
+
+--------------------------------------------------------
+
+[ ] Buckstrap inspected.
+
+[ ] Lanyard inspected.
+
+[ ] Adjusters inspected.
+
+[ ] Connectors inspected.
+
+--------------------------------------------------------
+
+[ ] Carabiners inspected.
+
+[ ] Gates functioning correctly.
+
+[ ] Locks functioning correctly.
+
+[ ] No cracks discovered.
+
+[ ] No deformation discovered.
+
+--------------------------------------------------------
+
+[ ] Spikes inspected.
+
+[ ] Gaffs inspected.
+
+[ ] Pads inspected.
+
+[ ] Straps inspected.
+
+[ ] Hardware inspected.
+
+--------------------------------------------------------
+
+[ ] Helmet inspected.
+
+[ ] Eye protection inspected.
+
+[ ] Hearing protection inspected.
+
+========================================================
+SYSTEM INSPECTION
+========================================================
+
+[ ] Anchor point selected.
+
+[ ] Anchor inspected.
+
+[ ] Climbing system installed.
+
+[ ] Rope path inspected.
+
+[ ] Equipment compatible.
+
+[ ] No cross-loading hazards.
+
+[ ] Backup systems verified.
+
+[ ] Rescue plan reviewed.
+
+========================================================
+WORKSITE INSPECTION
+========================================================
+
+[ ] Ground hazards identified.
+
+[ ] Overhead hazards identified.
+
+[ ] Crew briefing completed.
+
+[ ] Communication established.
+
+[ ] Weather conditions checked.
+
+[ ] Emergency contact information available.
+
+========================================================
+POST-CLIMB INSPECTION
+========================================================
+
+[ ] Equipment re-inspected.
+
+[ ] Damage documented.
+
+[ ] Equipment cleaned.
+
+[ ] Equipment dried.
+
+[ ] Gear stored properly.
+
+========================================================
+END OF CHECKLIST
+========================================================
