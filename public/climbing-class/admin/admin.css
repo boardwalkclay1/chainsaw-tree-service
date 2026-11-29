@@ -1,488 +1,541 @@
-/* ============================
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Staatliches&display=swap');
+
+/* ==========================================
    GLOBAL
-============================ */
+========================================== */
+
 html,
-body {
-  margin: 0;
-  padding: 0;
-  height: 100%;
+body{
+  margin:0;
+  padding:0;
+  min-height:100%;
 }
 
-body {
-  background: #000;
-  font-family: 'Anton', sans-serif;
-  color: #00c853;
-  overflow-x: hidden;
-  overflow-y: auto;
-  position: relative;
+body{
+  background:#000;
+  color:#00c853;
+  font-family:'Anton',sans-serif;
+  overflow-x:hidden;
+  position:relative;
 }
 
-.green-text {
-  color: #00c853 !important;
+/* ==========================================
+   BACKGROUND LOGO
+========================================== */
+
+body::before{
+
+  content:"";
+
+  position:fixed;
+
+  inset:0;
+
+  background-image:
+  url('/img/tree-service-logo.png');
+
+  background-repeat:no-repeat;
+
+  background-position:center center;
+
+  background-size:50%;
+
+  opacity:.08;
+
+  pointer-events:none;
+
+  z-index:-10;
+
 }
 
-.orange-text {
-  color: #ff7b00 !important;
-  text-shadow: 0 0 12px #ff7b00;
-  font-family: 'Staatliches', sans-serif;
+/* ==========================================
+   CLIMBING MODE
+========================================== */
+
+body.academy::before{
+
+  background-image:
+  url('/img/climb-logo.jpg');
+
+  background-size:35%;
+
 }
 
-/* ============================
-   FULL-SCREEN BACKGROUND
-============================ */
-#bg-lock {
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background: #000;
-  background-image: url('/img/tree-service-logo.png');
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: contain;
-  background-blend-mode: darken;
-  opacity: 1;
+/* ==========================================
+   FALLING LEAVES
+========================================== */
+
+body::after{
+
+  content:"🍃 🍂 🍃 🍂 🍃";
+
+  position:fixed;
+
+  top:-100px;
+
+  left:0;
+
+  width:100%;
+
+  height:100%;
+
+  font-size:2rem;
+
+  opacity:.18;
+
+  pointer-events:none;
+
+  animation:
+  leavesFall
+  25s
+  linear
+  infinite;
+
+  z-index:-1;
+
 }
 
-@media (min-width: 700px) {
-  #bg-lock {
-    background-size: cover;
-    background-position: center center;
-    background-attachment: fixed;
+@keyframes leavesFall{
+
+  0%{
+
+    transform:
+    translateY(-200px)
+    translateX(-50px)
+    rotate(0deg);
+
   }
+
+  100%{
+
+    transform:
+    translateY(140vh)
+    translateX(100px)
+    rotate(360deg);
+
+  }
+
 }
 
-/* ============================
-   LINKS AND BUTTONS
-============================ */
-a {
-  color: #00c853;
-  text-decoration: none;
-  font-weight: bold;
-  transition: 0.2s ease;
+/* ==========================================
+   TEXT COLORS
+========================================== */
+
+.green-text{
+
+  color:#00c853 !important;
+
 }
 
-a:hover {
-  color: #ff7b00;
-  text-shadow: 0 0 10px #ff7b00;
+.orange-text{
+
+  color:#ff7b00 !important;
+
+  text-shadow:
+  0 0 12px #ff7b00;
+
+  font-family:
+  'Staatliches',
+  sans-serif;
+
 }
 
-.link-btn,
-.city-link,
-#main-menu-inner a,
-footer a {
-  display: inline-block;
-  padding: 10px 16px;
-  border-radius: 999px;
-  border: 2px solid #00c853;
-  background: rgba(0, 0, 0, 0.75);
-  color: #00c853;
-  font-size: 1rem;
-  transition: 0.2s ease;
+/* ==========================================
+   HEADER
+========================================== */
+
+.admin-header{
+
+  background:#000;
+
+  border-bottom:
+  2px solid #00c853;
+
+  padding:20px;
+
+  text-align:center;
+
+  box-shadow:
+  0 0 20px #00c85355;
+
 }
 
-.link-btn:hover,
-.city-link:hover,
-#main-menu-inner a:hover,
-footer a:hover {
-  background: #ff7b00;
-  color: #000;
-  box-shadow: 0 0 14px #ff7b00;
+.admin-logo{
+
+  height:100px;
+
+  width:auto;
+
+  display:block;
+
+  margin:0 auto 15px auto;
+
+  border-radius:16px;
+
+  filter:
+  drop-shadow(
+  0 0 15px #00c853
+  );
+
 }
 
-/* ============================
-   TOP BAR
-============================ */
-#top-bar {
-  width: 100%;
-  padding: 12px 16px;
-  background: #000;
-  border-bottom: 2px solid #00c853;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  box-sizing: border-box;
+.academy-logo{
+
+  filter:
+  drop-shadow(
+  0 0 15px #ff7b00
+  );
+
 }
 
-#top-left,
-#top-right,
-#top-contact-stack {
-  background: #000;
+.admin-header h1{
+
+  margin:0;
+
+  font-size:2.2rem;
+
+  color:#00c853;
+
+  text-shadow:
+  0 0 15px #00c853;
+
 }
 
-#top-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+nav{
+
+  display:flex;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+
+  gap:10px;
+
+  margin-top:20px;
+
 }
 
-#top-contact-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+nav a{
+
+  display:inline-block;
+
+  padding:12px 18px;
+
+  border-radius:999px;
+
+  border:2px solid #00c853;
+
+  color:#00c853;
+
+  background:
+  rgba(0,0,0,.8);
+
+  font-weight:bold;
+
+  transition:.25s;
+
 }
 
-#main-logo,
-#climb-logo-top {
-  height: 65px;
-  width: auto;
-  background: #000;
-  border-radius: 12px;
-  filter: drop-shadow(0 0 12px #00c853);
-  cursor: pointer;
-  display: block;
+nav a:hover{
+
+  background:#ff7b00;
+
+  color:#000;
+
+  box-shadow:
+  0 0 15px #ff7b00;
+
 }
 
-.stack-item {
-  font-size: 0.9rem;
+/* ==========================================
+   MAIN
+========================================== */
+
+main{
+
+  max-width:1700px;
+
+  margin:auto;
+
+  padding:25px;
+
 }
 
-/* ============================
-   FULL LOGO MENU
-============================ */
-#main-menu {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.95);
-  display: none;
-  z-index: 99999;
+/* ==========================================
+   CARDS
+========================================== */
+
+.card{
+
+  background:
+  rgba(0,0,0,.85);
+
+  border:
+  2px solid #00c853;
+
+  border-radius:18px;
+
+  padding:20px;
+
+  margin-bottom:25px;
+
+  box-shadow:
+  0 0 20px #00c85333;
+
 }
 
-#main-menu.open {
-  display: flex;
+.card h2{
+
+  margin-top:0;
+
+  color:#ff7b00;
+
+  text-shadow:
+  0 0 10px #ff7b00;
+
 }
 
-#main-menu-inner {
-  width: 100%;
-  max-width: 450px;
-  margin: auto;
-  padding: 30px;
+.admin-card{
+
+  background:
+  rgba(0,0,0,.9);
+
+  border:
+  2px solid #00c853;
+
+  border-radius:16px;
+
+  padding:18px;
+
+  margin-bottom:15px;
+
+  transition:.25s;
+
 }
 
-#main-menu-close {
-  background: none;
-  border: none;
-  color: #ff7b00;
-  font-size: 2rem;
-  float: right;
-  cursor: pointer;
-  text-shadow: 0 0 10px #ff7b00;
+.admin-card:hover{
+
+  transform:
+  translateY(-3px);
+
+  box-shadow:
+  0 0 18px #00c85388;
+
 }
 
-.menu-category {
-  color: #00c853;
-  font-size: 1.4rem;
-  margin-top: 30px;
-  font-family: 'Staatliches', sans-serif;
+/* ==========================================
+   DASHBOARD STATS
+========================================== */
+
+#dashboard-stats{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(
+  auto-fit,
+  minmax(250px,1fr)
+  );
+
+  gap:20px;
+
 }
 
-/* ============================
-   HERO
-============================ */
-#hero {
-  padding: 30px 15px;
-  text-align: center;
+.stat-card{
+
+  text-align:center;
+
+  border:
+  2px solid #ff7b00;
+
+  border-radius:20px;
+
+  padding:25px;
+
+  background:
+  rgba(0,0,0,.85);
+
+  box-shadow:
+  0 0 15px #ff7b0055;
+
 }
 
-#video-hero {
-  position: relative;
-  width: 100%;
-  max-width: 350px;
-  margin: 20px auto;
-  border-radius: 16px;
-  border: 3px solid #ff7b00;
-  overflow: hidden;
-  box-shadow: 0 0 25px #ff7b00;
+.stat-card h3{
+
+  color:#ff7b00;
+
+  margin-top:0;
+
 }
 
-#video-hero video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.stat-card span{
+
+  display:block;
+
+  margin-top:15px;
+
+  font-size:3rem;
+
+  color:#00c853;
+
 }
 
-#video-controls {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
-  height: 70px;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.3s ease;
+/* ==========================================
+   INPUTS
+========================================== */
+
+input,
+textarea,
+select{
+
+  width:100%;
+
+  box-sizing:border-box;
+
+  margin-bottom:15px;
+
+  padding:14px;
+
+  border-radius:12px;
+
+  border:
+  2px solid #00c853;
+
+  background:#000;
+
+  color:#00c853;
+
 }
 
-#video-hero.show-controls #video-controls {
-  opacity: 1;
-  pointer-events: auto;
+textarea{
+
+  min-height:180px;
+
 }
 
-.control-btn {
-  padding: 8px 14px;
-  border-radius: 999px;
-  border: 2px solid #00c853;
-  background: rgba(0, 0, 0, 0.85);
-  color: #00c853;
-  font-size: 0.9rem;
-  cursor: pointer;
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button{
+
+  padding:12px 20px;
+
+  border-radius:999px;
+
+  border:
+  2px solid #00c853;
+
+  background:
+  rgba(0,0,0,.9);
+
+  color:#00c853;
+
+  cursor:pointer;
+
+  font-family:
+  'Anton',
+  sans-serif;
+
+  transition:.25s;
+
 }
 
-.hero-title {
-  font-size: 2rem;
-  text-shadow: 0 0 12px #00c853;
+button:hover{
+
+  background:#ff7b00;
+
+  color:#000;
+
+  box-shadow:
+  0 0 15px #ff7b00;
+
 }
 
-.hero-tagline {
-  font-size: 1rem;
+/* ==========================================
+   TABLES
+========================================== */
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
 }
 
-/* ============================
-   ESTIMATE FORM
-============================ */
-#estimate-section {
-  padding: 40px 15px;
-  text-align: center;
+th,
+td{
+
+  border:
+  1px solid #00c853;
+
+  padding:12px;
+
 }
 
-#estimate-form {
-  max-width: 500px;
-  margin: 0 auto;
-  background: rgba(0, 0, 0, 0.8);
-  padding: 20px;
-  border-radius: 16px;
-  border: 2px solid #00c853;
+th{
+
+  color:#ff7b00;
+
 }
 
-.field-row {
-  margin-bottom: 18px;
-  text-align: left;
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+  width:10px;
+
 }
 
-.field-row label {
-  display: block;
-  margin-bottom: 6px;
+::-webkit-scrollbar-thumb{
+
+  background:#00c853;
+
+  border-radius:999px;
+
 }
 
-.field-row input,
-.field-row textarea,
-.field-row select {
-  width: 100%;
-  padding: 12px;
-  box-sizing: border-box;
-  border-radius: 12px;
-  border: 2px solid #00c853;
-  background: #000;
-  color: #00c853;
-  font-size: 1rem;
+::-webkit-scrollbar-track{
+
+  background:#111;
+
 }
 
-.primary-btn {
-  padding: 12px 20px;
-  border-radius: 999px;
-  border: 2px solid #00c853;
-  background: rgba(0, 0, 0, 0.85);
-  color: #00c853;
-  cursor: pointer;
-}
-
-/* ============================
-   TREE SERVICE SECTION
-============================ */
-.section-header {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  padding: 15px;
-}
-
-.section-logo {
-  height: 100px;
-  width: auto;
-  background: #000;
-  border-radius: 12px;
-  filter: drop-shadow(0 0 18px #00c853);
-}
-
-.section-photo {
-  display: block;
-  width: 100%;
-  max-width: 600px;
-  margin: 25px auto;
-  border-radius: 16px;
-  border: 3px solid #ff7b00;
-  box-shadow: 0 0 25px #ff7b00;
-  transform: rotate(-1.5deg);
-  transition: 0.2s ease;
-}
-
-.section-photo:hover {
-  transform: rotate(0deg) scale(1.03);
-}
-
-.section-photo.climbing {
-  border-color: #ff7b00;
-  box-shadow: 0 0 35px #ff7b00;
-}
-
-.section-body {
-  padding: 0 15px;
-  font-size: 1rem;
-}
-
-.section-links {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-/* ============================
-   EQUIPMENT
-============================ */
-.equipment-grid {
-  display: grid;
-  gap: 25px;
-  padding: 15px;
-}
-
-.equipment-card {
-  background: rgba(0, 0, 0, 0.8);
-  border: 2px solid #00c853;
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.equipment-photo {
-  width: 100%;
-  max-width: 600px;
-  aspect-ratio: 4/3;
-  object-fit: cover;
-  border-radius: 16px;
-  border: 3px solid #ff7b00;
-  box-shadow: 0 0 25px #ff7b00;
-}
-
-.equipment-card:nth-child(2) .equipment-photo {
-  object-position: right center;
-}
-
-/* ============================
-   CITY SECTION
-============================ */
-.city-section {
-  padding: 40px 15px;
-  text-align: center;
-}
-
-.city-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
-  margin-top: 20px;
-}
-
-.city-card {
-  background: rgba(0, 0, 0, 0.8);
-  border: 2px solid #00c853;
-  border-radius: 16px;
-  padding: 20px;
-}
-
-.city-photo {
-  width: 100%;
-  border-radius: 12px;
-  margin-bottom: 12px;
-  border: 3px solid #ff7b00;
-  box-shadow: 0 0 25px #ff7b00;
-}
-
-/* ============================
-   REVIEWS
-============================ */
-#reviews {
-  padding: 40px 15px;
-  text-align: center;
-}
-
-.review-card {
-  background: rgba(0, 0, 0, 0.8);
-  border: 2px solid #00c853;
-  border-radius: 12px;
-  padding: 20px;
-}
-
-/* ============================
-   CONTACT BUTTON
-============================ */
-#contact-now-btn {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  padding: 14px 20px;
-  border-radius: 999px;
-  background: #ff7b00;
-  color: #000;
-  border: none;
-  cursor: pointer;
-  box-shadow: 0 0 14px #ff7b00;
-  z-index: 9999;
-}
-
-/* ============================
-   CONTACT POPUP
-============================ */
-#contact-popup {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.85);
-  display: none;
-  justify-content: center;
-  align-items: center;
-  z-index: 999999;
-}
-
-#contact-popup.open {
-  display: flex;
-}
-
-#contact-box {
-  background: #111;
-  padding: 25px;
-  border-radius: 16px;
-  border: 2px solid #00c853;
-  text-align: center;
-}
-
-.contact-link {
-  display: block;
-  padding: 12px;
-  margin: 8px 0;
-  background: #00c853;
-  color: #000;
-  border-radius: 12px;
-}
-
-/* ============================
+/* ==========================================
    MOBILE
-============================ */
-@media (max-width: 480px) {
-  .hero-title {
-    font-size: 1.7rem;
+========================================== */
+
+@media(max-width:768px){
+
+  main{
+
+    padding:15px;
+
   }
 
-  .hero-tagline {
-    font-size: 0.9rem;
+  .admin-logo{
+
+    height:75px;
+
   }
 
-  #main-logo,
-  #climb-logo-top {
-    height: 55px;
+  .admin-header h1{
+
+    font-size:1.6rem;
+
   }
 
-  .city-grid {
-    grid-template-columns: 1fr;
+  #dashboard-stats{
+
+    grid-template-columns:1fr;
+
   }
+
 }
