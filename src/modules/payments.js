@@ -1,21 +1,29 @@
-// ============================================================
-// PAYMENTS MODULE
-// ============================================================
+const API = "/api";
 
-import { json } from "../utils.js";
+export async function createPayment(data){
 
-export async function listPayments(request, env) {
-  const rows = await env.DB.prepare("SELECT * FROM payments").all();
-  return json(rows.results);
+const response =
+await fetch(`${API}/payment`,{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify(data)
+
+});
+
+return response.json();
+
 }
 
-export async function paymentsSummary(request, env) {
-  const rows = await env.DB.prepare("SELECT * FROM payments").all();
+export async function verifyPayment(id){
 
-  const totalRevenue = rows.results.reduce(
-    (sum, p) => sum + (p.amount || 0),
-    0
-  );
+const response =
+await fetch(`${API}/payment/${id}`);
 
-  return json({ totalRevenue });
+return response.json();
+
 }
