@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Enroll In A Class | Chainsaw Clay Climbing Academy
+</title>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<meta name="description"
+content="Enroll in Chainsaw Clay Academy climbing classes.">
+
+<meta property="og:title"
+content="Class Enrollment">
+
+<meta property="og:description"
+content="Reserve your seat in an upcoming class.">
+
+<meta property="og:image"
+content="https://chainsawclay.com/img/climb-logo.jpg">
+
+<meta property="og:type"
+content="website">
+
+<link rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>
+
+Class Enrollment
+
+</h1>
+
+<form id="enrollmentForm">
+
+<input
+type="text"
+name="name"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+name="email"
+placeholder="Email"
+required>
+
+<input
+type="tel"
+name="phone"
+placeholder="Phone Number"
+required>
+
+<input
+type="text"
+id="course"
+name="course"
+readonly>
+
+<input
+type="text"
+id="date"
+name="date"
+readonly>
+
+<select
+name="experience">
+
+<option>
+Beginner
+</option>
+
+<option>
+Intermediate
+</option>
+
+<option>
+Advanced
+</option>
+
+</select>
+
+<textarea
+name="notes"
+placeholder="Notes">
+</textarea>
+
+<button
+type="submit">
+
+Enroll Now
+
+</button>
+
+</form>
+
+<div id="status"></div>
+
+</div>
+
+<script>
+
+const params =
+new URLSearchParams(
+window.location.search
+);
+
+document.getElementById(
+"course"
+).value =
+params.get("course") || "";
+
+document.getElementById(
+"date"
+).value =
+params.get("date") || "";
+
+document
+.getElementById(
+"enrollmentForm"
+)
+.addEventListener(
+"submit",
+async e => {
+
+e.preventDefault();
+
+const formData =
+
+Object.fromEntries(
+new FormData(e.target)
+);
+
+const response =
+await fetch(
+"/api/enroll",
+{
+method:"POST",
+headers:{
+"Content-Type":
+"application/json"
+},
+body:JSON.stringify(
+formData
+)
+}
+);
+
+document.getElementById(
+"status"
+).innerHTML =
+
+response.ok
+?
+"Enrollment Submitted!"
+:
+"Submission Failed.";
+
+}
+);
+
+</script>
+
+</body>
+</html>
