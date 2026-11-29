@@ -1,43 +1,48 @@
-// ============================================================
-// STUDENTS MODULE
-// ============================================================
+const API = "/api";
 
-import { json, body } from "../utils.js";
+export async function createEnrollment(data){
 
-export async function listStudents(request, env) {
-  const rows = await env.DB.prepare("SELECT * FROM students").all();
-  return json(rows.results);
+const response =
+await fetch(`${API}/enroll`,{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify(data)
+
+});
+
+return response.json();
+
 }
 
-export async function createStudent(request, env) {
-  const data = await body(request);
+export async function getEnrollments(){
 
-  await env.DB.prepare(
-    "INSERT INTO students (name, phone, email, level, notes) VALUES (?, ?, ?, ?, ?)"
-  ).bind(
-    data.name,
-    data.phone,
-    data.email,
-    data.level,
-    data.notes
-  ).run();
+const response =
+await fetch(`${API}/enrollments`);
 
-  return json({ ok: true });
+return response.json();
+
 }
 
-export async function updateStudent(request, env) {
-  const data = await body(request);
+export async function updateEnrollment(id,data){
 
-  await env.DB.prepare(
-    "UPDATE students SET name=?, phone=?, email=?, level=?, notes=? WHERE id=?"
-  ).bind(
-    data.name,
-    data.phone,
-    data.email,
-    data.level,
-    data.notes,
-    data.id
-  ).run();
+const response =
+await fetch(`${API}/enrollments/${id}`,{
 
-  return json({ ok: true });
+method:"PUT",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify(data)
+
+});
+
+return response.json();
+
 }
