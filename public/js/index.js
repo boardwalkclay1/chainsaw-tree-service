@@ -1,51 +1,67 @@
+const API = "https://api.chainsawclay.com";
+
 /* ==========================================
    CHAINSAW CLAY MAIN SCRIPT
 ========================================== */
 
 function initVideo() {
 
-  const video = document.getElementById("heroVideo");
-  const videoHero = document.getElementById("video-hero");
+  const video =
+  document.getElementById("heroVideo");
+
+  const videoHero =
+  document.getElementById("video-hero");
 
   if (!video || !videoHero) return;
 
   const playPauseBtn =
-    document.getElementById("playPauseBtn");
+  document.getElementById("playPauseBtn");
 
   const backBtn =
-    document.getElementById("backBtn");
+  document.getElementById("backBtn");
 
   const forwardBtn =
-    document.getElementById("forwardBtn");
+  document.getElementById("forwardBtn");
 
   const muteBtn =
-    document.getElementById("muteBtn");
+  document.getElementById("muteBtn");
 
   let controlsTimer;
 
   function updateButtons() {
 
     if (playPauseBtn) {
+
       playPauseBtn.textContent =
-        video.paused ? "Play" : "Pause";
+      video.paused
+      ? "Play"
+      : "Pause";
+
     }
 
     if (muteBtn) {
+
       muteBtn.textContent =
-        video.muted
-          ? "Sound: Off"
-          : "Sound: On";
+      video.muted
+      ? "Sound: Off"
+      : "Sound: On";
+
     }
 
   }
 
   function showControls() {
 
-    videoHero.classList.add("show-controls");
+    videoHero.classList.add(
+      "show-controls"
+    );
 
-    clearTimeout(controlsTimer);
+    clearTimeout(
+      controlsTimer
+    );
 
-    controlsTimer = setTimeout(() => {
+    controlsTimer =
+    setTimeout(() => {
 
       videoHero.classList.remove(
         "show-controls"
@@ -103,10 +119,10 @@ function initVideo() {
       () => {
 
         video.currentTime =
-          Math.max(
-            0,
-            video.currentTime - 5
-          );
+        Math.max(
+          0,
+          video.currentTime - 5
+        );
 
       }
     );
@@ -120,10 +136,10 @@ function initVideo() {
       () => {
 
         video.currentTime =
-          Math.min(
-            video.duration || 999999,
-            video.currentTime + 5
-          );
+        Math.min(
+          video.duration || 999999,
+          video.currentTime + 5
+        );
 
       }
     );
@@ -136,7 +152,8 @@ function initVideo() {
       "click",
       () => {
 
-        video.muted = !video.muted;
+        video.muted =
+        !video.muted;
 
         updateButtons();
 
@@ -151,7 +168,6 @@ function initVideo() {
 
 }
 
-
 /* ==========================================
    SMOOTH SCROLL
 ========================================== */
@@ -159,33 +175,34 @@ function initVideo() {
 function initScroll() {
 
   document
-    .querySelectorAll("[data-scroll]")
-    .forEach(link => {
+  .querySelectorAll(
+    "[data-scroll]"
+  )
+  .forEach(link => {
 
-      link.addEventListener(
-        "click",
-        e => {
+    link.addEventListener(
+      "click",
+      e => {
 
-          const target =
-            document.querySelector(
-              link.dataset.scroll
-            );
+        const target =
+        document.querySelector(
+          link.dataset.scroll
+        );
 
-          if (!target) return;
+        if (!target) return;
 
-          e.preventDefault();
+        e.preventDefault();
 
-          target.scrollIntoView({
-            behavior:"smooth"
-          });
+        target.scrollIntoView({
+          behavior:"smooth"
+        });
 
-        }
-      );
+      }
+    );
 
-    });
+  });
 
 }
-
 
 /* ==========================================
    ESTIMATE FORM
@@ -194,21 +211,16 @@ function initScroll() {
 function initEstimateForm() {
 
   const form =
-    document.getElementById(
-      "estimate-form"
-    );
+  document.getElementById(
+    "estimate-form"
+  );
 
   const submitBtn =
-    document.getElementById(
-      "estimate-submit"
-    );
+  document.getElementById(
+    "estimate-submit"
+  );
 
-  if (!form) {
-    console.error(
-      "estimate-form not found"
-    );
-    return;
-  }
+  if (!form) return;
 
   form.addEventListener(
     "submit",
@@ -217,24 +229,31 @@ function initEstimateForm() {
       e.preventDefault();
 
       if (submitBtn) {
+
         submitBtn.disabled = true;
+
       }
 
       try {
 
         const response =
-          await fetch(
-            "/api/estimate",
-            {
-              method:"POST",
-              body:new FormData(form)
-            }
-          );
+        await fetch(
+          `${API}/estimate`,
+          {
+            method:"POST",
+            body:new FormData(form)
+          }
+        );
 
         if (!response.ok) {
 
+          const error =
+          await response.text();
+
+          console.error(error);
+
           throw new Error(
-            "Estimate request failed"
+            `Estimate failed (${response.status})`
           );
 
         }
@@ -250,20 +269,21 @@ function initEstimateForm() {
         console.error(error);
 
         alert(
-          "Estimate form failed. Check the browser console and verify /api/estimate exists."
+          "Estimate request failed."
         );
 
       }
 
       if (submitBtn) {
+
         submitBtn.disabled = false;
+
       }
 
     }
   );
 
 }
-
 
 /* ==========================================
    REVIEW FORM
@@ -272,14 +292,14 @@ function initEstimateForm() {
 function initReviewForm() {
 
   const form =
-    document.getElementById(
-      "review-form"
-    );
+  document.getElementById(
+    "review-form"
+  );
 
   const submitBtn =
-    document.getElementById(
-      "review-submit"
-    );
+  document.getElementById(
+    "review-submit"
+  );
 
   if (!form) return;
 
@@ -290,24 +310,31 @@ function initReviewForm() {
       e.preventDefault();
 
       if (submitBtn) {
+
         submitBtn.disabled = true;
+
       }
 
       try {
 
         const response =
-          await fetch(
-            "/api/reviews",
-            {
-              method:"POST",
-              body:new FormData(form)
-            }
-          );
+        await fetch(
+          `${API}/reviews`,
+          {
+            method:"POST",
+            body:new FormData(form)
+          }
+        );
 
         if (!response.ok) {
 
+          const error =
+          await response.text();
+
+          console.error(error);
+
           throw new Error(
-            "Review submission failed"
+            `Review failed (${response.status})`
           );
 
         }
@@ -329,14 +356,15 @@ function initReviewForm() {
       }
 
       if (submitBtn) {
+
         submitBtn.disabled = false;
+
       }
 
     }
   );
 
 }
-
 
 /* ==========================================
    CONTACT POPUP
@@ -345,36 +373,35 @@ function initReviewForm() {
 function initContactPopup() {
 
   const contactBtn =
-    document.getElementById(
-      "contact-now-btn"
-    );
+  document.getElementById(
+    "contact-now-btn"
+  );
 
   const popup =
-    document.getElementById(
-      "contact-popup"
-    );
+  document.getElementById(
+    "contact-popup"
+  );
 
   const closeBtn =
-    document.getElementById(
-      "close-contact"
-    );
+  document.getElementById(
+    "close-contact"
+  );
 
   if (
     !contactBtn ||
     !popup ||
     !closeBtn
-  ) {
-    return;
-  }
+  ) return;
 
-  popup.style.display = "none";
+  popup.style.display =
+  "none";
 
   contactBtn.addEventListener(
     "click",
     () => {
 
       popup.style.display =
-        "flex";
+      "flex";
 
     }
   );
@@ -384,7 +411,7 @@ function initContactPopup() {
     () => {
 
       popup.style.display =
-        "none";
+      "none";
 
     }
   );
@@ -393,10 +420,12 @@ function initContactPopup() {
     "click",
     e => {
 
-      if (e.target === popup) {
+      if (
+        e.target === popup
+      ) {
 
         popup.style.display =
-          "none";
+        "none";
 
       }
 
@@ -405,7 +434,6 @@ function initContactPopup() {
 
 }
 
-
 /* ==========================================
    MAIN MENU
 ========================================== */
@@ -413,33 +441,33 @@ function initContactPopup() {
 function initMenu() {
 
   const logo =
-    document.getElementById(
-      "main-logo"
-    );
+  document.getElementById(
+    "main-logo"
+  );
 
   const menu =
-    document.getElementById(
-      "main-menu"
-    );
+  document.getElementById(
+    "main-menu"
+  );
 
   const closeBtn =
-    document.getElementById(
-      "main-menu-close"
-    );
+  document.getElementById(
+    "main-menu-close"
+  );
 
   if (
     !logo ||
     !menu ||
     !closeBtn
-  ) {
-    return;
-  }
+  ) return;
 
   logo.addEventListener(
     "click",
     () => {
 
-      menu.classList.add("open");
+      menu.classList.add(
+        "open"
+      );
 
     }
   );
@@ -448,13 +476,14 @@ function initMenu() {
     "click",
     () => {
 
-      menu.classList.remove("open");
+      menu.classList.remove(
+        "open"
+      );
 
     }
   );
 
 }
-
 
 /* ==========================================
    LOAD PRICING
@@ -463,37 +492,36 @@ function initMenu() {
 async function loadPricing() {
 
   const container =
-    document.getElementById(
-      "climb-pricing-content"
-    );
+  document.getElementById(
+    "climb-pricing-content"
+  );
 
   if (!container) return;
 
   try {
 
     const response =
-      await fetch(
-        "/climbing-class/public/pages/pricing.html"
-      );
+    await fetch(
+      "/climbing-class/public/pages/pricing.html"
+    );
 
     if (!response.ok) return;
 
     const html =
-      await response.text();
+    await response.text();
 
-    container.innerHTML = html;
+    container.innerHTML =
+    html;
 
   } catch(error) {
 
     console.error(
-      "Pricing load failed",
       error
     );
 
   }
 
 }
-
 
 /* ==========================================
    START
@@ -504,17 +532,11 @@ document.addEventListener(
   () => {
 
     initVideo();
-
     initScroll();
-
     initEstimateForm();
-
     initReviewForm();
-
     initContactPopup();
-
     initMenu();
-
     loadPricing();
 
   }
