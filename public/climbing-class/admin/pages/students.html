@@ -1,31 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <title>Students</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="stylesheet" href="/climbing-class/admin/admin.css" />
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>Students</title>
+
+<link rel="stylesheet"
+href="../admin.css">
+
 </head>
+
 <body>
 
 <header class="admin-header">
-  <h1>Students</h1>
-  <nav>
-    <a href="/admin/pages/index.html">Dashboard</a>
-    <a href="/admin/pages/lessons.html">Lessons</a>
-    <a href="/admin/pages/cities.html">Cities</a>
-    <a href="/admin/pages/reservations.html">Reservations</a>
-  </nav>
+
+<h1>Student Management</h1>
+
+<nav>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="clients.html">Clients</a>
+<a href="students.html">Students</a>
+<a href="messages.html">Messages</a>
+<a href="calendar.html">Calendar</a>
+
+</nav>
+
 </header>
 
-<main class="section">
-  <h2>All Students</h2>
-  <div id="studentsList"></div>
+<main>
 
-  <h2>Student Details</h2>
-  <div id="studentDetails"></div>
+<section class="card">
+
+<h2>Student Progress</h2>
+
+<div id="studentList">
+
+Loading Students...
+
+</div>
+
+</section>
+
 </main>
 
-<script src="/admin/js/students.js"></script>
+<script type="module"
+src="../js/admin.js"></script>
+
 </body>
 </html>
