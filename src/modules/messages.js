@@ -1,25 +1,29 @@
-// ============================================================
-// MESSAGES MODULE
-// ============================================================
+const API = "/api";
 
-import { json, body } from "../utils.js";
+export async function sendMessage(data){
 
-export async function listMessages(request, env) {
-  const rows = await env.DB.prepare("SELECT * FROM messages").all();
-  return json(rows.results);
+const response =
+await fetch(`${API}/message`,{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify(data)
+
+});
+
+return response.json();
+
 }
 
-export async function sendMessage(request, env) {
-  const data = await body(request);
+export async function getMessages(){
 
-  await env.DB.prepare(
-    "INSERT INTO messages (toType, toId, subject, body) VALUES (?, ?, ?, ?)"
-  ).bind(
-    data.toType,
-    data.toId,
-    data.subject,
-    data.body
-  ).run();
+const response =
+await fetch(`${API}/messages`);
 
-  return json({ ok: true });
+return response.json();
+
 }
