@@ -1,0 +1,498 @@
+========================================================
+CHAPTER 5
+CARABINERS
+========================================================
+
+OVERVIEW
+
+Carabiners are among the most frequently
+used pieces of equipment in arboriculture,
+rope access,
+climbing,
+and rescue operations.
+
+They serve as connectors that join components
+of life support systems,
+rigging systems,
+positioning systems,
+and rescue systems.
+
+Although small compared to ropes and harnesses,
+carabiners often become critical load-bearing
+components within a climbing system.
+
+A climber's understanding of carabiner use,
+inspection,
+orientation,
+and compatibility directly impacts safety.
+
+========================================================
+WHAT IS A CARABINER
+========================================================
+
+A carabiner is a specialized connector
+used to join equipment together.
+
+Carabiners are designed to withstand
+substantial loads while allowing rapid
+connection and disconnection.
+
+Modern arborist systems may contain numerous
+carabiners throughout the climbing system.
+
+They connect ropes,
+lanyards,
+pulleys,
+friction devices,
+mechanical devices,
+anchors,
+and rescue equipment.
+
+========================================================
+WHY CARABINERS MATTER
+========================================================
+
+Carabiners create connection points.
+
+Without secure connectors,
+equipment systems cannot function.
+
+Carabiners:
+
+Connect systems
+
+Transfer forces
+
+Create anchors
+
+Support life support equipment
+
+Facilitate rescues
+
+Improve efficiency
+
+Simplify operations
+
+Every climbing system depends upon reliable
+connections.
+
+========================================================
+CARABINER COMPONENTS
+========================================================
+
+Major Components:
+
+Body
+
+Spine
+
+Gate
+
+Hinge
+
+Locking Mechanism
+
+Basket
+
+Nose
+
+Markings
+
+Rating Information
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Carabiner Anatomy Diagram
+
+========================================================
+LOCKING CARABINERS
+========================================================
+
+Locking carabiners provide additional security.
+
+These are commonly required for life
+support connections.
+
+Advantages:
+
+Reduced accidental opening
+
+Improved security
+
+Professional standard
+
+Suitable for life support systems
+
+========================================================
+SCREW GATE CARABINERS
+========================================================
+
+Screw gates use a threaded sleeve that must
+be manually tightened.
+
+Advantages:
+
+Simple
+
+Reliable
+
+Affordable
+
+Easy inspection
+
+Disadvantages:
+
+Can be forgotten
+
+Require user attention
+
+May loosen if not checked
+
+========================================================
+TRIPLE ACTION CARABINERS
+========================================================
+
+Triple action connectors require
+multiple movements before opening.
+
+Typically:
+
+Lift
+
+Twist
+
+Open
+
+Advantages:
+
+Very secure
+
+Difficult to accidentally open
+
+Common for life support systems
+
+Frequently used in arboriculture
+
+========================================================
+AUTO LOCKING CARABINERS
+========================================================
+
+Auto locking systems lock automatically
+after gate closure.
+
+Advantages:
+
+Fast
+
+Reliable
+
+Reduced user error
+
+Ideal for frequent use
+
+Many professional climbing systems utilize
+auto-locking connectors.
+
+========================================================
+STEEL VS ALUMINUM
+========================================================
+
+Steel Carabiners
+
+Advantages:
+
+Very durable
+
+Excellent wear resistance
+
+High strength
+
+Disadvantages:
+
+Heavier
+
+--------------------------------------------------------
+
+Aluminum Carabiners
+
+Advantages:
+
+Lightweight
+
+Comfortable
+
+Efficient
+
+Disadvantages:
+
+Wear more quickly
+
+Less resistant to abrasion
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Steel Vs Aluminum Comparison
+
+========================================================
+STRENGTH RATINGS
+========================================================
+
+Every carabiner contains manufacturer
+strength information.
+
+Ratings are usually listed in kilonewtons
+(kN).
+
+Students should learn to locate and
+understand rating information.
+
+Strength ratings are important because
+different directions produce different
+strength values.
+
+========================================================
+MAJOR AXIS LOADING
+========================================================
+
+Major axis loading occurs when force is
+applied along the strongest direction of
+the connector.
+
+This is the strongest possible orientation.
+
+Most strength ratings are based upon
+major axis loading.
+
+========================================================
+MINOR AXIS LOADING
+========================================================
+
+Minor axis loading occurs when forces are
+applied across the side of the connector.
+
+Strength is significantly reduced.
+
+Avoid side loading whenever possible.
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Carabiner Loading Directions
+
+========================================================
+GATE OPEN LOADING
+========================================================
+
+Open gate loading occurs when force is
+applied while the gate remains open.
+
+This significantly reduces overall strength.
+
+Proper gate closure should always be verified.
+
+========================================================
+CROSS LOADING
+========================================================
+
+Cross loading occurs when force travels
+across the wrong direction of the connector.
+
+Cross loading may reduce strength dramatically.
+
+Every climber should learn to recognize
+and avoid cross loading.
+
+========================================================
+INSPECTION PROCEDURES
+========================================================
+
+Inspection should occur before every climb.
+
+Inspect:
+
+Gate movement
+
+Locking mechanism
+
+Nose
+
+Body
+
+Spine
+
+Corrosion
+
+Cracks
+
+Distortion
+
+Wear
+
+Sharp edges
+
+Functionality
+
+========================================================
+GATE INSPECTION
+========================================================
+
+Verify:
+
+Gate closes fully
+
+Gate moves smoothly
+
+Gate returns automatically
+
+No binding exists
+
+No damage exists
+
+Proper closure is essential.
+
+========================================================
+LOCK INSPECTION
+========================================================
+
+Inspect locking systems for:
+
+Smooth operation
+
+Reliable engagement
+
+Visible damage
+
+Wear
+
+Corrosion
+
+Improper function
+
+Locks should engage consistently.
+
+========================================================
+BODY INSPECTION
+========================================================
+
+Inspect for:
+
+Cracks
+
+Deep grooves
+
+Excessive wear
+
+Sharp edges
+
+Corrosion
+
+Distortion
+
+Any structural damage should be taken
+seriously.
+
+========================================================
+COMMON MISTAKES
+========================================================
+
+Cross loading
+
+Open gate loading
+
+Using damaged carabiners
+
+Failure to inspect
+
+Improper orientation
+
+Using non-rated connectors
+
+Ignoring wear
+
+Incorrect compatibility
+
+Overcrowding connectors
+
+Gate interference
+
+Many equipment failures begin long before
+an actual accident occurs.
+
+========================================================
+FIELD APPLICATIONS
+========================================================
+
+Life Support Systems
+
+Work Positioning
+
+Rigging Systems
+
+Pulley Systems
+
+Anchors
+
+Friction Devices
+
+Mechanical Devices
+
+Rescue Systems
+
+Training Operations
+
+Carabiners appear throughout nearly every
+modern climbing operation.
+
+========================================================
+RETIREMENT CRITERIA
+========================================================
+
+Remove carabiners from service if:
+
+Cracks exist
+
+Major deformation exists
+
+Locking mechanism fails
+
+Gate closes improperly
+
+Structural damage exists
+
+Manufacturer requirements dictate retirement
+
+If uncertainty exists,
+replace the connector.
+
+Life support equipment should never be
+treated casually.
+
+========================================================
+KEY TAKEAWAYS
+========================================================
+
+Carabiners are critical connectors.
+
+Orientation matters.
+
+Inspection matters.
+
+Locking mechanisms matter.
+
+Not all carabiners are equal.
+
+Compatibility matters.
+
+Proper loading increases safety.
+
+Every climber should understand how
+their connectors function.
+
+========================================================
+END OF CHAPTER 5
+========================================================
