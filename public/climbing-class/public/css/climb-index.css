@@ -17,6 +17,7 @@ body{
   color:#fff;
   font-family:system-ui,sans-serif;
   overflow-x:hidden;
+  position:relative;
 }
 
 .overlay{
@@ -27,18 +28,22 @@ body{
   padding-bottom:80px;
 }
 
-
 /* ==========================
    HEADER
 ========================== */
 
 #compact-header{
+
   position:sticky;
+
   top:0;
+
   z-index:10000;
 
   display:flex;
+
   align-items:center;
+
   gap:18px;
 
   padding:12px 18px;
@@ -48,10 +53,13 @@ body{
   border-bottom:2px solid #ff7b00;
 
   backdrop-filter:blur(8px);
+
 }
 
 #header-logo{
+
   width:80px;
+
   height:80px;
 
   object-fit:cover;
@@ -65,14 +73,19 @@ body{
   box-shadow:
   0 0 12px #ff7b00,
   0 0 30px rgba(255,123,0,.3);
+
 }
 
 #header-logo:hover{
+
   transform:scale(1.05);
+
 }
 
 #header-text h1{
+
   font-size:30px;
+
   font-weight:900;
 
   color:#ff7b00;
@@ -80,25 +93,33 @@ body{
   text-shadow:
   0 0 10px #ff7b00,
   0 0 20px #ff7b00;
+
 }
 
 #header-text p{
-  margin-top:4px;
-  color:#ddd;
-  font-size:15px;
-}
 
+  margin-top:4px;
+
+  color:#ddd;
+
+  font-size:15px;
+
+}
 
 /* ==========================
    SIDEBAR
 ========================== */
 
 #sidebar{
+
   position:fixed;
+
   top:0;
+
   left:-380px;
 
   width:350px;
+
   height:100vh;
 
   background:rgba(0,0,0,.99);
@@ -111,35 +132,44 @@ body{
 
   z-index:999999;
 
-  box-shadow:none;
 }
 
 #sidebar::after{
+
   content:"";
 
   position:absolute;
+
   top:0;
+
   right:0;
 
   width:3px;
+
   height:100%;
 
   background:#00c853;
 
   box-shadow:0 0 15px #00c853;
+
 }
 
 #sidebar.open{
+
   left:0;
+
 }
 
 #sidebar-close{
+
   position:absolute;
 
   top:10px;
+
   right:16px;
 
   font-size:34px;
+
   font-weight:900;
 
   cursor:pointer;
@@ -148,9 +178,11 @@ body{
 
   text-shadow:
   0 0 10px #ff7b00;
+
 }
 
 #sidebar a{
+
   display:block;
 
   color:#00e676;
@@ -158,6 +190,7 @@ body{
   text-decoration:none;
 
   font-size:20px;
+
   font-weight:700;
 
   padding:17px 0;
@@ -165,19 +198,23 @@ body{
   border-bottom:1px solid #222;
 
   transition:.2s;
+
 }
 
 #sidebar a:hover{
-  color:#ff7b00;
-  padding-left:10px;
-}
 
+  color:#ff7b00;
+
+  padding-left:10px;
+
+}
 
 /* ==========================
    BUTTONS
 ========================== */
 
 .btn{
+
   display:inline-block;
 
   padding:14px 22px;
@@ -189,66 +226,91 @@ body{
   font-weight:800;
 
   transition:.25s;
+
 }
 
 .btn:hover{
+
   transform:
   translateY(-3px)
   scale(1.03);
+
 }
 
 .primary{
+
   background:#ff7b00;
+
   color:#000;
+
   border:2px solid #ff7b00;
+
 }
 
 .secondary{
+
   background:#111;
+
   color:#fff;
+
   border:2px solid #00c853;
+
 }
 
 .primary:hover{
+
   box-shadow:0 0 20px #ff7b00;
+
 }
 
 .secondary:hover{
-  box-shadow:0 0 20px #00c853;
-}
 
+  box-shadow:0 0 20px #00c853;
+
+}
 
 /* ==========================
    TOP BUTTON AREA
 ========================== */
 
 .site-header{
+
   text-align:center;
+
   padding:40px 20px;
+
 }
 
 .header-buttons{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:15px;
-}
 
+  display:flex;
+
+  justify-content:center;
+
+  flex-wrap:wrap;
+
+  gap:15px;
+
+}
 
 /* ==========================
    INTRO SECTION
 ========================== */
 
 .intro-section{
+
   max-width:1000px;
+
   margin:auto;
 
   text-align:center;
 
   padding:50px 25px;
+
 }
 
 .intro-section h2{
+
   font-size:40px;
 
   margin-bottom:20px;
@@ -256,10 +318,13 @@ body{
   color:#ff7b00;
 
   text-shadow:0 0 15px #ff7b00;
+
 }
 
 .intro-section p{
+
   font-size:19px;
+
   line-height:1.8;
 
   max-width:900px;
@@ -267,31 +332,39 @@ body{
   margin:18px auto;
 
   color:#eee;
+
 }
 
 .path-buttons{
+
   display:flex;
+
   justify-content:center;
+
   gap:15px;
+
   flex-wrap:wrap;
 
   margin-top:30px;
-}
 
+}
 
 /* ==========================
    GENERAL SECTIONS
 ========================== */
 
 .section{
+
   max-width:1350px;
 
   margin:auto;
 
   padding:50px 25px;
+
 }
 
 .section h2{
+
   text-align:center;
 
   font-size:34px;
@@ -302,14 +375,15 @@ body{
 
   text-shadow:
   0 0 12px #00c853;
-}
 
+}
 
 /* ==========================
    RAPPELLING SECTION
 ========================== */
 
 .rappel-section{
+
   border:3px solid #ff7b00;
 
   border-radius:24px;
@@ -323,28 +397,30 @@ body{
 
   box-shadow:
   0 0 25px rgba(255,123,0,.25);
-}
 
+}
 
 /* ==========================
    GRID
 ========================== */
 
 .category-grid{
+
   display:grid;
 
   grid-template-columns:
   repeat(auto-fit,minmax(320px,1fr));
 
   gap:25px;
-}
 
+}
 
 /* ==========================
    CARDS
 ========================== */
 
 .category-card{
+
   display:block;
 
   text-decoration:none;
@@ -367,32 +443,46 @@ body{
   transition:.25s;
 
   padding:20px;
+
 }
 
 .category-card:hover{
+
   transform:
   translateY(-8px);
+
 }
 
 .category-card h3{
+
   margin-bottom:12px;
 
   font-size:26px;
+
   font-weight:900;
+
 }
 
 .category-card ul{
+
   padding-left:22px;
+
   margin-bottom:18px;
+
 }
 
 .category-card li{
+
   margin-bottom:7px;
+
   line-height:1.6;
+
 }
 
 .category-card img{
+
   width:100%;
+
   height:260px;
 
   display:block;
@@ -404,12 +494,14 @@ body{
   border:2px solid rgba(255,255,255,.08);
 
   transition:.3s;
+
 }
 
 .category-card:hover img{
-  transform:scale(1.03);
-}
 
+  transform:scale(1.03);
+
+}
 
 /* ==========================
    CARD COLORS
@@ -455,26 +547,32 @@ body{
   box-shadow:0 0 18px rgba(0,216,255,.2);
 }
 
-
 /* ==========================
    FOOTER
 ========================== */
 
 .site-footer{
+
   text-align:center;
 
   padding:50px 20px;
 
   border-top:2px solid #ff7b00;
+
 }
 
 .site-footer p{
+
   margin-top:10px;
+
 }
 
 .site-footer a{
+
   text-decoration:none;
+
   font-weight:700;
+
 }
 
 .site-footer p:nth-child(2) a{
@@ -490,6 +588,7 @@ body{
 }
 
 #treeLogoBottom{
+
   display:block;
 
   margin:20px auto;
@@ -497,69 +596,91 @@ body{
   height:140px;
 
   filter:
-  drop-shadow(0 0 14px #ff7b00);
+  drop-shadow(
+  0 0 14px #ff7b00);
+
 }
 
-
 /* ==========================
-   LEAVES
+   EMOJI LEAVES
 ========================== */
 
-#leaf-container .leaf{
+#leaf-container{
+
   position:fixed;
 
-  top:-50px;
+  inset:0;
 
-  width:18px;
-  height:18px;
+  overflow:hidden;
 
-  border-radius:50%;
-
-  background:#ff7b00;
-
-  opacity:.8;
+  pointer-events:none;
 
   z-index:1;
 
+}
+
+#leaf-container .leaf{
+
+  position:fixed;
+
+  top:-80px;
+
+  font-size:28px;
+
+  pointer-events:none;
+
+  opacity:.85;
+
   animation:fall linear infinite;
+
 }
 
 @keyframes fall{
 
   from{
+
     transform:
     translateY(0)
     rotate(0deg);
+
   }
 
   to{
+
     transform:
     translateY(120vh)
-    rotate(360deg);
+    rotate(720deg);
+
   }
 
 }
-
 
 /* ==========================
    SQUIRREL CHAT
 ========================== */
 
 #squirrelChat{
+
   position:fixed;
 
   right:20px;
+
   bottom:20px;
 
   display:flex;
+
   flex-direction:column;
+
   align-items:center;
 
   z-index:999999;
+
 }
 
 #squirrelChatBtn{
+
   width:65px;
+
   height:65px;
 
   object-fit:cover;
@@ -570,9 +691,11 @@ body{
 
   box-shadow:
   0 0 14px #ff7b00;
+
 }
 
 #squirrelBubble{
+
   display:none;
 
   flex-direction:column;
@@ -588,20 +711,27 @@ body{
   background:rgba(0,0,0,.97);
 
   border:2px solid #ff7b00;
+
 }
 
 #squirrelBubble.open{
+
   display:flex;
+
 }
 
 #squirrelMessages{
+
   max-height:220px;
+
   overflow-y:auto;
 
   margin-bottom:10px;
+
 }
 
 #squirrelInput{
+
   width:100%;
 
   padding:12px;
@@ -615,8 +745,8 @@ body{
   background:#111;
 
   color:#fff;
-}
 
+}
 
 /* ==========================
    MOBILE
