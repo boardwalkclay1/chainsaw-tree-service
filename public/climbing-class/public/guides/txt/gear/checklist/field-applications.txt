@@ -1,0 +1,155 @@
+========================================================
+FIELD APPLICATIONS CHECKLIST
+========================================================
+
+COMPLETE CLIMBING SYSTEM CHECK
+
+[ ] Harness inspected.
+
+[ ] Bridge inspected.
+
+[ ] Lifeline inspected.
+
+[ ] Carabiners inspected.
+
+[ ] Buckstrap inspected.
+
+[ ] Anchor point inspected.
+
+[ ] Climbing device inspected.
+
+[ ] Rope installed correctly.
+
+[ ] Equipment compatibility verified.
+
+========================================================
+TREE ACCESS CHECKLIST
+========================================================
+
+[ ] Anchor point selected.
+
+[ ] Throwline installed.
+
+[ ] Lifeline installed.
+
+[ ] Rope path inspected.
+
+[ ] Climber attached.
+
+[ ] System function checked.
+
+[ ] Emergency plan reviewed.
+
+[ ] Ground support established.
+
+========================================================
+WORK POSITIONING CHECKLIST
+========================================================
+
+[ ] Stable position achieved.
+
+[ ] Buckstrap attached correctly.
+
+[ ] Side D-rings utilized properly.
+
+[ ] Continuous tie-in maintained.
+
+[ ] Equipment accessible.
+
+[ ] Comfortable working position established.
+
+[ ] Hands-free position verified.
+
+========================================================
+CANOPY MOVEMENT CHECKLIST
+========================================================
+
+[ ] Rope path monitored.
+
+[ ] Equipment organized.
+
+[ ] Connections verified.
+
+[ ] Slack managed.
+
+[ ] Attachment points maintained.
+
+[ ] Movement planned before execution.
+
+========================================================
+TREE REMOVAL CHECKLIST
+========================================================
+
+[ ] Spikes inspected.
+
+[ ] Buckstrap inspected.
+
+[ ] Rigging equipment inspected.
+
+[ ] Climbing system inspected.
+
+[ ] Drop zone established.
+
+[ ] Escape route identified.
+
+[ ] Ground crew briefed.
+
+[ ] Communication established.
+
+========================================================
+RIGGING OPERATION CHECKLIST
+========================================================
+
+[ ] Load evaluated.
+
+[ ] Rope selected correctly.
+
+[ ] Hardware inspected.
+
+[ ] Rigging block inspected.
+
+[ ] Anchor inspected.
+
+[ ] Communication plan established.
+
+[ ] Lowering plan established.
+
+[ ] Landing zone established.
+
+========================================================
+STORM RESPONSE CHECKLIST
+========================================================
+
+[ ] Tree stability assessed.
+
+[ ] Overhead hazards identified.
+
+[ ] Root plate inspected.
+
+[ ] Anchor points evaluated.
+
+[ ] Damaged limbs located.
+
+[ ] Equipment inspected.
+
+[ ] Backup plans reviewed.
+
+========================================================
+AERIAL RESCUE CHECKLIST
+========================================================
+
+[ ] Rescue equipment available.
+
+[ ] Rescue plan understood.
+
+[ ] Crew trained.
+
+[ ] Communication available.
+
+[ ] Access route identified.
+
+[ ] Victim access evaluated.
+
+========================================================
+END OF CHECKLIST
+========================================================
