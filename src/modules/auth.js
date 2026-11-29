@@ -1,25 +1,34 @@
-// ============================================================
-// AUTH MODULE
-// ============================================================
+const AUTH_KEY = "chainsaw_auth";
 
-import { json, body } from "../utils.js";
+export function login(user){
 
-export async function login(request, env) {
-  const data = await body(request);
+localStorage.setItem(
+AUTH_KEY,
+JSON.stringify(user)
+);
 
-  const user = await env.DB.prepare(
-    "SELECT id, email FROM users WHERE email = ? AND password = ?"
-  ).bind(data.email, data.password).first();
-
-  if (!user) return json({ error: "Invalid login" }, 401);
-
-  return json(user);
 }
 
-export async function me() {
-  return json({
-    id: 1,
-    email: "admin@chainsawclay.com",
-    role: "admin"
-  });
+export function logout(){
+
+localStorage.removeItem(
+AUTH_KEY
+);
+
+window.location.reload();
+
+}
+
+export function getUser(){
+
+return JSON.parse(
+localStorage.getItem(AUTH_KEY) || "null"
+);
+
+}
+
+export function isLoggedIn(){
+
+return !!getUser();
+
 }
