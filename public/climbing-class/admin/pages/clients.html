@@ -8,7 +8,11 @@
 <meta name="viewport"
 content="width=device-width, initial-scale=1">
 
-<title>Clients</title>
+<title>
+
+🤝 Client Command Center
+
+</title>
 
 <link rel="stylesheet"
 href="/climbing-class/admin/admin.css">
@@ -17,17 +21,58 @@ href="/climbing-class/admin/admin.css">
 
 <body>
 
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+
 <header class="admin-header">
 
-<h1>Client Management</h1>
+<img
+src="/img/tree-service-logo.png"
+class="admin-logo"
+alt="Chainsaw Clay Tree Service">
+
+<h1>
+
+🤝 CLIENT COMMAND CENTER
+
+</h1>
 
 <nav>
 
-<a href="dashboard.html">Dashboard</a>
-<a href="clients.html">Clients</a>
-<a href="students.html">Students</a>
-<a href="messages.html">Messages</a>
-<a href="calendar.html">Calendar</a>
+<a href="dashboard.html">
+🏠 Dashboard
+</a>
+
+<a href="lead-board.html">
+📋 Leads
+</a>
+
+<a href="clients.html">
+🤝 Clients
+</a>
+
+<a href="estimates.html">
+🧾 Estimates
+</a>
+
+<a href="jobs.html">
+🌳 Jobs
+</a>
+
+<a href="messages.html">
+💬 Messages
+</a>
+
+<a href="calendar.html">
+📅 Calendar
+</a>
+
+<a href="payments.html">
+💰 Payments
+</a>
 
 </nav>
 
@@ -37,16 +82,190 @@ href="/climbing-class/admin/admin.css">
 
 <section class="card">
 
+<h2>
+
+🔍 Search Customers
+
+</h2>
+
 <input
 type="search"
 id="clientSearch"
-placeholder="Search clients">
+placeholder="Search by name, phone, email, address...">
 
 </section>
 
 <section class="card">
 
-<h2>All Estimates</h2>
+<h2>
+
+📊 Client Snapshot
+
+</h2>
+
+<div id="dashboard-stats">
+
+<div class="stat-card">
+
+<h3>
+
+📋 Total Leads
+
+</h3>
+
+<span id="leadCount">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+📞 Contacted
+
+</h3>
+
+<span id="contactedCount">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+🌳 Active Jobs
+
+</h3>
+
+<span id="activeJobCount">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+✅ Completed
+
+</h3>
+
+<span id="completedCount">
+
+0
+
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+⚡ Quick Client Actions
+
+</h2>
+
+<div id="dashboard-stats">
+
+<div class="stat-card">
+
+<a href="estimates.html">
+
+🧾
+
+<br><br>
+
+Estimate Requests
+
+</a>
+
+</div>
+
+<div class="stat-card">
+
+<a href="jobs.html">
+
+🌳
+
+<br><br>
+
+Manage Jobs
+
+</a>
+
+</div>
+
+<div class="stat-card">
+
+<a href="messages.html">
+
+💬
+
+<br><br>
+
+Send Message
+
+</a>
+
+</div>
+
+<div class="stat-card">
+
+<a href="calendar.html">
+
+📅
+
+<br><br>
+
+Schedule Work
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🌲 New Estimate Requests
+
+</h2>
+
+<div id="newLeads">
+
+Loading Estimates...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🤝 Client Directory
+
+</h2>
 
 <div id="clientList">
 
@@ -56,10 +275,85 @@ Loading Clients...
 
 </section>
 
+<section class="card">
+
+<h2>
+
+📍 Upcoming Work
+
+</h2>
+
+<div id="upcomingJobs">
+
+Loading Jobs...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+💬 Recent Communication
+
+</h2>
+
+<div id="clientMessages">
+
+Loading Messages...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🏆 Business Status
+
+</h2>
+
+<div class="admin-card">
+
+🌳 All estimate requests automatically flow here.
+
+</div>
+
+<div class="admin-card">
+
+📞 Contact information is stored automatically.
+
+</div>
+
+<div class="admin-card">
+
+📍 Job scheduling center.
+
+</div>
+
+<div class="admin-card">
+
+💬 Communication hub for all clients.
+
+</div>
+
+<div class="admin-card">
+
+📈 Future CRM analytics will appear here.
+
+</div>
+
+</section>
+
 </main>
 
-<script type="module"
-src="/climbing-class/admin/admin.js"></script>
+<script
+type="module"
+src="/climbing-class/admin/admin.js">
+</script>
 
 </body>
+
 </html>
