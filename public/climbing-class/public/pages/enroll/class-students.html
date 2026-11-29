@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Enrolled Students
+</title>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>
+
+Enrolled Students
+
+</h1>
+
+<div id="students">
+
+Loading...
+
+</div>
+
+</div>
+
+<script>
+
+const params =
+new URLSearchParams(
+window.location.search
+);
+
+const classId =
+params.get("id");
+
+async function loadStudents(){
+
+const response =
+await fetch(
+`/api/students?id=${classId}`
+);
+
+const students =
+await response.json();
+
+document
+.getElementById(
+"students"
+)
+.innerHTML =
+
+students.map(
+s =>
+
+`
+<div class="category-card">
+
+<h3>${s.name}</h3>
+
+<p>${s.email}</p>
+
+<p>${s.phone}</p>
+
+</div>
+`
+
+).join("");
+
+}
+
+loadStudents();
+
+</script>
+
+</body>
+</html>
