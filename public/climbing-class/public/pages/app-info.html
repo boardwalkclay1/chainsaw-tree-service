@@ -1,440 +1,635 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <title>About Chainsaws & Climbing – Chainsaw Clay</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-  <!-- SOCIAL PREVIEW -->
-  <meta property="og:title" content="Chainsaw Clay's Chainsaw & Climbing Training">
-  <meta property="og:description" content="Deep training on throwball, gear, safety, climbing and cutting techniques, and surviving the tree industry.">
-  <meta property="og:image" content="https://chainsawclay.com/img/social-preview.jpg">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://chainsawclay.com/about-chainsaws-climbing.html">
+<meta charset="UTF-8">
 
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Chainsaw Clay's Chainsaw & Climbing Training">
-  <meta name="twitter:description" content="Learn real throwball, gear, safety, climbing and cutting techniques from a real climber.">
-  <meta name="twitter:image" content="https://chainsawclay.com/img/social-preview.jpg">
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
 
-  <link rel="icon" type="image/x-icon" href="/climbing-class/public/climb-logo.jpg">
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Staatliches&display=swap" rel="stylesheet">
+<title>
+About Chainsaws & Climbing | Chainsaw Clay Academy
+</title>
 
-  <style>
-    body {
-      margin: 0;
-      padding: 0;
-      background: #000 url('img/tree-service-bg.jpg') no-repeat center center fixed;
-      background-size: cover;
-      color: #fff;
-      font-family: 'Anton', sans-serif;
-      overflow-x: hidden;
-    }
+<meta
+name="description"
+content="Professional arborist climbing, rope systems, throwline mastery, chainsaw operations, rigging, safety, communication, business skills and survival in the tree industry.">
 
-    /* TOP CONTACT BAR */
-    #top-contact {
-      width: 100%;
-      background: #000;
-      padding: 12px 20px;
-      text-align: center;
-      font-size: 1.1rem;
-      color: #ff7b00;
-      border-bottom: 2px solid #ff7b00;
-      text-shadow: 0 0 10px #ff7b00;
-    }
+<meta
+property="og:type"
+content="website">
 
-    /* HEADER / BURGER */
-    header {
-      width: 100%;
-      background: rgba(0,0,0,0.85);
-      border-bottom: 2px solid #ff7b00;
-      position: sticky;
-      top: 0;
-      z-index: 999;
-    }
+<meta
+property="og:title"
+content="🌲 Chainsaw Clay Academy">
 
-    .nav-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 20px;
-    }
+<meta
+property="og:description"
+content="Real climbing. Real chainsaws. Real arborist training. Learn throwline systems, climbing, cutting, rigging, safety and industry survival.">
 
-    .logo-burger {
-      height: 60px;
-      width: auto;
-      filter: drop-shadow(0 0 14px #ff7b00);
-      cursor: pointer;
-    }
+<meta
+property="og:image"
+content="https://chainsawclay.com/img/social/training-preview.jpg">
 
-    /* hide the checkbox */
-    #nav-toggle {
-      display: none;
-    }
+<meta
+property="og:url"
+content="https://chainsawclay.com/about-chainsaws-climbing.html">
 
-    .nav-links {
-      display: flex;
-      gap: 18px;
-    }
+<meta
+property="og:site_name"
+content="Chainsaw Clay">
 
-    .nav-links a {
-      color: #ff7b00;
-      text-decoration: none;
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 2px solid #ff7b00;
-      background: rgba(20,20,20,0.9);
-      font-size: 0.95rem;
-    }
+<meta
+name="twitter:card"
+content="summary_large_image">
 
-    @media(max-width: 768px) {
-      .nav-links {
-        position: absolute;
-        top: 70px;
-        left: 0;
-        right: 0;
-        background: rgba(0,0,0,0.95);
-        flex-direction: column;
-        align-items: center;
-        padding: 12px 0;
-        display: none;
-      }
+<meta
+name="twitter:title"
+content="🌲 Chainsaw Clay Academy">
 
-      #nav-toggle:checked ~ .nav-links {
-        display: flex;
-      }
-    }
+<meta
+name="twitter:description"
+content="Professional arborist training and real-world climbing education.">
 
-    /* MAIN WRAPPER */
-    #content {
-      max-width: 1100px;
-      margin: 40px auto 80px;
-      padding: 0 20px 40px;
-      background: rgba(0,0,0,0.78);
-      border-radius: 18px;
-      border: 2px solid #ff7b00;
-    }
+<meta
+name="twitter:image"
+content="https://chainsawclay.com/img/social/training-preview.jpg">
 
-    h1 {
-      text-align: center;
-      margin-top: 30px;
-      margin-bottom: 10px;
-      font-size: 2.6rem;
-    }
+<link
+rel="icon"
+href="/climbing-class/public/climb-logo.jpg">
 
-    .subtitle {
-      text-align: center;
-      margin-bottom: 30px;
-      color: #ff7b00;
-      font-size: 1.1rem;
-    }
+<link
+rel="stylesheet"
+href="/index.css">
 
-    /* DROPDOWNS */
-    details {
-      margin: 18px 0;
-      border-radius: 12px;
-      border: 2px solid #ff7b00;
-      background: rgba(10,10,10,0.9);
-      padding: 12px 16px;
-    }
-
-    summary {
-      cursor: pointer;
-      font-size: 1.2rem;
-      color: #ff7b00;
-      outline: none;
-    }
-
-    details[open] {
-      box-shadow: 0 0 18px rgba(255,123,0,0.6);
-    }
-
-    .section-body {
-      margin-top: 12px;
-      font-family: 'Staatliches', sans-serif;
-      letter-spacing: 0.6px;
-      line-height: 1.5;
-      font-size: 1.02rem;
-      color: #f5f5f5;
-    }
-
-    .quote {
-      margin: 18px 0;
-      padding: 10px 16px;
-      border-left: 4px solid #ff7b00;
-      background: rgba(0,0,0,0.7);
-      font-style: italic;
-    }
-
-    .course-link {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      border: 2px solid #ff7b00;
-      color: #ff7b00;
-      text-decoration: none;
-      font-size: 0.95rem;
-      background: rgba(0,0,0,0.8);
-    }
-
-    .course-link:hover {
-      background: #ff7b00;
-      color: #000;
-    }
-
-    .section-heading {
-      margin-top: 30px;
-      font-size: 1.6rem;
-      color: #ff7b00;
-      text-align: center;
-    }
-
-    footer {
-      text-align: center;
-      padding: 30px 20px 40px;
-      color: #d1d1d1;
-      font-family: 'Staatliches', sans-serif;
-    }
-  </style>
 </head>
 
-<body>
+<body class="academy">
 
-<div id="top-contact">
-  📞 (470)-695-2055 &nbsp; | &nbsp; ✉️ support@chainsawclay.com
+<div id="bg-lock"></div>
+
+<div id="top-bar">
+
+<div id="top-left">
+
+<img
+src="/climbing-class/public/climb-logo.jpg"
+id="climb-logo-top"
+alt="Chainsaw Clay Academy">
+
+<div id="top-contact-stack">
+
+<div class="stack-item">
+📞 (470) 695-2055
 </div>
 
-<header>
-  <div class="nav-inner">
-    <!-- burger: logo acts as toggle on mobile -->
-    <label for="nav-toggle">
-      <img src="/climbing-class/public/climb-logo.jpg" alt="Chainsaw Clay Logo" class="logo-burger">
-    </label>
-    <input type="checkbox" id="nav-toggle">
+<div class="stack-item">
+✉️ support@chainsawclay.com
+</div>
 
-    <nav class="nav-links">
-      <a href="#throwball">Throwball Training</a>
-      <a href="#gear-safety">Gear & Safety</a>
-      <a href="#climbing-techniques">Climbing Techniques</a>
-      <a href="#cutting-techniques">Cutting Techniques</a>
-      <a href="#industry">Tree Industry Survival</a>
-    </nav>
-  </div>
-</header>
+</div>
 
-<main id="content">
-  <h1>About Chainsaws & Climbing</h1>
-  <p class="subtitle">
-    Real canopy training, real chainsaw control, and real survival skills for the tree industry.
-  </p>
+</div>
 
-  <div class="quote">
-    “You can’t always spike a tree.” — Chainsaw Clay
-  </div>
+</div>
 
-  <p class="section-body">
-    I’ve been climbing longer than I can remember. The canopy became normal before the ground ever did.
-    This page breaks down the heavy details behind how I climb, cut, move, and survive in the tree world—
-    and how you can learn the same systems through focused courses.
-  </p>
+<div id="main-menu">
 
-  <!-- THROWBALL -->
-  <h2 id="throwball" class="section-heading">Throwball Techniques & Canopy Access</h2>
+<div id="main-menu-inner">
 
-  <details>
-    <summary>Why throwball technique is everything</summary>
-    <div class="section-body">
-      Throwball is the first real decision you make on a tree. It decides your tie-in point, your rope path,
-      your swing options, and your escape routes. A sloppy throwball means wasted time, bad angles, and
-      dangerous positions. A clean throwball means you own the canopy before you ever leave the ground.
-      <br><br>
-      In my training, we go deep into:
-      <ul>
-        <li>Choosing the right throwline and weight for different tree structures.</li>
-        <li>Reading branch unions and load paths before you ever set a line.</li>
-        <li>Building repeatable throw routines so you don’t “hope” for a good shot—you create it.</li>
-        <li>Managing tangles, friction points, and redirects so your rope runs clean.</li>
-        <li>Using throwball to set up future moves, rescues, and work positioning.</li>
-      </ul>
-      Throwball isn’t just “getting a rope in the tree.” It’s the first blueprint of the entire climb.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/throwball" class="course-link">Open Throwball Techniques Course</a>
-    </div>
-  </details>
+<button
+id="main-menu-close">
 
-  <details>
-    <summary>Advanced throwball scenarios & problem solving</summary>
-    <div class="section-body">
-      Real trees aren’t clean training trees. You’ll deal with storm damage, dead tops, rotten unions,
-      and tight urban spaces. We cover:
-      <ul>
-        <li>Setting lines in compromised crowns without loading weak wood.</li>
-        <li>Using multiple throwlines to build safe, redundant access in complex trees.</li>
-        <li>Throwball for removals vs. pruning vs. rescue—different goals, different lines.</li>
-        <li>Managing throwball in wind, rain, and tight backyards with limited space.</li>
-      </ul>
-      Every scenario is built to make you faster, safer, and more intentional with every shot.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/throwball-advanced" class="course-link">Advanced Throwball Scenarios Course</a>
-    </div>
-  </details>
+✕
 
-  <!-- GEAR & SAFETY -->
-  <h2 id="gear-safety" class="section-heading">Gear, Safety & System Building</h2>
+</button>
 
-  <details>
-    <summary>Building a real climbing system, not just buying gear</summary>
-    <div class="section-body">
-      Gear is only as safe as the system you build with it. In this training, we break down:
-      <ul>
-        <li>Harness selection based on your style, body, and typical jobs.</li>
-        <li>Ropes, friction devices, mechanicals, and how they interact with your movement.</li>
-        <li>Backup systems, redirects, and how to build redundancy without clutter.</li>
-        <li>Helmet, eye, ear, and leg protection that actually fits the way you work.</li>
-      </ul>
-      We don’t just list gear—we build a system that matches how you climb and cut.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/gear-safety" class="course-link">Gear & Safety System Course</a>
-    </div>
-  </details>
+<div class="menu-category">
 
-  <details>
-    <summary>Safety as a habit, not a checklist</summary>
-    <div class="section-body">
-      Safety in the tree industry is more than PPE and rules. It’s habits, awareness, and communication.
-      We go into:
-      <ul>
-        <li>Pre-climb mental checks: reading the tree, the crew, and the environment.</li>
-        <li>Building routines so you don’t skip critical steps when you’re tired or rushed.</li>
-        <li>Understanding how gear fails, how people fail, and how to catch both early.</li>
-        <li>Creating a culture where safety is normal, not annoying.</li>
-      </ul>
-      Safety is what lets you climb for decades, not just seasons.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/safety-habits" class="course-link">Safety Habits & Culture Course</a>
-    </div>
-  </details>
+🌲 Academy Navigation
 
-  <!-- CLIMBING TECHNIQUES -->
-  <h2 id="climbing-techniques" class="section-heading">Climbing Techniques & When to Use Them</h2>
+</div>
 
-  <details>
-    <summary>You can’t always spike a tree</summary>
-    <div class="section-body">
-      Spikes are a tool, not a lifestyle. You can’t always spike a tree—sometimes it’s illegal, sometimes
-      it’s unethical, and sometimes it destroys the very thing you’re supposed to be caring for.
-      <br><br>
-      We cover:
-      <ul>
-        <li>When spikes are appropriate: removals, dead trees, and specific hazard situations.</li>
-        <li>When spikes are absolutely wrong: live pruning, sensitive species, client expectations.</li>
-        <li>Rope-only access and movement for pruning and long-term tree health.</li>
-        <li>Transitioning between spike work and rope work without losing control or position.</li>
-      </ul>
-      The goal is to make you a climber who can work any tree, not just “spike trees.”
-      <br><br>
-      <a href="https://chainsawclay.com/courses/spikes-and-ethics" class="course-link">Spikes, Ethics & Rope-Only Climbing Course</a>
-    </div>
-  </details>
+<a href="#mission">
+Mission
+</a>
 
-  <details>
-    <summary>Movement, canopy flow & timing your techniques</summary>
-    <div class="section-body">
-      Different trees, different jobs, different techniques. You don’t climb a storm-damaged oak the same
-      way you climb a healthy maple for pruning. We go deep into:
-      <ul>
-        <li>Single rope vs. moving rope and when each shines.</li>
-        <li>Using redirects, midline anchors, and canopy anchors to control swing and reach.</li>
-        <li>Reading limb structure so you move with the tree, not against it.</li>
-        <li>Building “flow routes” through the canopy to minimize repositioning and fatigue.</li>
-      </ul>
-      Climbing becomes less about fighting the tree and more about moving with it.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/canopy-flow" class="course-link">Canopy Flow & Movement Course</a>
-    </div>
-  </details>
+<a href="#throwline">
+Throwline Mastery
+</a>
 
-  <!-- CUTTING TECHNIQUES -->
-  <h2 id="cutting-techniques" class="section-heading">Cutting Techniques for Climbers & Ground</h2>
+<a href="#gear">
+Gear & Safety
+</a>
 
-  <details>
-    <summary>Tree climber cutting vs. ground cutting</summary>
-    <div class="section-body">
-      Tree climber cutting techniques are a lot different and will make you a better, safer, faster cutter
-      on the ground. When you cut in the canopy, you’re balancing:
-      <ul>
-        <li>Weight distribution and swing paths of limbs.</li>
-        <li>Rope tension, taglines, and rigging forces.</li>
-        <li>Your own position, lanyard, and escape routes.</li>
-      </ul>
-      Learning to cut in the tree forces you to think about physics, angles, and consequences. That mindset
-      makes your ground cuts sharper, safer, and more intentional.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/climber-cutting" class="course-link">Tree Climber Cutting Techniques Course</a>
-    </div>
-  </details>
+<a href="#climbing">
+Climbing Systems
+</a>
 
-  <details>
-    <summary>Advanced rigging cuts, balance cuts & control</summary>
-    <div class="section-body">
-      We go into:
-      <ul>
-        <li>Balance cuts that keep limbs stable until you’re ready to move them.</li>
-        <li>Step cuts, snap cuts, and controlled releases in tight spaces.</li>
-        <li>Working with friction devices, blocks, and natural crotch rigging.</li>
-        <li>Managing saw position, body position, and rope position at the same time.</li>
-      </ul>
-      The goal is simple: every cut is intentional, controlled, and predictable.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/rigging-cuts" class="course-link">Rigging & Balance Cuts Course</a>
-    </div>
-  </details>
+<a href="#cutting">
+Cutting Techniques
+</a>
 
-  <!-- INDUSTRY / CLIENTS / SURVIVAL -->
-  <h2 id="industry" class="section-heading">Navigating the Tree Industry & Clients</h2>
+<a href="#industry">
+Industry Survival
+</a>
 
-  <details>
-    <summary>Surviving the people, the clients, and the business</summary>
-    <div class="section-body">
-      Knowing how to climb and cut is only half of it. The tree industry is full of personalities, egos,
-      shortcuts, and pressure. You need to know how to:
-      <ul>
-        <li>Read crews and companies—who’s safe, who’s reckless, who’s worth working with.</li>
-        <li>Protect your name when others don’t care about theirs.</li>
-        <li>Walk away from bad jobs and bad clients without burning your future.</li>
-        <li>Build a reputation for honesty, safety, and real skill.</li>
-      </ul>
-      Your name is your harness—you fall with it or you climb with it.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/industry-survival" class="course-link">Tree Industry Survival Course</a>
-    </div>
-  </details>
+<a href="#students">
+Student Success
+</a>
 
-  <details>
-    <summary>Finding clients, communicating, and keeping a good name</summary>
-    <div class="section-body">
-      Communication is a safety tool. When clients understand what you’re doing and why, they trust you,
-      pay you, and recommend you. We cover:
-      <ul>
-        <li>Explaining risk and process in plain language clients actually understand.</li>
-        <li>Setting expectations so “surprises” don’t become arguments.</li>
-        <li>Using photos, videos, and simple diagrams to show what you’re planning.</li>
-        <li>Following up, staying reachable, and being the climber they call first.</li>
-      </ul>
-      A good name in this business is built one conversation, one job, one climb at a time.
-      <br><br>
-      <a href="https://chainsawclay.com/courses/client-communication" class="course-link">Client Communication & Reputation Course</a>
-    </div>
-  </details>
-</main>
+<a href="#courses">
+Courses
+</a>
+
+</div>
+
+</div>
+
+<section id="hero">
+
+<div class="section-header">
+
+<img
+src="/climbing-class/public/climb-logo.jpg"
+class="section-logo"
+alt="Chainsaw Clay Academy">
+
+<div>
+
+<h1 class="hero-title">
+
+Chainsaws, Climbing &
+Industry Survival
+
+</h1>
+
+<p class="hero-tagline">
+
+Real canopy movement.
+Real cutting.
+Real tree work.
+Real lessons learned.
+
+</p>
+
+</div>
+
+</div>
+
+<img
+src="/img/social/training-preview.jpg"
+class="section-photo climbing"
+alt="Chainsaw Clay Training">
+
+</section>
+
+<section
+id="mission"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🌲 Why Learn From Me?
+
+</h2>
+
+<p>
+
+I've spent years in trees,
+studying movement,
+rigging,
+gear,
+business,
+customer communication,
+and survival in one of the toughest industries there is.
+
+This academy is everything I wish someone handed me when I started.
+
+</p>
+
+<details>
+
+<summary>
+
+Open My Philosophy
+
+</summary>
+
+<p>
+
+Learn skills.
+
+Understand why they work.
+
+Learn to communicate.
+
+Learn to stay safe.
+
+Learn to make money.
+
+Learn to build a name people trust.
+
+</p>
+
+</details>
+
+</section>
+
+<section
+id="throwline"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🪢 Throwline Mastery
+
+</h2>
+
+<p>
+
+Throwline systems control every climb.
+
+</p>
+
+<details>
+
+<summary>
+
+View Full Training
+
+</summary>
+
+<ul>
+
+<li>Tie-in point selection</li>
+
+<li>Throwline systems</li>
+
+<li>Anchor strategy</li>
+
+<li>Canopy access planning</li>
+
+<li>Problem solving</li>
+
+<li>Advanced redirects</li>
+
+<li>Storm damage access</li>
+
+</ul>
+
+</details>
+
+</section>
+
+<section
+id="gear"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🦺 Gear & Safety Systems
+
+</h2>
+
+<p>
+
+Learn how gear works together
+instead of simply buying equipment.
+
+</p>
+
+<details>
+
+<summary>
+
+View Full Training
+
+</summary>
+
+<ul>
+
+<li>Harness systems</li>
+
+<li>Rope selection</li>
+
+<li>Mechanical devices</li>
+
+<li>PPE</li>
+
+<li>Redundancy systems</li>
+
+<li>Rescue readiness</li>
+
+<li>Work positioning</li>
+
+</ul>
+
+</details>
+
+</section>
+
+<section
+id="climbing"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🌳 Climbing Systems
+
+</h2>
+
+<p>
+
+Movement,
+efficiency,
+positioning,
+and understanding the tree.
+
+</p>
+
+<details>
+
+<summary>
+
+View Full Training
+
+</summary>
+
+<ul>
+
+<li>Moving rope systems</li>
+
+<li>Stationary rope systems</li>
+
+<li>Canopy redirects</li>
+
+<li>Limb walking</li>
+
+<li>Flow through the canopy</li>
+
+<li>Energy management</li>
+
+<li>Tree reading skills</li>
+
+</ul>
+
+</details>
+
+</section>
+
+<section
+id="cutting"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🪚 Cutting Techniques
+
+</h2>
+
+<p>
+
+Climber cutting and ground cutting are very different skills.
+
+</p>
+
+<details>
+
+<summary>
+
+View Full Training
+
+</summary>
+
+<ul>
+
+<li>Balance cuts</li>
+
+<li>Step cuts</li>
+
+<li>Rigging cuts</li>
+
+<li>Tip loads</li>
+
+<li>Swing management</li>
+
+<li>Saw positioning</li>
+
+<li>Advanced removals</li>
+
+</ul>
+
+</details>
+
+</section>
+
+<section
+id="industry"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🏆 Tree Industry Survival
+
+</h2>
+
+<p>
+
+The technical side is only half the battle.
+
+</p>
+
+<details>
+
+<summary>
+
+View Full Training
+
+</summary>
+
+<ul>
+
+<li>Finding work</li>
+
+<li>Managing crews</li>
+
+<li>Client communication</li>
+
+<li>Business systems</li>
+
+<li>Reputation management</li>
+
+<li>Pricing services</li>
+
+<li>Career growth</li>
+
+</ul>
+
+</details>
+
+</section>
+
+<section
+id="students"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+🎓 Student Success
+
+</h2>
+
+<p>
+
+Students gain access to structured education,
+resources,
+future certifications,
+and ongoing support.
+
+</p>
+
+<div class="section-links">
+
+<a
+href="/gallery.html"
+class="link-btn">
+
+📸 Student Gallery
+
+</a>
+
+<a
+href="/videos.html"
+class="link-btn">
+
+🎥 Student Videos
+
+</a>
+
+</div>
+
+</section>
+
+<section
+id="courses"
+class="equipment-card">
+
+<h2 class="orange-text">
+
+📚 Available Courses
+
+</h2>
+
+<div class="section-links">
+
+<a
+href="/courses/throwline"
+class="link-btn">
+
+🪢 Throwline
+
+</a>
+
+<a
+href="/courses/gear-safety"
+class="link-btn">
+
+🦺 Gear & Safety
+
+</a>
+
+<a
+href="/courses/climbing-systems"
+class="link-btn">
+
+🌳 Climbing
+
+</a>
+
+<a
+href="/courses/cutting"
+class="link-btn">
+
+🪚 Cutting
+
+</a>
+
+<a
+href="/courses/industry-survival"
+class="link-btn">
+
+🏆 Industry Survival
+
+</a>
+
+</div>
+
+</section>
 
 <footer>
-  Chainsaw Clay — Climbing longer than I can remember.  
-  Learn the canopy, learn the saw, learn the industry.
+
+<p>
+
+🌲 Chainsaw Clay Academy
+
+</p>
+
+<p>
+
+Learn the tree.
+Learn the rope.
+Learn the saw.
+Learn the business.
+
+</p>
+
 </footer>
 
+<script>
+
+const logo =
+document.getElementById(
+"climb-logo-top"
+);
+
+const menu =
+document.getElementById(
+"main-menu"
+);
+
+const closeBtn =
+document.getElementById(
+"main-menu-close"
+);
+
+logo.addEventListener(
+"click",
+() => {
+
+menu.classList.add(
+"open"
+);
+
+}
+);
+
+closeBtn.addEventListener(
+"click",
+() => {
+
+menu.classList.remove(
+"open"
+);
+
+}
+);
+
+</script>
+
 </body>
+
 </html>
