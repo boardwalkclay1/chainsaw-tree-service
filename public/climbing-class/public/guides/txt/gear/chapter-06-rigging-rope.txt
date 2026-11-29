@@ -1,0 +1,436 @@
+========================================================
+CHAPTER 6
+RIGGING ROPE
+========================================================
+
+OVERVIEW
+
+Rigging rope is one of the most important
+pieces of equipment in professional tree work.
+
+While climbing ropes support climbers,
+rigging ropes support moving wood.
+
+This distinction is extremely important.
+
+Many new climbers mistakenly believe ropes
+are interchangeable.
+
+They are not.
+
+Rigging systems experience forces,
+shock loads,
+abrasion,
+and impacts that differ significantly from
+traditional climbing operations.
+
+Understanding rigging rope selection,
+inspection,
+storage,
+and application is an essential skill for
+professional arborists.
+
+========================================================
+WHY RIGGING ROPE MATTERS
+========================================================
+
+Rigging rope allows crews to control wood.
+
+Without rigging rope,
+sections of wood may:
+
+Fall freely
+
+Damage property
+
+Damage structures
+
+Damage equipment
+
+Injure workers
+
+Injure bystanders
+
+A properly selected rigging system allows
+controlled movement and increased safety.
+
+========================================================
+CLIMBING ROPE VS RIGGING ROPE
+========================================================
+
+Many students confuse climbing rope
+and rigging rope.
+
+They are designed for completely
+different purposes.
+
+--------------------------------------------------------
+
+Climbing Rope
+
+Supports people
+
+Life support equipment
+
+Used for ascending
+
+Used for descending
+
+Used for positioning
+
+--------------------------------------------------------
+
+Rigging Rope
+
+Supports wood
+
+Supports loads
+
+Used with lowering systems
+
+Used with rigging blocks
+
+Used with speedlines
+
+Not intended for life support
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Climbing Rope vs Rigging Rope Comparison
+
+========================================================
+HOW RIGGING ROPE WORKS
+========================================================
+
+Rigging rope transfers force.
+
+The rope allows crews to:
+
+Control descent
+
+Manage loads
+
+Reduce impact
+
+Redirect movement
+
+Create mechanical advantage
+
+Improve worksite efficiency
+
+Rigging ropes often operate under
+higher loads than climbers realize.
+
+Understanding force management is critical.
+
+========================================================
+COMMON ROPE CONSTRUCTIONS
+========================================================
+
+Rigging ropes are available in multiple
+construction styles.
+
+--------------------------------------------------------
+
+Double Braid
+
+Strong
+
+Durable
+
+Excellent abrasion resistance
+
+Common in arboriculture
+
+--------------------------------------------------------
+
+Twelve Strand
+
+Flexible
+
+Easy handling
+
+Good for many applications
+
+--------------------------------------------------------
+
+Specialized Constructions
+
+Application specific
+
+High strength
+
+Enhanced performance
+
+========================================================
+ROPE DIAMETER
+========================================================
+
+Diameter affects performance.
+
+Larger ropes generally provide:
+
+Greater strength
+
+Greater durability
+
+More weight
+
+Smaller ropes generally provide:
+
+Lower weight
+
+Improved handling
+
+Reduced strength
+
+Selection should be based on:
+
+Expected loads
+
+Equipment compatibility
+
+Intended applications
+
+Manufacturer recommendations
+
+========================================================
+WORKING LOAD LIMIT
+========================================================
+
+One of the most important concepts
+in rigging is the Working Load Limit.
+
+The Working Load Limit is a safe
+operating load established below
+the rope's ultimate breaking strength.
+
+Professional rigging operations are based
+on safe working loads,
+not breaking strength.
+
+========================================================
+SHOCK LOADING
+========================================================
+
+Shock loading occurs when force is suddenly
+applied to a system.
+
+Examples:
+
+Dropping large wood
+
+Poor rigging practices
+
+Improper lowering
+
+Excessive slack
+
+Shock loading dramatically increases forces.
+
+Many rigging failures are related to
+shock loading.
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Shock Load Diagram
+
+========================================================
+ABRASION
+========================================================
+
+Abrasion is one of the most common threats
+to rigging rope service life.
+
+Abrasion may occur from:
+
+Tree bark
+
+Rigging blocks
+
+Hardware
+
+Ground contact
+
+Structures
+
+Equipment
+
+Repeated abrasion reduces rope lifespan.
+
+========================================================
+INSPECTION PROCEDURES
+========================================================
+
+Rigging rope inspections should occur:
+
+Before use
+
+Throughout the day
+
+After heavy loading
+
+During storage
+
+After incidents
+
+Inspect for:
+
+Cuts
+
+Abrasion
+
+Flat spots
+
+Contamination
+
+Glazing
+
+Diameter changes
+
+Core damage
+
+Discoloration
+
+========================================================
+
+IMAGE PLACEHOLDER
+
+Rigging Rope Inspection Example
+
+========================================================
+ROPE STORAGE
+========================================================
+
+Store ropes:
+
+Clean
+
+Dry
+
+Organized
+
+Protected from UV
+
+Protected from chemicals
+
+Protected from excessive heat
+
+Good storage extends rope life.
+
+========================================================
+RIGGING HARDWARE
+========================================================
+
+Rigging rope typically operates alongside:
+
+Rigging Blocks
+
+Pulleys
+
+Portawraps
+
+Lowering Devices
+
+Slings
+
+Carabiners
+
+Mechanical Advantage Systems
+
+Every component must be compatible.
+
+========================================================
+COMMON MISTAKES
+========================================================
+
+Using climbing rope for rigging
+
+Ignoring inspection procedures
+
+Overloading systems
+
+Shock loading
+
+Poor rope protection
+
+Improper storage
+
+Incorrect equipment selection
+
+Ignoring manufacturer recommendations
+
+Failure to understand forces
+
+Most equipment failures are the result
+of multiple small mistakes rather than
+a single mistake.
+
+========================================================
+FIELD APPLICATIONS
+========================================================
+
+Tree Removal
+
+Storm Cleanup
+
+Limb Lowering
+
+Speedline Systems
+
+Mechanical Advantage Systems
+
+Crane Operations
+
+Production Arboriculture
+
+Advanced Rigging Operations
+
+========================================================
+RETIREMENT CRITERIA
+========================================================
+
+Remove rigging rope from service if:
+
+Severe abrasion exists
+
+Core damage exists
+
+Chemical contamination exists
+
+Manufacturer requirements dictate retirement
+
+Inspection reveals unsafe conditions
+
+When uncertainty exists,
+retire the rope.
+
+Rigging equipment should never be gambled with.
+
+========================================================
+KEY TAKEAWAYS
+========================================================
+
+Rigging rope and climbing rope serve
+different purposes.
+
+Force management matters.
+
+Shock loading matters.
+
+Inspection matters.
+
+Storage matters.
+
+Equipment compatibility matters.
+
+Understanding rigging rope is a major step
+toward becoming a skilled arborist.
+
+========================================================
+END OF CHAPTER 6
+========================================================
