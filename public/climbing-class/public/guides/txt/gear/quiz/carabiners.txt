@@ -1,0 +1,287 @@
+========================================================
+CARABINER KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What is the primary purpose of a carabiner?
+
+A. Rope storage
+
+B. Connecting equipment
+
+C. Tree inspection
+
+D. Throwline management
+
+ANSWER: B
+
+--------------------------------------------------------
+
+QUESTION 2
+
+Which part of the carabiner opens?
+
+A. Spine
+
+B. Basket
+
+C. Gate
+
+D. Nose
+
+ANSWER: C
+
+--------------------------------------------------------
+
+QUESTION 3
+
+True or False
+
+Carabiners serve as connection points
+between components of a climbing system.
+
+ANSWER: TRUE
+
+--------------------------------------------------------
+
+QUESTION 4
+
+Which loading orientation is generally strongest?
+
+A. Cross Loaded
+
+B. Open Gate
+
+C. Major Axis
+
+D. Side Loaded
+
+ANSWER: C
+
+--------------------------------------------------------
+
+QUESTION 5
+
+Which loading orientation should be avoided?
+
+A. Major Axis
+
+B. Centered Load
+
+C. Aligned Load
+
+D. Cross Loading
+
+ANSWER: D
+
+--------------------------------------------------------
+
+QUESTION 6
+
+What is the advantage of a triple-action carabiner?
+
+A. Lower Cost
+
+B. Increased Security
+
+C. Reduced Strength
+
+D. Easier Misuse
+
+ANSWER: B
+
+--------------------------------------------------------
+
+QUESTION 7
+
+True or False
+
+Open-gate loading can significantly reduce
+carabiner strength.
+
+ANSWER: TRUE
+
+--------------------------------------------------------
+
+QUESTION 8
+
+Which material is generally more resistant
+to wear?
+
+A. Aluminum
+
+B. Plastic
+
+C. Steel
+
+D. Nylon
+
+ANSWER: C
+
+--------------------------------------------------------
+
+QUESTION 9
+
+List three inspection items that should
+be checked before climbing.
+
+ANSWER:
+
+Gate Function
+
+Lock Function
+
+Cracks
+
+Corrosion
+
+Wear
+
+Distortion
+
+Markings
+
+--------------------------------------------------------
+
+QUESTION 10
+
+What should happen if a locking mechanism
+fails inspection?
+
+A. Continue Using It
+
+B. Watch It Closely
+
+C. Remove From Service
+
+D. Tighten It
+
+ANSWER: C
+
+--------------------------------------------------------
+
+QUESTION 11
+
+Why is major axis loading important?
+
+ANSWER:
+
+Major axis loading utilizes the strongest
+orientation of the connector.
+
+--------------------------------------------------------
+
+QUESTION 12
+
+What information is often stamped onto
+a carabiner?
+
+ANSWER:
+
+Strength Ratings
+
+Manufacturer Information
+
+Certification Markings
+
+--------------------------------------------------------
+
+QUESTION 13
+
+Name four systems where carabiners are
+commonly used.
+
+ANSWER:
+
+Life Support
+
+Rigging
+
+Work Positioning
+
+Rescue
+
+Pulley Systems
+
+Anchors
+
+Mechanical Devices
+
+--------------------------------------------------------
+
+QUESTION 14
+
+True or False
+
+Different carabiners may have different
+strength ratings and applications.
+
+ANSWER: TRUE
+
+--------------------------------------------------------
+
+QUESTION 15
+
+In your own words explain why connector
+orientation matters.
+
+ANSWER:
+
+STUDENT RESPONSE
+
+========================================================
+SCORING
+========================================================
+
+14-15 Correct
+
+Excellent Understanding
+
+--------------------------------------------------------
+
+11-13 Correct
+
+Good Working Knowledge
+
+--------------------------------------------------------
+
+8-10 Correct
+
+Review Recommended
+
+--------------------------------------------------------
+
+Below 8 Correct
+
+Repeat Chapter Before Continuing
+
+========================================================
+CHAPTER COMPLETION
+========================================================
+
+Upon completion students should understand:
+
+Carabiner Components
+
+Carabiner Types
+
+Locking Systems
+
+Strength Ratings
+
+Major Axis Loading
+
+Cross Loading
+
+Open Gate Hazards
+
+Inspection Procedures
+
+Retirement Criteria
+
+Professional Applications
+
+========================================================
+END OF QUIZ
+========================================================
