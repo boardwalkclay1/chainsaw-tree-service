@@ -1,59 +1,48 @@
-// ============================================================
-// CLIENTS MODULE
-// ============================================================
+const API = "/api";
 
-import { json, body } from "../utils.js";
+export async function createLead(data){
 
-export async function listClients(request, env) {
-  const rows = await env.DB.prepare("SELECT * FROM clients").all();
-  return json(rows.results);
+const response =
+await fetch(`${API}/lead`,{
+
+method:"POST",
+
+headers:{
+"Content-Type":"application/json"
+},
+
+body:JSON.stringify(data)
+
+});
+
+return response.json();
+
 }
 
-export async function createClient(request, env) {
-  const data = await body(request);
+export async function getLeads(){
 
-  await env.DB.prepare(
-    "INSERT INTO clients (name, phone, email, address, notes) VALUES (?, ?, ?, ?, ?)"
-  ).bind(
-    data.name,
-    data.phone,
-    data.email,
-    data.address,
-    data.notes
-  ).run();
+const response =
+await fetch(`${API}/lead`);
 
-  return json({ ok: true });
+return response.json();
+
 }
 
-export async function updateClient(request, env) {
-  const data = await body(request);
+export async function updateLead(id,data){
 
-  await env.DB.prepare(
-    "UPDATE clients SET name=?, phone=?, email=?, address=?, notes=? WHERE id=?"
-  ).bind(
-    data.name,
-    data.phone,
-    data.email,
-    data.address,
-    data.notes,
-    data.id
-  ).run();
+const response =
+await fetch(`${API}/lead/${id}`,{
 
-  return json({ ok: true });
-}
+method:"PUT",
 
-export async function estimateRequest(request, env) {
-  const data = await body(request);
+headers:{
+"Content-Type":"application/json"
+},
 
-  await env.DB.prepare(
-    "INSERT INTO estimates (name, phone, email, address, description) VALUES (?, ?, ?, ?, ?)"
-  ).bind(
-    data.name,
-    data.phone,
-    data.email,
-    data.address,
-    data.description
-  ).run();
+body:JSON.stringify(data)
 
-  return json({ ok: true });
+});
+
+return response.json();
+
 }
