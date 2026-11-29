@@ -1,0 +1,101 @@
+========================================================
+PRE-USE RIGGING ROPE INSPECTION CHECKLIST
+========================================================
+
+[ ] Remove rope from storage.
+
+[ ] Inspect entire rope length.
+
+[ ] Perform hand-over-hand inspection.
+
+[ ] Check rope diameter consistency.
+
+[ ] Check for cuts.
+
+[ ] Check for abrasions.
+
+[ ] Check for glazing.
+
+[ ] Check for flat spots.
+
+[ ] Check for contamination.
+
+[ ] Check for chemical exposure.
+
+[ ] Check for stiffness.
+
+[ ] Check for discoloration.
+
+[ ] Check for UV damage.
+
+[ ] Check eye splices.
+
+[ ] Check stitching.
+
+[ ] Check terminations.
+
+[ ] Verify rope identification labels.
+
+[ ] Verify manufacturer information.
+
+[ ] Verify rope application.
+
+[ ] Verify working load requirements.
+
+[ ] Confirm rope compatibility with hardware.
+
+[ ] Confirm rope compatibility with rigging block.
+
+[ ] Confirm rope compatibility with lowering device.
+
+[ ] Verify no exposed core.
+
+[ ] Verify no retirement criteria exist.
+
+[ ] Verify rope remains serviceable.
+
+========================================================
+RIGGING SYSTEM CHECKLIST
+========================================================
+
+[ ] Anchor point inspected.
+
+[ ] Anchor point selected.
+
+[ ] Rope routed properly.
+
+[ ] Hardware inspected.
+
+[ ] Rigging block inspected.
+
+[ ] Lowering device inspected.
+
+[ ] Crew briefing completed.
+
+[ ] Communication established.
+
+[ ] Drop zone secured.
+
+[ ] Property protection installed.
+
+[ ] Escape route identified.
+
+========================================================
+POST-USE CHECKLIST
+========================================================
+
+[ ] Rope inspected after use.
+
+[ ] Excessive wear documented.
+
+[ ] Rope cleaned if necessary.
+
+[ ] Rope dried if necessary.
+
+[ ] Rope coiled properly.
+
+[ ] Rope stored properly.
+
+========================================================
+END OF CHECKLIST
+========================================================
