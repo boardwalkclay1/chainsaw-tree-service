@@ -15,7 +15,7 @@ export default {
       );
 
     // =====================================================
-    // REVIEWS
+    // GET REVIEWS
     // =====================================================
 
     if (
@@ -31,6 +31,10 @@ export default {
       return json(results);
 
     }
+
+    // =====================================================
+    // POST REVIEW
+    // =====================================================
 
     if (
       url.pathname === "/api/reviews" &&
@@ -52,14 +56,15 @@ export default {
       const text =
       form.get("text");
 
+      let photoUrl = null;
+
       const photoFile =
       form.get("photo");
 
-      let photoUrl = null;
-
       if (
         photoFile &&
-        typeof photoFile === "object"
+        typeof photoFile === "object" &&
+        photoFile.name
       ) {
 
         const fileName =
@@ -75,20 +80,18 @@ export default {
 
       }
 
-      await env.DB.prepare(
-        `
+      await env.DB.prepare(`
         INSERT INTO reviews
         (
-        name,
-        email,
-        stars,
-        text,
-        photo
+          name,
+          email,
+          stars,
+          text,
+          photo
         )
         VALUES
         (?, ?, ?, ?, ?)
-        `
-      )
+      `)
       .bind(
         name,
         email,
@@ -105,7 +108,7 @@ export default {
     }
 
     // =====================================================
-    // TREE ESTIMATE
+    // ESTIMATE FORM
     // =====================================================
 
     if (
@@ -128,61 +131,29 @@ export default {
       const address =
       form.get("address");
 
-      const service =
-      form.get("service");
-
       const description =
       form.get("description");
 
-      const photoFile =
-      form.get("photo");
-
-      let photoUrl = null;
-
-      if (
-        photoFile &&
-        typeof photoFile === "object"
-      ) {
-
-        const fileName =
-        `estimate-${Date.now()}-${photoFile.name}`;
-
-        await env.REVIEWS_BUCKET.put(
-          fileName,
-          photoFile.stream()
-        );
-
-        photoUrl =
-        `${env.REVIEWS_PUBLIC_URL}/${fileName}`;
-
-      }
-
       await env.DB.prepare(`
-        INSERT INTO leads
+        INSERT INTO estimates
         (
           name,
           phone,
           email,
           address,
-          service,
-          description,
-          photo,
-          status,
-          created_at
+          description
         )
         VALUES
-        (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        (
+          ?, ?, ?, ?, ?
+        )
       `)
       .bind(
         name,
         phone,
         email,
         address,
-        service,
-        description,
-        photoUrl,
-        "new",
-        new Date().toISOString()
+        description
       )
       .run();
 
@@ -197,9 +168,9 @@ export default {
           "support@chainsawclay.com",
 
           subject:
-          `New Estimate - ${name}`,
+          `New Estimate Request - ${name}`,
 
-          text:`
+          text: `
 Name: ${name}
 
 Phone: ${phone}
@@ -208,13 +179,9 @@ Email: ${email}
 
 Address: ${address}
 
-Service: ${service}
-
 Description:
-${description}
 
-Photo:
-${photoUrl || "None"}
+${description}
 `
 
         });
@@ -228,70 +195,30 @@ ${photoUrl || "None"}
     }
 
     // =====================================================
-    // LEADS
+    // GET ESTIMATES
     // =====================================================
 
     if (
-      url.pathname === "/api/lead" &&
+      url.pathname === "/api/estimates" &&
       request.method === "GET"
     ) {
 
       const { results } =
-      await env.DB.prepare(
-        `
-        SELECT *
-        FROM leads
-        ORDER BY id DESC
-        `
-      ).all();
-
-      return json(results);
-
-    }
-
-    if (
-      url.pathname === "/api/lead" &&
-      request.method === "POST"
-    ) {
-
-      const data =
-      await request.json();
-
       await env.DB.prepare(`
-        INSERT INTO leads
-        (
-          name,
-          phone,
-          email,
-          address,
-          service,
-          description,
-          status,
-          created_at
-        )
-        VALUES
-        (?, ?, ?, ?, ?, ?, ?, ?)
+        SELECT *
+        FROM estimates
+        ORDER BY id DESC
       `)
-      .bind(
-        data.name,
-        data.phone,
-        data.email,
-        data.address,
-        data.service,
-        data.description,
-        "new",
-        new Date().toISOString()
-      )
-      .run();
+      .all();
 
-      return json({
-        success:true
-      });
+      return json(
+        results
+      );
 
     }
 
     // =====================================================
-    // CLASS ENROLLMENT
+    // ENROLL CLASS
     // =====================================================
 
     if (
@@ -311,12 +238,12 @@ ${photoUrl || "None"}
           course,
           date,
           experience,
-          notes,
-          status,
-          created_at
+          notes
         )
         VALUES
-        (?, ?, ?, ?, ?, ?, ?, ?, ?)
+        (
+          ?, ?, ?, ?, ?, ?, ?
+        )
       `)
       .bind(
         data.name,
@@ -325,9 +252,7 @@ ${photoUrl || "None"}
         data.course,
         data.date,
         data.experience,
-        data.notes,
-        "new",
-        new Date().toISOString()
+        data.notes
       )
       .run();
 
@@ -342,23 +267,18 @@ ${photoUrl || "None"}
           "support@chainsawclay.com",
 
           subject:
-          `New Enrollment - ${data.course}`,
+          `New Class Enrollment - ${data.course}`,
 
-          text:`
-Student:
-${data.name}
+          text: `
+Student: ${data.name}
 
-Email:
-${data.email}
+Phone: ${data.phone}
 
-Phone:
-${data.phone}
+Email: ${data.email}
 
-Course:
-${data.course}
+Course: ${data.course}
 
-Date:
-${data.date}
+Date: ${data.date}
 `
 
         });
@@ -385,50 +305,49 @@ ${data.date}
         SELECT *
         FROM enrollments
         ORDER BY id DESC
-      `).all();
+      `)
+      .all();
 
-      return json(results);
+      return json(
+        results
+      );
 
     }
 
     // =====================================================
-    // DASHBOARD
+    // DASHBOARD COUNTS
     // =====================================================
 
     if (
       url.pathname === "/api/dashboard"
     ) {
 
-      const leads =
+      const estimates =
       await env.DB.prepare(
-        `
-        SELECT COUNT(*) AS total
-        FROM leads
-        `
-      ).first();
+        "SELECT COUNT(*) AS total FROM estimates"
+      )
+      .first();
 
-      const students =
+      const enrollments =
       await env.DB.prepare(
-        `
-        SELECT COUNT(*) AS total
-        FROM enrollments
-        `
-      ).first();
+        "SELECT COUNT(*) AS total FROM enrollments"
+      )
+      .first();
 
       return json({
 
-        leads:
-        leads?.total || 0,
+        estimates:
+        estimates?.total || 0,
 
-        students:
-        students?.total || 0
+        enrollments:
+        enrollments?.total || 0
 
       });
 
     }
 
     // =====================================================
-    // NOT FOUND
+    // 404
     // =====================================================
 
     return json(
