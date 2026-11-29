@@ -9,26 +9,55 @@
 content="width=device-width, initial-scale=1">
 
 <title>
-Chainsaw Clay Admin Dashboard
+
+🌲 Chainsaw Clay Command Center
+
 </title>
 
-<link rel="stylesheet"
+<link
+rel="stylesheet"
 href="/climbing-class/admin/admin.css">
 
 </head>
 
 <body>
 
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+
 <header class="admin-header">
 
 <img
 src="/img/tree-service-logo.png"
 class="admin-logo"
-alt="Chainsaw Clay Tree Service">
+id="menuLogo"
+alt="Chainsaw Clay">
 
 <h1>
-🌲 Chainsaw Clay Admin
+
+🌲 CHAINSAW CLAY
+COMMAND CENTER
+
 </h1>
+
+<p>
+
+Tree Service CRM • Academy • Operations
+
+</p>
+
+</header>
+
+<div id="sideMenu">
+
+<button id="closeMenu">
+
+✕ Close Menu
+
+</button>
 
 <nav>
 
@@ -37,7 +66,7 @@ alt="Chainsaw Clay Tree Service">
 </a>
 
 <a href="lead-board.html">
-📋 Leads
+📋 Lead Board
 </a>
 
 <a href="clients.html">
@@ -56,6 +85,10 @@ alt="Chainsaw Clay Tree Service">
 🎓 Students
 </a>
 
+<a href="class-enrollments.html">
+📚 Enrollments
+</a>
+
 <a href="calendar.html">
 📅 Calendar
 </a>
@@ -68,28 +101,38 @@ alt="Chainsaw Clay Tree Service">
 💰 Payments
 </a>
 
-<a href="notifications.html">
-🔔 Notifications
+<a href="certificates.html">
+🏆 Certificates
 </a>
 
 <a href="analytics.html">
 📈 Analytics
 </a>
 
+<a href="notifications.html">
+🔔 Notifications
+</a>
+
 <a href="settings.html">
 ⚙️ Settings
 </a>
 
+<a href="site-manager.html">
+🛠 Site Manager
+</a>
+
 </nav>
 
-</header>
+</div>
 
 <main>
 
 <section class="card">
 
 <h2>
+
 🍃 Business Overview
+
 </h2>
 
 <div id="dashboard-stats">
@@ -101,6 +144,18 @@ alt="Chainsaw Clay Tree Service">
 </h3>
 
 <span id="estimateCount">
+0
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+🤝 Clients
+</h3>
+
+<span id="clientCount">
 0
 </span>
 
@@ -130,18 +185,6 @@ alt="Chainsaw Clay Tree Service">
 
 </div>
 
-<div class="stat-card">
-
-<h3>
-📅 Classes
-</h3>
-
-<span id="classCount">
-0
-</span>
-
-</div>
-
 </div>
 
 </section>
@@ -149,42 +192,68 @@ alt="Chainsaw Clay Tree Service">
 <section class="card">
 
 <h2>
+
 ⚡ Quick Actions
+
 </h2>
 
-<div class="section-links">
+<div id="dashboard-stats">
 
-<a
-href="clients.html"
-class="link-btn">
+<div class="stat-card">
 
-👤 View Clients
+<a href="clients.html">
 
-</a>
+👤
 
-<a
-href="students.html"
-class="link-btn">
+<br><br>
 
-🎓 View Students
+Client Directory
 
 </a>
 
-<a
-href="messages.html"
-class="link-btn">
+</div>
 
-💬 Open Messages
+<div class="stat-card">
+
+<a href="students.html">
+
+🎓
+
+<br><br>
+
+Student Manager
+
+</a>
+
+</div>
+
+<div class="stat-card">
+
+<a href="messages.html">
+
+💬
+
+<br><br>
+
+Messaging Center
 
 </a>
 
-<a
-href="calendar.html"
-class="link-btn">
+</div>
 
-📅 View Calendar
+<div class="stat-card">
+
+<a href="calendar.html">
+
+📅
+
+<br><br>
+
+Schedule Classes
 
 </a>
+
+</div>
 
 </div>
 
@@ -193,7 +262,9 @@ class="link-btn">
 <section class="card">
 
 <h2>
+
 🌲 Recent Client Activity
+
 </h2>
 
 <div id="recentLeads">
@@ -207,12 +278,14 @@ Loading Client Activity...
 <section class="card">
 
 <h2>
-🎓 Recent Student Activity
+
+🎓 Student Progress
+
 </h2>
 
 <div id="recentStudents">
 
-Loading Student Activity...
+Loading Student Progress...
 
 </div>
 
@@ -221,7 +294,9 @@ Loading Student Activity...
 <section class="card">
 
 <h2>
-💬 Recent Messages
+
+💬 Communication Center
+
 </h2>
 
 <div id="recentMessages">
@@ -235,12 +310,54 @@ Loading Messages...
 <section class="card">
 
 <h2>
-🔔 System Notifications
+
+📈 Operations Feed
+
 </h2>
 
 <div id="activityFeed">
 
-Loading Notifications...
+Loading Activity...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🌲 System Status
+
+</h2>
+
+<div class="admin-card">
+
+✅ Tree Service CRM Active
+
+</div>
+
+<div class="admin-card">
+
+✅ Estimate System Connected
+
+</div>
+
+<div class="admin-card">
+
+✅ Student Database Connected
+
+</div>
+
+<div class="admin-card">
+
+✅ Admin Dashboard Online
+
+</div>
+
+<div class="admin-card">
+
+🚧 Messaging System Expansion In Progress
 
 </div>
 
@@ -248,9 +365,11 @@ Loading Notifications...
 
 </main>
 
-<script type="module"
+<script
+type="module"
 src="/climbing-class/admin/admin.js">
 </script>
 
 </body>
+
 </html>
