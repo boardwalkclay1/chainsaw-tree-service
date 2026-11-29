@@ -1,0 +1,101 @@
+========================================================
+PRE-CLIMB LIFELINE INSPECTION CHECKLIST
+========================================================
+
+[ ] Remove rope from storage bag.
+
+[ ] Visually inspect entire rope length.
+
+[ ] Perform hand-over-hand inspection.
+
+[ ] Inspect rope sheath.
+
+[ ] Inspect rope core integrity.
+
+[ ] Check for cuts.
+
+[ ] Check for abrasions.
+
+[ ] Check for glazing.
+
+[ ] Check for burn damage.
+
+[ ] Check for flat spots.
+
+[ ] Check for discoloration.
+
+[ ] Check for stiffness.
+
+[ ] Check for contamination.
+
+[ ] Check for chemical exposure.
+
+[ ] Check for UV damage.
+
+[ ] Check for excessive fuzzing.
+
+[ ] Check eye splices.
+
+[ ] Check terminations.
+
+[ ] Check stitching.
+
+[ ] Inspect rope labels.
+
+[ ] Verify rope diameter.
+
+[ ] Verify rope compatibility.
+
+[ ] Verify rope application.
+
+[ ] Verify proper anchor point.
+
+[ ] Verify rope routing.
+
+[ ] Verify protection against sharp edges.
+
+[ ] Verify climbing system compatibility.
+
+[ ] Confirm emergency rescue plan.
+
+[ ] Confirm rope is serviceable.
+
+========================================================
+ANCHOR POINT CHECKLIST
+========================================================
+
+[ ] Anchor selected.
+
+[ ] Anchor appears healthy.
+
+[ ] Anchor free from visible defects.
+
+[ ] Anchor can withstand expected loads.
+
+[ ] Rope installed correctly.
+
+[ ] Rope path inspected.
+
+[ ] Friction management considered.
+
+[ ] Backup planning complete.
+
+========================================================
+POST-CLIMB CHECKLIST
+========================================================
+
+[ ] Rope inspected after use.
+
+[ ] Damage documented.
+
+[ ] Rope cleaned if necessary.
+
+[ ] Rope dried if necessary.
+
+[ ] Rope properly coiled.
+
+[ ] Rope properly stored.
+
+========================================================
+END OF CHECKLIST
+========================================================
