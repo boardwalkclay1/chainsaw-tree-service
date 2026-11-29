@@ -24,7 +24,7 @@ export default {
     ) {
 
       const { results } =
-      await env.DB.prepare(
+      await env.DB_chainsaw.prepare(
         "SELECT * FROM reviews ORDER BY id DESC"
       ).all();
 
@@ -56,10 +56,10 @@ export default {
       const text =
       form.get("text");
 
-      let photoUrl = null;
-
       const photoFile =
       form.get("photo");
+
+      let photoUrl = null;
 
       if (
         photoFile &&
@@ -80,7 +80,7 @@ export default {
 
       }
 
-      await env.DB.prepare(`
+      await env.DB_chainsaw.prepare(`
         INSERT INTO reviews
         (
           name,
@@ -134,7 +134,7 @@ export default {
       const description =
       form.get("description");
 
-      await env.DB.prepare(`
+      await env.DB_chainsaw.prepare(`
         INSERT INTO estimates
         (
           name,
@@ -157,37 +157,6 @@ export default {
       )
       .run();
 
-      if (env.EMAIL) {
-
-        await env.EMAIL.send({
-
-          from:
-          "noreply@chainsawclay.com",
-
-          to:
-          "support@chainsawclay.com",
-
-          subject:
-          `New Estimate Request - ${name}`,
-
-          text: `
-Name: ${name}
-
-Phone: ${phone}
-
-Email: ${email}
-
-Address: ${address}
-
-Description:
-
-${description}
-`
-
-        });
-
-      }
-
       return json({
         success:true
       });
@@ -204,21 +173,19 @@ ${description}
     ) {
 
       const { results } =
-      await env.DB.prepare(`
+      await env.DB_chainsaw.prepare(`
         SELECT *
         FROM estimates
         ORDER BY id DESC
       `)
       .all();
 
-      return json(
-        results
-      );
+      return json(results);
 
     }
 
     // =====================================================
-    // ENROLL CLASS
+    // ENROLLMENT
     // =====================================================
 
     if (
@@ -229,7 +196,7 @@ ${description}
       const data =
       await request.json();
 
-      await env.DB.prepare(`
+      await env.DB_chainsaw.prepare(`
         INSERT INTO enrollments
         (
           name,
@@ -256,35 +223,6 @@ ${description}
       )
       .run();
 
-      if (env.EMAIL) {
-
-        await env.EMAIL.send({
-
-          from:
-          "noreply@chainsawclay.com",
-
-          to:
-          "support@chainsawclay.com",
-
-          subject:
-          `New Class Enrollment - ${data.course}`,
-
-          text: `
-Student: ${data.name}
-
-Phone: ${data.phone}
-
-Email: ${data.email}
-
-Course: ${data.course}
-
-Date: ${data.date}
-`
-
-        });
-
-      }
-
       return json({
         success:true
       });
@@ -301,21 +239,19 @@ Date: ${data.date}
     ) {
 
       const { results } =
-      await env.DB.prepare(`
+      await env.DB_chainsaw.prepare(`
         SELECT *
         FROM enrollments
         ORDER BY id DESC
       `)
       .all();
 
-      return json(
-        results
-      );
+      return json(results);
 
     }
 
     // =====================================================
-    // DASHBOARD COUNTS
+    // DASHBOARD
     // =====================================================
 
     if (
@@ -323,13 +259,13 @@ Date: ${data.date}
     ) {
 
       const estimates =
-      await env.DB.prepare(
+      await env.DB_chainsaw.prepare(
         "SELECT COUNT(*) AS total FROM estimates"
       )
       .first();
 
       const enrollments =
-      await env.DB.prepare(
+      await env.DB_chainsaw.prepare(
         "SELECT COUNT(*) AS total FROM enrollments"
       )
       .first();
@@ -347,12 +283,12 @@ Date: ${data.date}
     }
 
     // =====================================================
-    // 404
+    // NOT FOUND
     // =====================================================
 
     return json(
       {
-        error:"Not Found"
+        error: "Not Found"
       },
       404
     );
