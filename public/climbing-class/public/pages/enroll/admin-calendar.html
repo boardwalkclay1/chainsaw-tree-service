@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>
+Admin Calendar
+</title>
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<meta property="og:title"
+content="Admin Calendar">
+
+<meta property="og:image"
+content="https://chainsawclay.com/img/climb-logo.jpg">
+
+<link rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+</head>
+
+<body>
+
+<div class="overlay">
+
+<h1>
+
+Admin Calendar
+
+</h1>
+
+<div id="adminClasses">
+
+Loading...
+
+</div>
+
+</div>
+
+<script>
+
+async function loadClasses(){
+
+const response =
+await fetch(
+"/api/classes"
+);
+
+const classes =
+await response.json();
+
+document
+.getElementById(
+"adminClasses"
+)
+.innerHTML =
+
+classes.map(
+c =>
+
+`
+<div class="category-card">
+
+<h2>${c.title}</h2>
+
+<p>Date: ${c.date}</p>
+
+<p>Enrolled: ${c.enrolled}</p>
+
+<p>Seats: ${c.capacity}</p>
+
+<button
+onclick="viewClass(${c.id})">
+
+View Students
+
+</button>
+
+</div>
+`
+
+).join("");
+
+}
+
+function viewClass(id){
+
+window.location.href =
+
+`/climbing-class/public/pages/class-students.html?id=${id}`;
+
+}
+
+loadClasses();
+
+</script>
+
+</body>
+</html>
