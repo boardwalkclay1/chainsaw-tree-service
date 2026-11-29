@@ -1,0 +1,103 @@
+========================================================
+PRE-CLIMB CARABINER INSPECTION CHECKLIST
+========================================================
+
+[ ] Inspect carabiner body.
+
+[ ] Inspect spine.
+
+[ ] Inspect gate.
+
+[ ] Inspect nose.
+
+[ ] Inspect locking mechanism.
+
+[ ] Inspect hinge.
+
+[ ] Check manufacturer markings.
+
+[ ] Verify strength ratings remain readable.
+
+[ ] Verify serial number if applicable.
+
+[ ] Check for cracks.
+
+[ ] Check for chips.
+
+[ ] Check for sharp edges.
+
+[ ] Check for grooves.
+
+[ ] Check for excessive wear.
+
+[ ] Check for corrosion.
+
+[ ] Check for deformation.
+
+[ ] Check for gate binding.
+
+[ ] Check gate closes completely.
+
+[ ] Verify gate springs closed properly.
+
+[ ] Verify lock engages correctly.
+
+[ ] Verify lock disengages correctly.
+
+[ ] Check for dirt or contamination.
+
+[ ] Verify compatibility with rope systems.
+
+[ ] Verify compatibility with hardware.
+
+[ ] Verify proper orientation.
+
+[ ] Verify no cross loading hazards exist.
+
+[ ] Verify no gate interference hazards exist.
+
+[ ] Confirm connector remains serviceable.
+
+========================================================
+WORK POSITIONING CHECKLIST
+========================================================
+
+[ ] Gate fully closed.
+
+[ ] Lock fully engaged.
+
+[ ] Rope seated correctly.
+
+[ ] Connector properly oriented.
+
+[ ] Major axis loading maintained.
+
+[ ] Cross loading eliminated.
+
+[ ] Equipment compatible.
+
+[ ] Attachment verified.
+
+========================================================
+FIELD EXERCISE CHECKLIST
+========================================================
+
+[ ] Identify all carabiner components.
+
+[ ] Locate strength ratings.
+
+[ ] Demonstrate gate inspection.
+
+[ ] Demonstrate lock inspection.
+
+[ ] Demonstrate proper loading.
+
+[ ] Demonstrate improper loading.
+
+[ ] Identify cross loading.
+
+[ ] Identify gate loading hazards.
+
+========================================================
+END OF CHECKLIST
+========================================================
