@@ -1,9 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Staatliches&display=swap');
 
-/* ==================================================
-   CHAINSAW CLAY ADMIN COMMAND CENTER
-================================================== */
-
 html,
 body{
   margin:0;
@@ -12,85 +8,41 @@ body{
 }
 
 body{
-
-  background:
-  radial-gradient(
-    circle at center,
-    #0b0b0b 0%,
-    #000 70%
-  );
-
+  background:radial-gradient(circle at center,#0b0b0b 0%,#000 70%);
   color:#00c853;
-
-  font-family:
-  'Anton',
-  sans-serif;
-
+  font-family:'Anton',sans-serif;
   overflow-x:hidden;
-
   position:relative;
-
 }
-
-/* ==================================================
-   TREE SERVICE BACKGROUND
-================================================== */
 
 body::before{
-
   content:"";
-
   position:fixed;
-
   inset:0;
-
-  background-image:
-  url('/img/tree-service-logo.png');
-
+  background-image:url('/img/tree-service-logo.png');
   background-repeat:no-repeat;
-
   background-position:center center;
-
   background-size:50%;
-
   opacity:.06;
-
   z-index:-10;
-
   pointer-events:none;
-
 }
-
-/* ==================================================
-   CLIMBING VERSION
-================================================== */
 
 body.academy::before{
-
-  background-image:
-  url('/img/climb-logo.jpg');
-
+  background-image:url('/img/climb-logo.jpg');
   background-size:35%;
-
 }
 
-/* ==================================================
+/* =====================================
    FALLING LEAVES
-================================================== */
+===================================== */
 
 .leaf{
-
   position:fixed;
-
   pointer-events:none;
-
   z-index:-1;
-
   opacity:.25;
-
-  animation:
-  fall linear infinite;
-
+  animation:fall linear infinite;
 }
 
 .leaf:nth-child(1){
@@ -131,44 +83,22 @@ animation-duration:14s;
 @keyframes fall{
 
   from{
-
     transform:
     translateY(-150px)
     rotate(0deg);
-
   }
 
   to{
-
     transform:
     translateY(130vh)
     rotate(720deg);
-
   }
 
 }
 
-/* ==================================================
-   LINKS
-================================================== */
-
-a{
-
-  color:#00c853;
-
-  text-decoration:none;
-
-}
-
-a:hover{
-
-  color:#ff7b00;
-
-}
-
-/* ==================================================
+/* =====================================
    HEADER
-================================================== */
+===================================== */
 
 .admin-header{
 
@@ -198,9 +128,9 @@ a:hover{
 
 }
 
-/* ==================================================
+/* =====================================
    LOGO
-================================================== */
+===================================== */
 
 .admin-logo{
 
@@ -214,6 +144,8 @@ a:hover{
 
   border-radius:20px;
 
+  cursor:pointer;
+
   filter:
   drop-shadow(
   0 0 25px #00c853
@@ -225,49 +157,32 @@ a:hover{
 
 }
 
+.admin-logo:hover{
+
+  transform:
+  scale(1.08);
+
+}
+
 @keyframes logoGlow{
 
   0%{
-
-    transform:
-    scale(1);
-
-    filter:
-    drop-shadow(
-    0 0 15px #00c853
-    );
-
+    transform:scale(1);
   }
 
   50%{
-
-    transform:
-    scale(1.05);
-
-    filter:
-    drop-shadow(
-    0 0 25px #ff7b00
-    );
-
+    transform:scale(1.05);
   }
 
   100%{
-
-    transform:
-    scale(1);
-
-    filter:
-    drop-shadow(
-    0 0 15px #00c853
-    );
-
+    transform:scale(1);
   }
 
 }
 
-/* ==================================================
+/* =====================================
    TITLE
-================================================== */
+===================================== */
 
 .admin-header h1{
 
@@ -288,85 +203,115 @@ a:hover{
 
 }
 
-/* ==================================================
-   NAVIGATION
-================================================== */
+/* =====================================
+   SIDE MENU
+===================================== */
 
-nav{
+#sideMenu{
 
-  display:flex;
+  position:fixed;
 
-  flex-wrap:wrap;
+  inset:0;
 
-  justify-content:center;
+  background:
+  rgba(0,0,0,.97);
 
-  gap:10px;
+  backdrop-filter:
+  blur(12px);
 
-  margin-top:20px;
+  display:none;
+
+  z-index:999999;
 
 }
 
-nav a{
+#sideMenu.open{
 
-  padding:12px 20px;
+  display:block;
+
+}
+
+#sideMenu nav{
+
+  width:100%;
+
+  max-width:500px;
+
+  margin:100px auto;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:15px;
+
+}
+
+#sideMenu nav a{
+
+  text-align:center;
+
+  padding:16px;
 
   border-radius:999px;
 
   background:
   linear-gradient(
-  135deg,
-  #003d18,
-  #00c853
+    135deg,
+    #003d18,
+    #00c853
   );
 
   color:#000;
 
   font-weight:bold;
 
-  box-shadow:
-  0 0 12px #00c85388;
+  font-size:1.1rem;
 
-  transition:.25s;
+  box-shadow:
+  0 0 15px #00c85355;
 
 }
 
-nav a:hover{
+#sideMenu nav a:hover{
 
   background:
   linear-gradient(
-  135deg,
-  #ff7b00,
-  #ffb347
+    135deg,
+    #ff7b00,
+    #ffb347
   );
 
-  color:#000;
-
   transform:
-  translateY(-4px)
-  scale(1.05);
-
-  box-shadow:
-  0 0 15px #ff7b00;
+  scale(1.03);
 
 }
 
-/* ==================================================
-   PAGE
-================================================== */
+#closeMenu{
+
+  position:absolute;
+
+  top:20px;
+
+  right:20px;
+
+  z-index:9999999;
+
+}
+
+/* =====================================
+   MAIN
+===================================== */
 
 main{
-
   max-width:1700px;
-
   margin:auto;
-
   padding:20px;
-
 }
 
-/* ==================================================
+/* =====================================
    CARDS
-================================================== */
+===================================== */
 
 .card{
 
@@ -382,19 +327,8 @@ main{
 
   margin-bottom:25px;
 
-  backdrop-filter:
-  blur(8px);
-
   box-shadow:
   0 0 18px #00c85344;
-
-}
-
-.card:hover{
-
-  box-shadow:
-  0 0 20px #00c853,
-  0 0 30px #ff7b0030;
 
 }
 
@@ -410,14 +344,11 @@ main{
 
   font-size:2rem;
 
-  text-shadow:
-  0 0 10px #ff7b00;
-
 }
 
-/* ==================================================
-   DASHBOARD STATS
-================================================== */
+/* =====================================
+   STATS
+===================================== */
 
 #dashboard-stats{
 
@@ -425,8 +356,8 @@ main{
 
   grid-template-columns:
   repeat(
-  auto-fit,
-  minmax(250px,1fr)
+    auto-fit,
+    minmax(250px,1fr)
   );
 
   gap:20px;
@@ -451,17 +382,6 @@ main{
   border:
   3px solid #ff7b00;
 
-  box-shadow:
-  0 0 15px #ff7b0055;
-
-}
-
-.stat-card h3{
-
-  color:#ff7b00;
-
-  margin-top:0;
-
 }
 
 .stat-card span{
@@ -472,50 +392,11 @@ main{
 
   color:#00c853;
 
-  text-shadow:
-  0 0 20px #00c853;
-
 }
 
-/* ==================================================
-   ADMIN CARDS
-================================================== */
-
-.admin-card{
-
-  background:
-  linear-gradient(
-    180deg,
-    #101010,
-    #050505
-  );
-
-  border:
-  2px solid #00c853;
-
-  border-radius:18px;
-
-  padding:18px;
-
-  margin-bottom:15px;
-
-  transition:.25s;
-
-}
-
-.admin-card:hover{
-
-  transform:
-  translateY(-4px);
-
-  box-shadow:
-  0 0 18px #00c85388;
-
-}
-
-/* ==================================================
+/* =====================================
    INPUTS
-================================================== */
+===================================== */
 
 input,
 textarea,
@@ -538,26 +419,11 @@ select{
 
   color:#00c853;
 
-  font-family:
-  'Anton',
-  sans-serif;
-
 }
 
-input:focus,
-textarea:focus,
-select:focus{
-
-  outline:none;
-
-  box-shadow:
-  0 0 10px #00c853;
-
-}
-
-/* ==================================================
+/* =====================================
    BUTTONS
-================================================== */
+===================================== */
 
 button{
 
@@ -569,11 +435,7 @@ button{
 
   cursor:pointer;
 
-  font-family:
-  'Anton',
-  sans-serif;
-
-  font-size:1rem;
+  font-family:'Anton',sans-serif;
 
   background:
   linear-gradient(
@@ -586,14 +448,9 @@ button{
 
   font-weight:bold;
 
-  transition:.25s;
-
 }
 
 button:hover{
-
-  transform:
-  scale(1.05);
 
   background:
   linear-gradient(
@@ -602,64 +459,24 @@ button:hover{
     #ffb347
   );
 
-  box-shadow:
-  0 0 15px #ff7b00;
-
 }
 
-/* ==================================================
-   SCROLLBAR
-================================================== */
-
-::-webkit-scrollbar{
-
-  width:10px;
-
-}
-
-::-webkit-scrollbar-thumb{
-
-  background:#00c853;
-
-  border-radius:999px;
-
-}
-
-::-webkit-scrollbar-track{
-
-  background:#111;
-
-}
-
-/* ==================================================
+/* =====================================
    MOBILE
-================================================== */
+===================================== */
 
 @media(max-width:768px){
 
   .admin-header h1{
-
     font-size:2rem;
-
   }
 
   .admin-logo{
-
     height:90px;
-
-  }
-
-  nav{
-
-    justify-content:center;
-
   }
 
   #dashboard-stats{
-
-    grid-template-columns:
-    1fr;
-
+    grid-template-columns:1fr;
   }
 
 }
