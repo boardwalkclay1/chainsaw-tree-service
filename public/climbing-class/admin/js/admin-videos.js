@@ -24,20 +24,29 @@ const VIDEO_LIBRARY = [
 
           {
             title: "Equipment & Safety Systems",
+
             src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-27-04_1.mp4",
-            tags: "rappelling safety equipment ropes anchors"
+
+            tags:
+            "rappelling safety equipment ropes anchors"
           },
 
           {
             title: "Controlled Descents",
+
             src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-28-13_1.mp4",
-            tags: "rappelling descent figure eight friction control"
+
+            tags:
+            "rappelling descent figure eight friction control"
           },
 
           {
             title: "Advanced Rope Movement",
+
             src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-34-01_1.mp4",
-            tags: "advanced movement canopy rope work rappel"
+
+            tags:
+            "advanced movement canopy rope work rappel"
           }
 
         ]
@@ -66,162 +75,162 @@ function buildVideoLibrary(){
   VIDEO_LIBRARY.forEach(
     category=>{
 
-    const catDiv =
-    document.createElement(
-      "div"
-    );
-
-    catDiv.className =
-    "category";
-
-    const catHeader =
-    document.createElement(
-      "div"
-    );
-
-    catHeader.className =
-    "category-header";
-
-    catHeader.innerHTML = `
-
-      <h2 style="color:${category.color}">
-
-        ${category.icon}
-
-        ${category.title}
-
-      </h2>
-
-      <p class="category-description">
-
-        ${category.description}
-
-      </p>
-
-    `;
-
-    catHeader.addEventListener(
-      "click",
-      ()=>{
-
-      catDiv.classList.toggle(
-        "open"
-      );
-
-      }
-    );
-
-    catDiv.appendChild(
-      catHeader
-    );
-
-    Object.values(
-      category.subcategories
-    ).forEach(
-      sub=>{
-
-      const subDiv =
+      const catDiv =
       document.createElement(
         "div"
       );
 
-      subDiv.className =
-      "subcategory";
+      catDiv.className =
+      "category";
 
-      const subHeader =
+      const catHeader =
       document.createElement(
         "div"
       );
 
-      subHeader.className =
-      "subcategory-header";
+      catHeader.className =
+      "category-header";
 
-      subHeader.innerHTML =
+      catHeader.innerHTML = `
 
-      `<h3>${sub.title}</h3>`;
+        <h2 style="color:${category.color}">
 
-      subHeader.addEventListener(
+          ${category.icon}
+          ${category.title}
+
+        </h2>
+
+        <p class="category-description">
+
+          ${category.description}
+
+        </p>
+
+      `;
+
+      catHeader.addEventListener(
         "click",
         ()=>{
 
-        subDiv.classList.toggle(
-          "open"
-        );
+          catDiv.classList.toggle(
+            "open"
+          );
 
         }
-      );
-
-      subDiv.appendChild(
-        subHeader
-      );
-
-      const grid =
-      document.createElement(
-        "div"
-      );
-
-      grid.className =
-      "video-grid";
-
-      sub.videos.forEach(
-        video=>{
-
-        const card =
-        document.createElement(
-          "div"
-        );
-
-        card.className =
-        "video-card";
-
-        card.dataset.title =
-        video.title.toLowerCase();
-
-        card.dataset.tags =
-        video.tags;
-
-        card.innerHTML = `
-
-          <h4>
-
-            ${video.title}
-
-          </h4>
-
-          <video
-            controls
-            preload="metadata"
-            playsinline>
-
-            <source
-              src="${video.src}"
-              type="video/mp4">
-
-          </video>
-
-        `;
-
-        grid.appendChild(
-          card
-        );
-
-        }
-      );
-
-      subDiv.appendChild(
-        grid
       );
 
       catDiv.appendChild(
-        subDiv
+        catHeader
       );
 
-      }
-    );
+      Object.values(
+        category.subcategories
+      ).forEach(
+        sub=>{
 
-    container.appendChild(
-      catDiv
-    );
+          const subDiv =
+          document.createElement(
+            "div"
+          );
+
+          subDiv.className =
+          "subcategory";
+
+          const subHeader =
+          document.createElement(
+            "div"
+          );
+
+          subHeader.className =
+          "subcategory-header";
+
+          subHeader.innerHTML =
+
+          `<h3>${sub.title}</h3>`;
+
+          subHeader.addEventListener(
+            "click",
+            ()=>{
+
+              subDiv.classList.toggle(
+                "open"
+              );
+
+            }
+          );
+
+          subDiv.appendChild(
+            subHeader
+          );
+
+          const grid =
+          document.createElement(
+            "div"
+          );
+
+          grid.className =
+          "video-grid";
+
+          sub.videos.forEach(
+            video=>{
+
+              const card =
+              document.createElement(
+                "div"
+              );
+
+              card.className =
+              "video-card";
+
+              card.dataset.title =
+              video.title.toLowerCase();
+
+              card.dataset.tags =
+              video.tags;
+
+              card.innerHTML = `
+
+                <h4>
+
+                  ${video.title}
+
+                </h4>
+
+                <video
+                  controls
+                  preload="metadata"
+                  playsinline
+                  muted>
+
+                  <source
+                    src="${video.src}"
+                    type="video/mp4">
+
+                </video>
+
+              `;
+
+              grid.appendChild(
+                card
+              );
+
+            }
+          );
+
+          subDiv.appendChild(
+            grid
+          );
+
+          catDiv.appendChild(
+            subDiv
+          );
+
+        }
+      );
+
+      container.appendChild(
+        catDiv
+      );
 
     }
   );
@@ -245,35 +254,35 @@ function initSearch(){
     "input",
     ()=>{
 
-    const term =
-    searchInput.value.toLowerCase();
+      const term =
+      searchInput.value.toLowerCase();
 
-    document
-    .querySelectorAll(
-      ".video-card"
-    )
-    .forEach(
-      card=>{
+      document
+      .querySelectorAll(
+        ".video-card"
+      )
+      .forEach(
+        card=>{
 
-      const title =
-      card.dataset.title || "";
+          const title =
+          card.dataset.title || "";
 
-      const tags =
-      card.dataset.tags || "";
+          const tags =
+          card.dataset.tags || "";
 
-      const match =
+          const match =
 
-      title.includes(term) ||
+          title.includes(term) ||
 
-      tags.toLowerCase().includes(
-        term
+          tags.toLowerCase().includes(
+            term
+          );
+
+          card.style.display =
+          match ? "" : "none";
+
+        }
       );
-
-      card.style.display =
-      match ? "" : "none";
-
-      }
-    );
 
     }
   );
@@ -292,8 +301,7 @@ function initVideoObserver(){
     (entries)=>{
 
       entries.forEach(
-
-        (entry)=>{
+        entry=>{
 
           const video =
           entry.target;
@@ -301,7 +309,16 @@ function initVideoObserver(){
           if(entry.isIntersecting){
 
             video.play()
-            .catch(()=>{});
+            .catch(
+              error=>{
+
+                console.log(
+                  "Video autoplay blocked:",
+                  error
+                );
+
+              }
+            );
 
           }else{
 
@@ -310,13 +327,12 @@ function initVideoObserver(){
           }
 
         }
-
       );
 
     },
 
     {
-      threshold:.4
+      threshold:0.4
     }
 
   );
@@ -328,9 +344,9 @@ function initVideoObserver(){
   .forEach(
     video=>{
 
-    observer.observe(
-      video
-    );
+      observer.observe(
+        video
+      );
 
     }
   );
@@ -352,8 +368,15 @@ document.addEventListener(
     initSearch();
 
     setTimeout(
-      initVideoObserver,
+
+      ()=>{
+
+        initVideoObserver();
+
+      },
+
       500
+
     );
 
   }
