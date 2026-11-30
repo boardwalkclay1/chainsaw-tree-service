@@ -18,6 +18,46 @@ content="width=device-width, initial-scale=1">
 rel="stylesheet"
 href="/climbing-class/admin/admin.css">
 
+<style>
+
+.dashboard-link{
+
+  text-decoration:none;
+
+  color:inherit;
+
+  display:block;
+
+}
+
+.dashboard-link:hover{
+
+  text-decoration:none;
+
+}
+
+.dashboard-link .stat-card{
+
+  cursor:pointer;
+
+  transition:.25s;
+
+}
+
+.dashboard-link:hover .stat-card{
+
+  transform:
+  scale(1.04)
+  translateY(-5px);
+
+  box-shadow:
+  0 0 20px #00c853,
+  0 0 30px #ff7b00;
+
+}
+
+</style>
+
 </head>
 
 <body>
@@ -61,65 +101,35 @@ Tree Service CRM • Academy • Operations
 
 <nav>
 
-<a href="dashboard.html">
-🏠 Dashboard
-</a>
+<a href="dashboard.html">🏠 Dashboard</a>
 
-<a href="lead-board.html">
-📋 Lead Board
-</a>
+<a href="lead-board.html">📋 Lead Board</a>
 
-<a href="clients.html">
-🤝 Clients
-</a>
+<a href="clients.html">🤝 Clients</a>
 
-<a href="estimates.html">
-🧾 Estimates
-</a>
+<a href="estimates.html">🧾 Estimates</a>
 
-<a href="jobs.html">
-🌳 Jobs
-</a>
+<a href="jobs.html">🌳 Jobs</a>
 
-<a href="students.html">
-🎓 Students
-</a>
+<a href="students.html">🎓 Students</a>
 
-<a href="class-enrollments.html">
-📚 Enrollments
-</a>
+<a href="class-enrollments.html">📚 Enrollments</a>
 
-<a href="calendar.html">
-📅 Calendar
-</a>
+<a href="calendar.html">📅 Calendar</a>
 
-<a href="messages.html">
-💬 Messages
-</a>
+<a href="messages.html">💬 Messages</a>
 
-<a href="payments.html">
-💰 Payments
-</a>
+<a href="payments.html">💰 Payments</a>
 
-<a href="certificates.html">
-🏆 Certificates
-</a>
+<a href="certificates.html">🏆 Certificates</a>
 
-<a href="analytics.html">
-📈 Analytics
-</a>
+<a href="analytics.html">📈 Analytics</a>
 
-<a href="notifications.html">
-🔔 Notifications
-</a>
+<a href="notifications.html">🔔 Notifications</a>
 
-<a href="settings.html">
-⚙️ Settings
-</a>
+<a href="settings.html">⚙️ Settings</a>
 
-<a href="site-manager.html">
-🛠 Site Manager
-</a>
+<a href="site-manager.html">🛠 Site Manager</a>
 
 </nav>
 
@@ -137,53 +147,93 @@ Tree Service CRM • Academy • Operations
 
 <div id="dashboard-stats">
 
+<a
+href="estimates.html"
+class="dashboard-link">
+
 <div class="stat-card">
 
 <h3>
+
 🌳 Estimates
+
 </h3>
 
 <span id="estimateCount">
+
 0
+
 </span>
 
 </div>
 
+</a>
+
+<a
+href="clients.html"
+class="dashboard-link">
+
 <div class="stat-card">
 
 <h3>
+
 🤝 Clients
+
 </h3>
 
 <span id="clientCount">
+
 0
+
 </span>
 
 </div>
 
+</a>
+
+<a
+href="students.html"
+class="dashboard-link">
+
 <div class="stat-card">
 
 <h3>
+
 🎓 Students
+
 </h3>
 
 <span id="studentCount">
+
 0
+
 </span>
 
 </div>
+
+</a>
+
+<a
+href="messages.html"
+class="dashboard-link">
 
 <div class="stat-card">
 
 <h3>
+
 💬 Messages
+
 </h3>
 
 <span id="messageCount">
+
 0
+
 </span>
 
 </div>
+
+</a>
 
 </div>
 
@@ -199,9 +249,11 @@ Tree Service CRM • Academy • Operations
 
 <div id="dashboard-stats">
 
-<div class="stat-card">
+<a
+href="clients.html"
+class="dashboard-link">
 
-<a href="clients.html">
+<div class="stat-card">
 
 👤
 
@@ -209,13 +261,15 @@ Tree Service CRM • Academy • Operations
 
 Client Directory
 
-</a>
-
 </div>
 
-<div class="stat-card">
+</a>
 
-<a href="students.html">
+<a
+href="students.html"
+class="dashboard-link">
+
+<div class="stat-card">
 
 🎓
 
@@ -223,13 +277,15 @@ Client Directory
 
 Student Manager
 
-</a>
-
 </div>
 
-<div class="stat-card">
+</a>
 
-<a href="messages.html">
+<a
+href="messages.html"
+class="dashboard-link">
+
+<div class="stat-card">
 
 💬
 
@@ -237,13 +293,15 @@ Student Manager
 
 Messaging Center
 
-</a>
-
 </div>
 
-<div class="stat-card">
+</a>
 
-<a href="calendar.html">
+<a
+href="calendar.html"
+class="dashboard-link">
+
+<div class="stat-card">
 
 📅
 
@@ -251,9 +309,9 @@ Messaging Center
 
 Schedule Classes
 
-</a>
-
 </div>
+
+</a>
 
 </div>
 
@@ -267,11 +325,19 @@ Schedule Classes
 
 </h2>
 
-<div id="recentLeads">
+<a
+href="clients.html"
+class="dashboard-link">
+
+<div
+id="recentLeads"
+class="admin-card">
 
 Loading Client Activity...
 
 </div>
+
+</a>
 
 </section>
 
@@ -283,11 +349,19 @@ Loading Client Activity...
 
 </h2>
 
-<div id="recentStudents">
+<a
+href="students.html"
+class="dashboard-link">
+
+<div
+id="recentStudents"
+class="admin-card">
 
 Loading Student Progress...
 
 </div>
+
+</a>
 
 </section>
 
@@ -299,11 +373,19 @@ Loading Student Progress...
 
 </h2>
 
-<div id="recentMessages">
+<a
+href="messages.html"
+class="dashboard-link">
+
+<div
+id="recentMessages"
+class="admin-card">
 
 Loading Messages...
 
 </div>
+
+</a>
 
 </section>
 
@@ -315,11 +397,19 @@ Loading Messages...
 
 </h2>
 
-<div id="activityFeed">
+<a
+href="analytics.html"
+class="dashboard-link">
+
+<div
+id="activityFeed"
+class="admin-card">
 
 Loading Activity...
 
 </div>
+
+</a>
 
 </section>
 
@@ -330,6 +420,10 @@ Loading Activity...
 🌲 System Status
 
 </h2>
+
+<a
+href="settings.html"
+class="dashboard-link">
 
 <div class="admin-card">
 
@@ -361,9 +455,49 @@ Loading Activity...
 
 </div>
 
+</a>
+
 </section>
 
 </main>
+
+<script>
+
+document
+.getElementById(
+"menuLogo"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.add(
+"open"
+);
+}
+);
+
+document
+.getElementById(
+"closeMenu"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.remove(
+"open"
+);
+}
+);
+
+</script>
 
 <script
 type="module"
