@@ -1,158 +1,361 @@
 /* ============================================================
-   IMPORT MODULES
-   ============================================================ */
-import { KNOTS } from "./modules/knots.js";
-import { CLIMBING } from "./modules/climbing.js";
-import { THROWBALL } from "./modules/throwball.js";
-import { CUTTING } from "./modules/cutting.js";
-import { BUSINESS } from "./modules/business.js";
-import { SAFETY } from "./modules/safety.js";
+   RAPPELLING VIDEO LIBRARY
+============================================================ */
 
-/* ============================================================
-   CATEGORY CONFIG (COLORS + ICONS + DESCRIPTIONS)
-   ============================================================ */
-const CATEGORY_META = {
-  KNOTS: {
-    color: "#c8ff00",
-    icon: "🪢",
-    description: "Arborist knots, friction hitches, rigging knots, and real canopy applications."
-  },
-  CLIMBING: {
-    color: "#4e9cff",
-    icon: "🧗‍♂️",
-    description: "Movement, flow, body thrusting, footlocking, spiking, and canopy navigation."
-  },
-  THROWBALL: {
-    color: "#ff7b00",
-    icon: "🎯",
-    description: "Throwball basics, anchors, accuracy, recovery, and high‑union techniques."
-  },
-  CUTTING: {
-    color: "#ff00c8",
-    icon: "🪚",
-    description: "Chainsaw safety, basic cuts, advanced canopy cuts, and rigging‑aware cutting."
-  },
-  BUSINESS: {
-    color: "#00e0ff",
-    icon: "💼",
-    description: "Pricing, jobsite setup, communication, workflow, and professional arborist business skills."
-  },
-  SAFETY: {
-    color: "#00c853",
-    icon: "⚠️",
-    description: "PPE, climbing safety, rigging safety, hazard awareness, and jobsite risk control."
+const VIDEO_LIBRARY = [
+
+  {
+    title: "RAPPELLING",
+
+    color: "#ff4747",
+
+    icon: "🧗",
+
+    description:
+    "Controlled descents, rope systems, emergency procedures and aerial movement.",
+
+    subcategories: {
+
+      FUNDAMENTALS: {
+
+        title: "Rappelling Fundamentals",
+
+        videos: [
+
+          {
+            title: "Equipment & Safety Systems",
+            src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-27-04_1.mp4",
+            tags: "rappelling safety equipment ropes anchors"
+          },
+
+          {
+            title: "Controlled Descents",
+            src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-28-13_1.mp4",
+            tags: "rappelling descent figure eight friction control"
+          },
+
+          {
+            title: "Advanced Rope Movement",
+            src: "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/ScreenRecording_11-28-2026.20-34-01_1.mp4",
+            tags: "advanced movement canopy rope work rappel"
+          }
+
+        ]
+
+      }
+
+    }
+
   }
-};
 
-/* ============================================================
-   CATEGORY LIST
-   ============================================================ */
-const ALL_CATEGORIES = [
-  KNOTS,
-  CLIMBING,
-  THROWBALL,
-  CUTTING,
-  BUSINESS,
-  SAFETY
 ];
 
 /* ============================================================
    BUILD VIDEO LIBRARY
-   ============================================================ */
-function buildVideoLibrary() {
-  const container = document.getElementById("videoContainer");
-  if (!container) return;
+============================================================ */
 
-  ALL_CATEGORIES.forEach(category => {
-    const meta = CATEGORY_META[category.title.toUpperCase()] || {};
+function buildVideoLibrary(){
 
-    /* CATEGORY WRAPPER */
-    const catDiv = document.createElement("div");
-    catDiv.className = "category";
-    catDiv.dataset.cat = category.title.toLowerCase();
+  const container =
+  document.getElementById(
+    "videoContainer"
+  );
 
-    /* CATEGORY HEADER */
-    const catHeader = document.createElement("div");
-    catHeader.className = "category-header";
+  if(!container) return;
+
+  VIDEO_LIBRARY.forEach(
+    category=>{
+
+    const catDiv =
+    document.createElement(
+      "div"
+    );
+
+    catDiv.className =
+    "category";
+
+    const catHeader =
+    document.createElement(
+      "div"
+    );
+
+    catHeader.className =
+    "category-header";
+
     catHeader.innerHTML = `
-      <h2 style="color:${meta.color || "#fff"}">
-        ${meta.icon || ""} ${category.title}
+
+      <h2 style="color:${category.color}">
+
+        ${category.icon}
+
+        ${category.title}
+
       </h2>
-      <p class="category-description">${meta.description || ""}</p>
+
+      <p class="category-description">
+
+        ${category.description}
+
+      </p>
+
     `;
-    catHeader.addEventListener("click", () => {
-      catDiv.classList.toggle("open");
-    });
 
-    catDiv.appendChild(catHeader);
+    catHeader.addEventListener(
+      "click",
+      ()=>{
 
-    /* SUBCATEGORIES */
-    Object.values(category.subcategories).forEach(sub => {
-      const subDiv = document.createElement("div");
-      subDiv.className = "subcategory";
+      catDiv.classList.toggle(
+        "open"
+      );
 
-      const subHeader = document.createElement("div");
-      subHeader.className = "subcategory-header";
-      subHeader.innerHTML = `<h3>${sub.title}</h3>`;
-      subHeader.addEventListener("click", () => {
-        subDiv.classList.toggle("open");
-      });
+      }
+    );
 
-      subDiv.appendChild(subHeader);
+    catDiv.appendChild(
+      catHeader
+    );
 
-      /* VIDEO GRID */
-      const grid = document.createElement("div");
-      grid.className = "video-grid";
+    Object.values(
+      category.subcategories
+    ).forEach(
+      sub=>{
 
-      sub.videos.forEach(video => {
-        const card = document.createElement("div");
-        card.className = "video-card";
-        card.dataset.tags = video.tags || "";
-        card.dataset.title = video.title.toLowerCase();
+      const subDiv =
+      document.createElement(
+        "div"
+      );
+
+      subDiv.className =
+      "subcategory";
+
+      const subHeader =
+      document.createElement(
+        "div"
+      );
+
+      subHeader.className =
+      "subcategory-header";
+
+      subHeader.innerHTML =
+
+      `<h3>${sub.title}</h3>`;
+
+      subHeader.addEventListener(
+        "click",
+        ()=>{
+
+        subDiv.classList.toggle(
+          "open"
+        );
+
+        }
+      );
+
+      subDiv.appendChild(
+        subHeader
+      );
+
+      const grid =
+      document.createElement(
+        "div"
+      );
+
+      grid.className =
+      "video-grid";
+
+      sub.videos.forEach(
+        video=>{
+
+        const card =
+        document.createElement(
+          "div"
+        );
+
+        card.className =
+        "video-card";
+
+        card.dataset.title =
+        video.title.toLowerCase();
+
+        card.dataset.tags =
+        video.tags;
 
         card.innerHTML = `
-          <h4>${video.title}</h4>
-          <video controls src="${video.src}"></video>
+
+          <h4>
+
+            ${video.title}
+
+          </h4>
+
+          <video
+            controls
+            preload="metadata"
+            playsinline>
+
+            <source
+              src="${video.src}"
+              type="video/mp4">
+
+          </video>
+
         `;
 
-        grid.appendChild(card);
-      });
+        grid.appendChild(
+          card
+        );
 
-      subDiv.appendChild(grid);
-      catDiv.appendChild(subDiv);
-    });
+        }
+      );
 
-    container.appendChild(catDiv);
-  });
+      subDiv.appendChild(
+        grid
+      );
+
+      catDiv.appendChild(
+        subDiv
+      );
+
+      }
+    );
+
+    container.appendChild(
+      catDiv
+    );
+
+    }
+  );
+
 }
 
 /* ============================================================
-   SEARCH SYSTEM (UPGRADED)
-   ============================================================ */
-function initSearch() {
-  const searchInput = document.getElementById("videoSearch");
-  if (!searchInput) return;
+   SEARCH
+============================================================ */
 
-  searchInput.addEventListener("input", () => {
-    const term = searchInput.value.toLowerCase();
+function initSearch(){
 
-    document.querySelectorAll(".video-card").forEach(card => {
-      const text = card.dataset.title || "";
-      const tags = card.dataset.tags.toLowerCase() || "";
+  const searchInput =
+  document.getElementById(
+    "videoSearch"
+  );
+
+  if(!searchInput) return;
+
+  searchInput.addEventListener(
+    "input",
+    ()=>{
+
+    const term =
+    searchInput.value.toLowerCase();
+
+    document
+    .querySelectorAll(
+      ".video-card"
+    )
+    .forEach(
+      card=>{
+
+      const title =
+      card.dataset.title || "";
+
+      const tags =
+      card.dataset.tags || "";
 
       const match =
-        text.includes(term) ||
-        tags.includes(term);
 
-      card.style.display = match ? "" : "none";
-    });
-  });
+      title.includes(term) ||
+
+      tags.toLowerCase().includes(
+        term
+      );
+
+      card.style.display =
+      match ? "" : "none";
+
+      }
+    );
+
+    }
+  );
+
+}
+
+/* ============================================================
+   AUTO PLAY ON SCROLL
+============================================================ */
+
+function initVideoObserver(){
+
+  const observer =
+  new IntersectionObserver(
+
+    (entries)=>{
+
+      entries.forEach(
+
+        (entry)=>{
+
+          const video =
+          entry.target;
+
+          if(entry.isIntersecting){
+
+            video.play()
+            .catch(()=>{});
+
+          }else{
+
+            video.pause();
+
+          }
+
+        }
+
+      );
+
+    },
+
+    {
+      threshold:.4
+    }
+
+  );
+
+  document
+  .querySelectorAll(
+    ".video-card video"
+  )
+  .forEach(
+    video=>{
+
+    observer.observe(
+      video
+    );
+
+    }
+  );
+
 }
 
 /* ============================================================
    INIT
-   ============================================================ */
-document.addEventListener("DOMContentLoaded", () => {
-  buildVideoLibrary();
-  initSearch();
-});
+============================================================ */
+
+document.addEventListener(
+
+  "DOMContentLoaded",
+
+  ()=>{
+
+    buildVideoLibrary();
+
+    initSearch();
+
+    setTimeout(
+      initVideoObserver,
+      500
+    );
+
+  }
+
+);
