@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>
+
+Student Dashboard | Chainsaw Clay Academy
+
+</title>
+
+<link
+rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+<link
+rel="stylesheet"
+href="/climbing-class/public/pages/student/css/dashboard.css">
+
+</head>
+
+<body>
+
+<div id="academy-watermark"></div>
+
+<header id="compact-header">
+
+<img
+src="/img/climb-logo.jpg"
+id="header-logo">
+
+<div id="header-text">
+
+<h1>
+
+Student Dashboard
+
+</h1>
+
+<p>
+
+Chainsaw Clay Academy Portal
+
+</p>
+
+</div>
+
+</header>
+
+<div class="overlay">
+
+<section id="student-banner">
+
+<div class="student-profile">
+
+<img
+src="/img/student-avatar.png"
+class="student-avatar"
+id="studentPhoto">
+
+<div>
+
+<h1 id="studentName">
+
+Student Name
+
+</h1>
+
+<div
+id="studentLevel"
+class="level-advanced">
+
+🟠 Advanced Climber
+
+</div>
+
+<p>
+
+Member Since
+<span id="memberSince">
+
+2026
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+<div class="student-progress">
+
+<h3>
+
+Path To Master Level
+
+</h3>
+
+<div class="progress-bar">
+
+<div
+id="progressFill"
+class="progress-fill">
+
+65%
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard-grid">
+
+<div class="category-card status-card">
+
+<h3>
+
+✅ Status Center
+
+</h3>
+
+<ul>
+
+<li>Waiver: Signed</li>
+
+<li>Enrollment: Active</li>
+
+<li>Attendance: 96%</li>
+
+<li>Certificates: 8</li>
+
+<li>Next Class: Advanced Rigging</li>
+
+</ul>
+
+</div>
+
+<div class="category-card">
+
+<h3>
+
+🔔 Notifications
+
+</h3>
+
+<div id="notificationsFeed">
+
+<p>
+
+New Rigging Course Released
+
+</p>
+
+<p>
+
+Field Day Added
+
+</p>
+
+<p>
+
+Message From Clay
+
+</p>
+
+</div>
+
+</div>
+
+<div class="category-card">
+
+<h3>
+
+📬 Messages
+
+</h3>
+
+<div id="messagePreview">
+
+<p>
+
+New Message Available
+
+</p>
+
+</div>
+
+<a
+href="/climbing-class/public/pages/student/pages/messages.html"
+class="btn">
+
+Open Inbox
+
+</a>
+
+</div>
+
+<div class="category-card">
+
+<h3>
+
+🏅 Certificates
+
+</h3>
+
+<p>
+
+View and download earned certifications.
+
+</p>
+
+<a
+href="/climbing-class/public/pages/student/pages/certificates.html"
+class="btn">
+
+View Certificates
+
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+📅 Academy Calendar
+
+</h2>
+
+<p>
+
+Class schedules, field days, events, announcements, registrations, and updates are managed through the Academy Calendar.
+
+</p>
+
+<div id="calendarContainer">
+
+<iframe
+src="/climbing-class/public/pages/student/pages/calendar.html"
+class="calendar-frame">
+
+</iframe>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+🎓 Training Roadmap
+
+</h2>
+
+<div class="roadmap">
+
+<div class="roadmap-step completed">
+
+✅ Beginner
+
+</div>
+
+<div class="roadmap-step completed">
+
+✅ Intermediate
+
+</div>
+
+<div class="roadmap-step current">
+
+🟠 Advanced
+
+</div>
+
+<div class="roadmap-step">
+
+⬜ Master
+
+</div>
+
+<div class="roadmap-step">
+
+⬜ Instructor
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+📖 My Guides
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+Throwline Handbook
+
+</div>
+
+<div class="category-card">
+
+Rigging Manual
+
+</div>
+
+<div class="category-card">
+
+Business Guide
+
+</div>
+
+<div class="category-card">
+
+Equipment Guide
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+🎥 Continue Learning
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+Continue Watching
+
+</div>
+
+<div class="category-card">
+
+Recently Added
+
+</div>
+
+<div class="category-card">
+
+Recommended Videos
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+📝 Instructor Notes
+
+</h2>
+
+<div class="category-card">
+
+<p>
+
+Great improvement in canopy movement.
+
+Need more work with redirects before Master Rigging.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+🏆 Achievements
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+First Climb
+
+</div>
+
+<div class="category-card">
+
+Throwline Graduate
+
+</div>
+
+<div class="category-card">
+
+Rigging Foundations
+
+</div>
+
+<div class="category-card">
+
+30 Training Hours
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+🚀 Recommended Courses
+
+</h2>
+
+<div id="courseTicker">
+
+<div class="ticker-track">
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Advanced Rigging
+
+</a>
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Master Climbing
+
+</a>
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Lumberjacking Systems
+
+</a>
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Industry Survival
+
+</a>
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Business Systems
+
+</a>
+
+<a href="/climbing-class/public/pages/enrollment.html">
+
+Rescue Awareness
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<button
+id="floatingEnrollBtn">
+
+📚 Enroll
+
+</button>
+
+<div id="enrollDrawer">
+
+<div class="drawer-inner">
+
+<h3>
+
+Academy Enrollment
+
+</h3>
+
+<form id="quickEnrollForm">
+
+<input
+type="text"
+placeholder="Full Name"
+required>
+
+<input
+type="email"
+placeholder="Email"
+required>
+
+<input
+type="tel"
+placeholder="Phone"
+required>
+
+<select>
+
+<option>
+Select Course
+</option>
+
+<option>
+Beginner Climbing
+</option>
+
+<option>
+Advanced Rigging
+</option>
+
+<option>
+Master Program
+</option>
+
+<option>
+Lumberjacking
+</option>
+
+</select>
+
+<a
+href="/climbing-class/public/pages/enrollment.html"
+class="btn">
+
+Continue Enrollment
+
+</a>
+
+</form>
+
+</div>
+
+</div>
+
+<script
+src="/climbing-class/public/pages/student/js/dashboard.js">
+
+</script>
+
+</body>
+
+</html>
