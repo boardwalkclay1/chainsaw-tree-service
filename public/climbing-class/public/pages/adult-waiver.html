@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>
+
+Adult Participant Waiver | Chainsaw Clay Academy
+
+</title>
+
+<link
+rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+<style>
+
+.signature-wrapper{
+
+  background:#111;
+
+  padding:20px;
+
+  border-radius:15px;
+
+  margin-top:20px;
+
+}
+
+#signatureCanvas{
+
+  width:100%;
+
+  max-width:800px;
+
+  height:250px;
+
+  background:white;
+
+  border-radius:10px;
+
+  touch-action:none;
+
+  display:block;
+
+}
+
+.waiver-box{
+
+  background:rgba(0,0,0,.6);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  padding:20px;
+
+  border-radius:15px;
+
+  margin-bottom:20px;
+
+}
+
+.checkbox-row{
+
+  margin:15px 0;
+
+  display:flex;
+
+  gap:10px;
+
+  align-items:flex-start;
+
+}
+
+label{
+
+  display:block;
+
+  margin-bottom:8px;
+
+}
+
+input,
+textarea{
+
+  width:100%;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="leaf-container"></div>
+
+<header id="compact-header">
+
+<img
+src="/img/climb-logo.jpg"
+id="header-logo">
+
+<div id="header-text">
+
+<h1>
+
+Chainsaw Clay Academy
+
+</h1>
+
+<p>
+
+Adult Liability Waiver & Release
+
+</p>
+
+</div>
+
+</header>
+
+<div class="overlay">
+
+<section class="intro-section">
+
+<h2>
+
+Adult Participant Waiver
+
+</h2>
+
+<p>
+
+This is a legally binding agreement.
+
+Please read every section carefully before signing.
+
+</p>
+
+</section>
+
+<form id="adultWaiverForm">
+
+<section class="waiver-box">
+
+<h2>
+
+Participant Information
+
+</h2>
+
+<label>
+
+Full Legal Name
+
+</label>
+
+<input
+type="text"
+name="fullName"
+required>
+
+<label>
+
+Date Of Birth
+
+</label>
+
+<input
+type="date"
+name="dob"
+required>
+
+<label>
+
+Email
+
+</label>
+
+<input
+type="email"
+name="email"
+required>
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+name="phone"
+required>
+
+<label>
+
+Address
+
+</label>
+
+<textarea
+name="address"
+rows="3"
+required></textarea>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Assumption Of Risk
+
+</h2>
+
+<p>
+
+I understand that participation in arborist training, tree climbing, footlocking, rope access, throwline operations, canopy navigation, chainsaw use, rigging systems, aerial rescue practice, elevated work positioning, rappelling, and related activities involves serious risks.
+
+</p>
+
+<p>
+
+These risks include, but are not limited to:
+
+</p>
+
+<ul>
+
+<li>Falls From Height</li>
+
+<li>Equipment Failure</li>
+
+<li>Cuts And Lacerations</li>
+
+<li>Impact Injuries</li>
+
+<li>Falling Limbs</li>
+
+<li>Property Damage</li>
+
+<li>Paralysis</li>
+
+<li>Permanent Disability</li>
+
+<li>Death</li>
+
+</ul>
+
+<p>
+
+I voluntarily assume all risks known and unknown associated with participation.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Medical Fitness
+
+</h2>
+
+<p>
+
+I certify that I am physically capable of participating in strenuous physical activities.
+
+</p>
+
+<p>
+
+I understand that I am responsible for consulting a physician if I have any medical concerns prior to participation.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Equipment Responsibility
+
+</h2>
+
+<p>
+
+I understand that any personal climbing, rigging, chainsaw, or safety equipment I provide is my responsibility.
+
+</p>
+
+<p>
+
+Academy instructors may prohibit the use of equipment they determine to be unsafe.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Photography & Media Release
+
+</h2>
+
+<p>
+
+I grant Chainsaw Clay Academy permission to photograph, film, record, and use my image, likeness, voice, or training activities for promotional, training, educational, social media, website, and marketing purposes.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Release Of Liability
+
+</h2>
+
+<p>
+
+To the maximum extent permitted by law, I release, waive, discharge, and hold harmless Chainsaw Clay Academy, Chainsaw Clay Tree Service, instructors, assistants, volunteers, property owners, affiliates, sponsors, and representatives from all claims, liabilities, damages, demands, causes of action, costs, expenses, attorney fees, and losses arising from participation in academy activities.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Medical Treatment Authorization
+
+</h2>
+
+<p>
+
+If I become injured or incapacitated during participation, I authorize emergency medical care deemed necessary by responding personnel.
+
+</p>
+
+<p>
+
+I accept responsibility for any resulting medical costs.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Student Conduct
+
+</h2>
+
+<p>
+
+I agree to follow all safety procedures and instructor directions.
+
+</p>
+
+<p>
+
+Unsafe behavior may result in immediate removal from training activities without refund.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Electronic Signature Agreement
+
+</h2>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I acknowledge that this electronic signature shall carry the same force and effect as a handwritten signature.
+
+</div>
+
+</div>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I certify that I have read and fully understand this waiver.
+
+</div>
+
+</div>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I voluntarily agree to all terms contained within this agreement.
+
+</div>
+
+</div>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Emergency Contact
+
+</h2>
+
+<label>
+
+Emergency Contact Name
+
+</label>
+
+<input
+type="text"
+name="emergencyName"
+required>
+
+<label>
+
+Emergency Contact Phone
+
+</label>
+
+<input
+type="tel"
+name="emergencyPhone"
+required>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Digital Signature
+
+</h2>
+
+<div class="signature-wrapper">
+
+<canvas
+id="signatureCanvas"
+width="800"
+height="250">
+</canvas>
+
+<div
+style="margin-top:15px;display:flex;gap:15px;flex-wrap:wrap;">
+
+<button
+type="button"
+id="clearSignature"
+class="btn secondary">
+
+Clear Signature
+
+</button>
+
+</div>
+
+</div>
+
+<label>
+
+Printed Name
+
+</label>
+
+<input
+type="text"
+name="signatureName"
+required>
+
+<label>
+
+Date Signed
+
+</label>
+
+<input
+type="date"
+id="signedDate"
+required>
+
+</section>
+
+<section class="waiver-box">
+
+<button
+type="submit"
+class="btn primary">
+
+Sign Adult Waiver
+
+</button>
+
+</section>
+
+</form>
+
+</div>
+
+<script>
+
+document.getElementById(
+"signedDate"
+).value =
+new Date()
+.toISOString()
+.split("T")[0];
+
+const canvas =
+document.getElementById(
+"signatureCanvas"
+);
+
+const ctx =
+canvas.getContext(
+"2d"
+);
+
+let drawing =
+false;
+
+function startDraw(e){
+
+drawing = true;
+
+ctx.beginPath();
+
+const rect =
+canvas.getBoundingClientRect();
+
+const x =
+(e.touches ? e.touches[0].clientX : e.clientX)
+- rect.left;
+
+const y =
+(e.touches ? e.touches[0].clientY : e.clientY)
+- rect.top;
+
+ctx.moveTo(x,y);
+
+}
+
+function draw(e){
+
+if(!drawing) return;
+
+const rect =
+canvas.getBoundingClientRect();
+
+const x =
+(e.touches ? e.touches[0].clientX : e.clientX)
+- rect.left;
+
+const y =
+(e.touches ? e.touches[0].clientY : e.clientY)
+- rect.top;
+
+ctx.lineWidth = 2;
+
+ctx.lineCap = "round";
+
+ctx.lineTo(x,y);
+
+ctx.stroke();
+
+}
+
+function stopDraw(){
+
+drawing = false;
+
+}
+
+canvas.addEventListener(
+"mousedown",
+startDraw
+);
+
+canvas.addEventListener(
+"mousemove",
+draw
+);
+
+canvas.addEventListener(
+"mouseup",
+stopDraw
+);
+
+canvas.addEventListener(
+"mouseleave",
+stopDraw
+);
+
+canvas.addEventListener(
+"touchstart",
+startDraw
+);
+
+canvas.addEventListener(
+"touchmove",
+draw
+);
+
+canvas.addEventListener(
+"touchend",
+stopDraw
+);
+
+document
+.getElementById(
+"clearSignature"
+)
+.addEventListener(
+"click",
+()=>{
+
+ctx.clearRect(
+0,
+0,
+canvas.width,
+canvas.height
+);
+
+}
+);
+
+document
+.getElementById(
+"adultWaiverForm"
+)
+.addEventListener(
+"submit",
+async(e)=>{
+
+e.preventDefault();
+
+const signatureData =
+canvas.toDataURL(
+"image/png"
+);
+
+const payload = {
+
+fullName:
+e.target.fullName.value,
+
+email:
+e.target.email.value,
+
+phone:
+e.target.phone.value,
+
+dob:
+e.target.dob.value,
+
+address:
+e.target.address.value,
+
+emergencyName:
+e.target.emergencyName.value,
+
+emergencyPhone:
+e.target.emergencyPhone.value,
+
+signatureName:
+e.target.signatureName.value,
+
+signedDate:
+document.getElementById(
+"signedDate"
+).value,
+
+signature:
+signatureData
+
+};
+
+console.log(payload);
+
+/* submit to worker here */
+
+alert(
+"Waiver Signed Successfully"
+);
+
+}
+);
+
+</script>
+
+</body>
+
+</html>
