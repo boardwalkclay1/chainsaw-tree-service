@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>
+
+Minor Participant Waiver | Chainsaw Clay Academy
+
+</title>
+
+<link
+rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
+
+<style>
+
+.signature-wrapper{
+
+  background:#111;
+
+  padding:20px;
+
+  border-radius:15px;
+
+  margin-top:20px;
+
+}
+
+#signatureCanvas{
+
+  width:100%;
+
+  max-width:800px;
+
+  height:250px;
+
+  background:white;
+
+  border-radius:10px;
+
+  touch-action:none;
+
+  display:block;
+
+}
+
+.waiver-box{
+
+  background:rgba(0,0,0,.6);
+
+  border:1px solid rgba(255,255,255,.08);
+
+  border-radius:15px;
+
+  padding:20px;
+
+  margin-bottom:20px;
+
+}
+
+.checkbox-row{
+
+  display:flex;
+
+  gap:12px;
+
+  margin-bottom:15px;
+
+  align-items:flex-start;
+
+}
+
+label{
+
+  display:block;
+
+  margin-bottom:8px;
+
+}
+
+input,
+textarea{
+
+  width:100%;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="leaf-container"></div>
+
+<header id="compact-header">
+
+<img
+src="/img/climb-logo.jpg"
+id="header-logo">
+
+<div id="header-text">
+
+<h1>
+
+Chainsaw Clay Academy
+
+</h1>
+
+<p>
+
+Parent / Guardian Waiver & Consent
+
+</p>
+
+</div>
+
+</header>
+
+<div class="overlay">
+
+<section class="intro-section">
+
+<h2>
+
+Minor Participant Agreement
+
+</h2>
+
+<p>
+
+This agreement must be completed by the parent or legal guardian of any participant under eighteen (18) years of age.
+
+</p>
+
+</section>
+
+<form id="minorWaiverForm">
+
+<section class="waiver-box">
+
+<h2>
+
+Minor Information
+
+</h2>
+
+<label>
+
+Minor's Full Legal Name
+
+</label>
+
+<input
+type="text"
+name="childName"
+required>
+
+<label>
+
+Date Of Birth
+
+</label>
+
+<input
+type="date"
+name="childDob"
+required>
+
+<label>
+
+Age
+
+</label>
+
+<input
+type="number"
+name="childAge"
+required>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Parent / Guardian Information
+
+</h2>
+
+<label>
+
+Parent / Guardian Full Legal Name
+
+</label>
+
+<input
+type="text"
+name="parentName"
+required>
+
+<label>
+
+Relationship To Minor
+
+</label>
+
+<input
+type="text"
+name="relationship"
+required>
+
+<label>
+
+Email
+
+</label>
+
+<input
+type="email"
+name="parentEmail"
+required>
+
+<label>
+
+Phone Number
+
+</label>
+
+<input
+type="tel"
+name="parentPhone"
+required>
+
+<label>
+
+Address
+
+</label>
+
+<textarea
+name="address"
+rows="3"
+required></textarea>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Acknowledgement Of Risk
+
+</h2>
+
+<p>
+
+I understand that tree climbing, arborist training, rappelling, rope systems, aerial rescue exercises, footlocking, throwline activities, equipment operation, chainsaw education, rigging systems, and elevated activities involve substantial risk.
+
+</p>
+
+<p>
+
+I understand these risks may result in:
+
+</p>
+
+<ul>
+
+<li>Falls From Height</li>
+
+<li>Impact Injuries</li>
+
+<li>Cuts & Abrasions</li>
+
+<li>Equipment Failure</li>
+
+<li>Property Damage</li>
+
+<li>Permanent Disability</li>
+
+<li>Serious Injury</li>
+
+<li>Death</li>
+
+</ul>
+
+<p>
+
+I knowingly permit the minor listed above to participate and voluntarily accept these risks on behalf of the participant.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Parental Consent
+
+</h2>
+
+<p>
+
+I certify that I am the parent or lawful guardian of the minor identified in this agreement.
+
+</p>
+
+<p>
+
+I authorize the child's participation in all approved academy activities including climbing, rappelling, training exercises, demonstrations, educational events, and skill development programs.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Medical Authorization
+
+</h2>
+
+<p>
+
+I authorize emergency medical care for the minor participant if I cannot be reached and emergency treatment becomes necessary.
+
+</p>
+
+<p>
+
+I acknowledge responsibility for all resulting medical expenses.
+
+</p>
+
+<label>
+
+Medical Conditions / Allergies
+
+</label>
+
+<textarea
+name="medicalNotes"
+rows="4"></textarea>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Equipment Agreement
+
+</h2>
+
+<p>
+
+I understand that academy staff may prohibit any equipment they consider unsafe.
+
+</p>
+
+<p>
+
+I understand that participation may involve ropes, saddles, helmets, climbing systems, and other specialized arborist equipment.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Media Release
+
+</h2>
+
+<p>
+
+I grant permission for photographs, video recordings, interviews, promotional media, educational recordings, and training documentation involving the participant.
+
+</p>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+name="mediaConsent">
+
+<div>
+
+I authorize media use.
+
+</div>
+
+</div>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Student Conduct Agreement
+
+</h2>
+
+<p>
+
+The participant must follow instructor directions, safety procedures, and academy rules at all times.
+
+</p>
+
+<p>
+
+Unsafe behavior may result in immediate removal from activities.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Release Of Liability
+
+</h2>
+
+<p>
+
+I release, waive, discharge, and hold harmless Chainsaw Clay Academy, Chainsaw Clay Tree Service, instructors, assistants, volunteers, affiliates, sponsors, property owners, and representatives from all claims, liabilities, damages, losses, costs, or causes of action arising from the minor's participation.
+
+</p>
+
+<p>
+
+This release applies to the fullest extent permitted by law.
+
+</p>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Emergency Contact
+
+</h2>
+
+<label>
+
+Emergency Contact Name
+
+</label>
+
+<input
+type="text"
+name="emergencyName"
+required>
+
+<label>
+
+Emergency Contact Phone
+
+</label>
+
+<input
+type="tel"
+name="emergencyPhone"
+required>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Electronic Signature Agreement
+
+</h2>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I understand this electronic signature is legally binding.
+
+</div>
+
+</div>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I certify I am the legal parent or guardian of the participant.
+
+</div>
+
+</div>
+
+<div class="checkbox-row">
+
+<input
+type="checkbox"
+required>
+
+<div>
+
+I have read and agree to all terms of this agreement.
+
+</div>
+
+</div>
+
+</section>
+
+<section class="waiver-box">
+
+<h2>
+
+Parent / Guardian Signature
+
+</h2>
+
+<div class="signature-wrapper">
+
+<canvas
+id="signatureCanvas"
+width="800"
+height="250">
+</canvas>
+
+<br>
+
+<button
+type="button"
+id="clearSignature"
+class="btn secondary">
+
+Clear Signature
+
+</button>
+
+</div>
+
+<label>
+
+Parent / Guardian Printed Name
+
+</label>
+
+<input
+type="text"
+name="printedName"
+required>
+
+<label>
+
+Date Signed
+
+</label>
+
+<input
+type="date"
+id="signedDate"
+required>
+
+</section>
+
+<section class="waiver-box">
+
+<button
+type="submit"
+class="btn primary">
+
+Sign Minor Waiver
+
+</button>
+
+</section>
+
+</form>
+
+</div>
+
+<script>
+
+document
+.getElementById(
+"signedDate"
+)
+.value =
+new Date()
+.toISOString()
+.split("T")[0];
+
+const canvas =
+document.getElementById(
+"signatureCanvas"
+);
+
+const ctx =
+canvas.getContext(
+"2d"
+);
+
+let drawing =
+false;
+
+function getPos(e){
+
+const rect =
+canvas.getBoundingClientRect();
+
+const point =
+e.touches
+? e.touches[0]
+: e;
+
+return {
+
+x:
+point.clientX -
+rect.left,
+
+y:
+point.clientY -
+rect.top
+
+};
+
+}
+
+function startDraw(e){
+
+drawing = true;
+
+const pos =
+getPos(e);
+
+ctx.beginPath();
+
+ctx.moveTo(
+pos.x,
+pos.y
+);
+
+}
+
+function draw(e){
+
+if(!drawing) return;
+
+const pos =
+getPos(e);
+
+ctx.lineWidth = 2;
+
+ctx.lineCap = "round";
+
+ctx.lineTo(
+pos.x,
+pos.y
+);
+
+ctx.stroke();
+
+}
+
+function stopDraw(){
+
+drawing = false;
+
+}
+
+canvas.addEventListener(
+"mousedown",
+startDraw
+);
+
+canvas.addEventListener(
+"mousemove",
+draw
+);
+
+canvas.addEventListener(
+"mouseup",
+stopDraw
+);
+
+canvas.addEventListener(
+"mouseleave",
+stopDraw
+);
+
+canvas.addEventListener(
+"touchstart",
+startDraw
+);
+
+canvas.addEventListener(
+"touchmove",
+draw
+);
+
+canvas.addEventListener(
+"touchend",
+stopDraw
+);
+
+document
+.getElementById(
+"clearSignature"
+)
+.onclick = ()=>{
+
+ctx.clearRect(
+0,
+0,
+canvas.width,
+canvas.height
+);
+
+};
+
+document
+.getElementById(
+"minorWaiverForm"
+)
+.addEventListener(
+"submit",
+async(e)=>{
+
+e.preventDefault();
+
+const payload = {
+
+childName:
+e.target.childName.value,
+
+childDob:
+e.target.childDob.value,
+
+childAge:
+e.target.childAge.value,
+
+parentName:
+e.target.parentName.value,
+
+relationship:
+e.target.relationship.value,
+
+parentEmail:
+e.target.parentEmail.value,
+
+parentPhone:
+e.target.parentPhone.value,
+
+address:
+e.target.address.value,
+
+medicalNotes:
+e.target.medicalNotes.value,
+
+emergencyName:
+e.target.emergencyName.value,
+
+emergencyPhone:
+e.target.emergencyPhone.value,
+
+printedName:
+e.target.printedName.value,
+
+signedDate:
+document.getElementById(
+"signedDate"
+).value,
+
+signature:
+canvas.toDataURL(
+"image/png"
+)
+
+};
+
+console.log(
+payload
+);
+
+/* submit to worker */
+
+alert(
+"Minor Waiver Signed Successfully"
+);
+
+}
+);
+
+</script>
+
+</body>
+
+</html>
