@@ -5,62 +5,85 @@
 
 <meta charset="UTF-8">
 
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1.0">
-
 <title>
-
-📈 Sales Calendar
-
+🌲 Chainsaw Clay Calendar
 </title>
 
-<link
-rel="stylesheet"
-href="/css/index.css">
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
 
 <link
 rel="stylesheet"
-href="/sales/css/calendar.css">
+href="/climbing-class/admin/admin.css">
 
 </head>
 
 <body>
 
-<div id="bg-lock"></div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
 
-<header class="calendar-header">
+<header class="admin-header">
 
 <img
 src="/img/tree-service-logo.png"
-class="calendar-logo"
+class="admin-logo"
+id="menuLogo"
 alt="Chainsaw Clay">
-
-<div>
 
 <h1>
 
-📈 SALES CALENDAR
+📅 CALENDAR COMMAND CENTER
 
 </h1>
 
 <p>
 
-Estimates • Follow Ups • Closings • Commissions
+Classes • Jobs • Estimates • Events
 
 </p>
 
-</div>
-
-<a
-href="/sales/index.html"
-class="link-btn">
-
-Dashboard
-
-</a>
-
 </header>
+
+<div id="sideMenu">
+
+<button id="closeMenu">
+
+✕ Close Menu
+
+</button>
+
+<nav>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+
+<a href="lead-board.html">📋 Leads</a>
+
+<a href="clients.html">🤝 Clients</a>
+
+<a href="estimates.html">🧾 Estimates</a>
+
+<a href="jobs.html">🌲 Jobs</a>
+
+<a href="students.html">🎓 Students</a>
+
+<a href="calendar.html">📅 Calendar</a>
+
+<a href="messages.html">💬 Messages</a>
+
+<a href="payments.html">💰 Payments</a>
+
+<a href="analytics.html">📈 Analytics</a>
+
+<a href="settings.html">⚙️ Settings</a>
+
+</nav>
+
+</div>
 
 <main>
 
@@ -68,7 +91,7 @@ Dashboard
 
 <h2>
 
-📈 Sales Overview
+📅 Schedule Overview
 
 </h2>
 
@@ -78,11 +101,11 @@ Dashboard
 
 <h3>
 
-🏡 Estimates
+🌲 Jobs Today
 
 </h3>
 
-<span id="todaysEstimates">
+<span id="todaysJobs">
 
 0
 
@@ -94,11 +117,11 @@ Dashboard
 
 <h3>
 
-📞 Follow Ups
+🎓 Classes
 
 </h3>
 
-<span id="todaysFollowups">
+<span id="todaysClasses">
 
 0
 
@@ -110,11 +133,11 @@ Dashboard
 
 <h3>
 
-✅ Closings
+👥 Consultations
 
 </h3>
 
-<span id="todaysClosings">
+<span id="todaysConsults">
 
 0
 
@@ -126,11 +149,11 @@ Dashboard
 
 <h3>
 
-💰 Commissions
+📍 Upcoming Events
 
 </h3>
 
-<span id="todaysCommissions">
+<span id="upcomingEvents">
 
 0
 
@@ -146,59 +169,69 @@ Dashboard
 
 <h2>
 
+⚡ Quick Actions
+
+</h2>
+
+<div id="dashboard-stats">
+
+<div class="stat-card">
+
+<button id="newJobBtn">
+
+🌲 New Job
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newClassBtn">
+
+🎓 New Class
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newEstimateBtn">
+
+🧾 New Estimate
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newEventBtn">
+
+📅 New Event
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
 📅 Monthly Calendar
 
 </h2>
 
-<div class="calendar-navigation">
-
-<button id="calendarPrev">
-
-◀ Previous
-
-</button>
-
-<h3 id="calendarCurrentMonth">
-
-Loading...
-
-</h3>
-
-<button id="calendarNext">
-
-Next ▶
-
-</button>
-
-</div>
-
-<div class="calendar-legend">
-
-<div class="legend-item">
-<span class="legend estimate"></span>
-Estimate
-</div>
-
-<div class="legend-item">
-<span class="legend followup"></span>
-Follow Up
-</div>
-
-<div class="legend-item">
-<span class="legend closing"></span>
-Closing
-</div>
-
-<div class="legend-item">
-<span class="legend commission"></span>
-Commission
-</div>
-
-</div>
-
 <div id="calendarContainer">
 
-<table id="calendarTable">
+<table
+id="calendarTable"
+style="width:100%;text-align:center;">
 
 <thead>
 
@@ -230,13 +263,17 @@ Commission
 
 <h2>
 
-📋 Selected Day
+🌲 Scheduled Jobs
 
 </h2>
 
-<div id="selectedDayEvents">
+<div id="jobSchedule">
 
-Click a calendar day.
+<div class="admin-card">
+
+Loading Job Schedule...
+
+</div>
 
 </div>
 
@@ -246,13 +283,17 @@ Click a calendar day.
 
 <h2>
 
-🏡 Estimates
+🎓 Class Schedule
 
 </h2>
 
-<div id="estimateSchedule">
+<div id="classSchedule">
 
-Loading...
+<div class="admin-card">
+
+Loading Classes...
+
+</div>
 
 </div>
 
@@ -262,13 +303,17 @@ Loading...
 
 <h2>
 
-📞 Follow Ups
+📞 Consultations
 
 </h2>
 
-<div id="followupSchedule">
+<div id="consultSchedule">
 
-Loading...
+<div class="admin-card">
+
+Loading Consultations...
+
+</div>
 
 </div>
 
@@ -278,13 +323,50 @@ Loading...
 
 <h2>
 
-💰 Commission Events
+📝 Create Calendar Event
 
 </h2>
 
-<div id="commissionSchedule">
+<input
+type="text"
+id="eventTitle"
+placeholder="Event Title">
 
-Loading...
+<input
+type="date"
+id="eventDate">
+
+<input
+type="time"
+id="eventTime">
+
+<textarea
+id="eventNotes"
+placeholder="Notes"></textarea>
+
+<button id="saveEventBtn">
+
+💾 Save Event
+
+</button>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🗓 Upcoming Events
+
+</h2>
+
+<div id="eventList">
+
+<div class="admin-card">
+
+No Upcoming Events
+
+</div>
 
 </div>
 
@@ -292,9 +374,120 @@ Loading...
 
 </main>
 
-<script
-type="module"
-src="/js/calendar/calendar-sales.js">
+<script>
+
+const now = new Date();
+
+const year = now.getFullYear();
+
+const month = now.getMonth();
+
+const firstDay =
+new Date(
+year,
+month,
+1
+).getDay();
+
+const daysInMonth =
+new Date(
+year,
+month + 1,
+0
+).getDate();
+
+const calendarBody =
+document.getElementById(
+"calendarBody"
+);
+
+let row =
+document.createElement(
+"tr"
+);
+
+for(
+let i=0;
+i<firstDay;
+i++
+){
+
+row.innerHTML +=
+"<td></td>";
+
+}
+
+for(
+let day=1;
+day<=daysInMonth;
+day++
+){
+
+if(
+(firstDay + day - 1) % 7 === 0
+){
+
+calendarBody.appendChild(
+row
+);
+
+row =
+document.createElement(
+"tr"
+);
+
+}
+
+row.innerHTML +=
+`<td style="
+padding:12px;
+border:1px solid #222;
+cursor:pointer;
+">${day}</td>`;
+
+}
+
+calendarBody.appendChild(
+row
+);
+
+</script>
+
+<script>
+
+document
+.getElementById(
+"menuLogo"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.add(
+"open"
+);
+}
+);
+
+document
+.getElementById(
+"closeMenu"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.remove(
+"open"
+);
+}
+);
 
 </script>
 
