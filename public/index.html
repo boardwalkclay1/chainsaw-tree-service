@@ -17,7 +17,7 @@ Chainsaw Clay's Tree Service
 
 <meta
 name="description"
-content="Professional Tree Service, Storm Cleanup, Tree Removal, Woodworking, Lumber Milling, Arborist Education and Technology Solutions.">
+content="Professional tree service, storm cleanup, tree removal, climbing, woodworking, lumber milling, technology solutions and arborist training.">
 
 <meta
 property="og:title"
@@ -37,6 +37,7 @@ content="website">
 
 <link
 rel="icon"
+type="image/png"
 href="/img/tree-service-logo.png">
 
 <link
@@ -53,42 +54,34 @@ href="/css/index.css">
 
 <div id="top-left">
 
+<button
+type="button"
+id="menu-trigger">
+
 <img
 src="/img/tree-service-logo.png"
 id="main-logo"
 alt="Chainsaw Clay Tree Service">
 
-<div id="business-info">
-
-<h1>
-
-Chainsaw Clay
-
-</h1>
-
-<p>
-
-Professional Tree Service
-
-</p>
+</button>
 
 <div id="top-contact-stack">
 
 <a
-href="tel:+14704692358">
+href="tel:+14704692358"
+class="stack-item">
 
 📞 (470) 469-2358
 
 </a>
 
 <a
-href="mailto:support@chainsawclay.com">
+href="mailto:support@chainsawclay.com"
+class="stack-item">
 
 ✉️ support@chainsawclay.com
 
 </a>
-
-</div>
 
 </div>
 
@@ -101,8 +94,8 @@ href="/climbing-class/public/index.html">
 
 <img
 src="/img/climb-logo.jpg"
-id="academy-logo"
-alt="Climbing Academy">
+id="climb-logo-top"
+alt="Chainsaw Clay Climbing Academy">
 
 </a>
 
@@ -128,32 +121,98 @@ Sales Login
 
 </header>
 
-<nav id="main-nav">
+<nav id="main-menu">
 
-<a href="/">Home</a>
+<div id="main-menu-inner">
 
-<a href="/pages/services.html">Services</a>
+<button
+type="button"
+id="main-menu-close">
 
-<a href="/pages/gallery.html">Gallery</a>
+✕
 
-<a href="/pages/faq.html">FAQ</a>
+</button>
 
-<a href="/climbing-class/public/index.html">
+<h2>
 
-Academy
+Chainsaw Clay
 
+</h2>
+
+<ul>
+
+<li>
+<a href="/">
+Home
 </a>
+</li>
+
+<li>
+<a href="/pages/services.html">
+Services
+</a>
+</li>
+
+<li>
+<a href="/pages/gallery.html">
+Gallery
+</a>
+</li>
+
+<li>
+<a href="/pages/faq.html">
+FAQ
+</a>
+</li>
+
+<li>
+<a href="/pages/privacy.html">
+Privacy Policy
+</a>
+</li>
+
+<li>
+<a href="/pages/terms.html">
+Terms & Conditions
+</a>
+</li>
+
+<li>
+<a href="/climbing-class/public/index.html">
+Climbing Academy
+</a>
+</li>
+
+<li>
+<a href="/staff/index.html">
+Staff Portal
+</a>
+</li>
+
+<li>
+<a href="/sales/index.html">
+Sales Portal
+</a>
+</li>
+
+</ul>
+
+</div>
 
 </nav>
 
+<main>
+
 <section id="hero">
 
+<div id="video-hero">
+
 <video
+id="heroVideo"
 autoplay
 muted
 loop
-playsinline
-id="hero-video">
+playsinline>
 
 <source
 src="/video/hero.mp4"
@@ -161,25 +220,35 @@ type="video/mp4">
 
 </video>
 
-<div id="hero-overlay">
+</div>
 
-<h1>
+<h1 class="hero-title">
 
 Chainsaw Clay's Tree Service
 
 </h1>
 
-<p>
+<p class="hero-tagline">
 
 Tree Service • Woodworking • Technology • Education
 
 </p>
 
+<div class="section-links">
+
 <a
 href="#estimate-section"
-class="hero-button">
+class="link-btn">
 
-Request Estimate
+Get A Free Estimate
+
+</a>
+
+<a
+href="/pages/services.html"
+class="link-btn">
+
+View Services
 
 </a>
 
@@ -189,7 +258,14 @@ Request Estimate
 
 <section id="estimate-section">
 
-<div class="section-title">
+<div class="section-header">
+
+<img
+src="/img/tree-service-logo.png"
+class="section-logo"
+alt="Tree Service">
+
+<div>
 
 <h2>
 
@@ -205,41 +281,80 @@ Fast Response • Professional Service
 
 </div>
 
+</div>
+
 <form id="estimate-form">
+
+<div class="field-row">
+
+<label>
+
+Full Name
+
+</label>
 
 <input
 type="text"
 name="name"
-placeholder="Full Name"
 required>
+
+</div>
+
+<div class="field-row">
+
+<label>
+
+Phone
+
+</label>
 
 <input
 type="tel"
 name="phone"
-placeholder="Phone Number"
 required>
+
+</div>
+
+<div class="field-row">
+
+<label>
+
+Email
+
+</label>
 
 <input
 type="email"
 name="email"
-placeholder="Email"
 required>
+
+</div>
+
+<div class="field-row">
+
+<label>
+
+Address
+
+</label>
 
 <input
 type="text"
 name="address"
-placeholder="Property Address"
 required>
+
+</div>
+
+<div class="field-row">
+
+<label>
+
+Service
+
+</label>
 
 <select
-name="service"
-required>
-
-<option value="">
-
-Select Service
-
-</option>
+name="service">
 
 <option>
 
@@ -261,7 +376,7 @@ Storm Cleanup
 
 <option>
 
-Wood Milling
+Dingo Service
 
 </option>
 
@@ -273,18 +388,39 @@ Grapple Truck Service
 
 <option>
 
-Dingo Service
+Wood Milling
+
+</option>
+
+<option>
+
+Custom Woodworking
 
 </option>
 
 </select>
 
+</div>
+
+<div class="field-row">
+
+<label>
+
+Description
+
+</label>
+
 <textarea
 name="description"
-placeholder="Project Details"></textarea>
+rows="6">
+
+</textarea>
+
+</div>
 
 <button
-type="submit">
+type="submit"
+class="primary-btn">
 
 Request Estimate
 
@@ -294,9 +430,15 @@ Request Estimate
 
 </section>
 
-<section class="content-section">
+<section id="tree-service-section">
 
 <div class="section-header">
+
+<img
+src="/img/tree-service-logo.png"
+class="section-logo">
+
+<div>
 
 <h2>
 
@@ -304,47 +446,36 @@ Professional Tree Service
 
 </h2>
 
-</div>
-
-<div class="content-grid">
-
-<div class="content-image">
-
-<img
-src="/img/done-climb.jpg"
-alt="Tree Climbing">
-
-</div>
-
-<div class="content-copy">
-
 <p>
 
-Safe tree removals, pruning, cabling, storm response, climbing, rigging, grapple truck work and full property cleanup.
+Climbing • Rigging • Removal • Storm Cleanup
 
 </p>
 
-<a
-href="/pages/services.html"
-class="section-button">
-
-View Services
-
-</a>
-
 </div>
 
 </div>
+
+<img
+src="/img/done-climb.jpg"
+class="section-photo"
+alt="Tree Service">
+
+<p class="section-body">
+
+Professional climbing, modern rigging, efficient equipment support and safe work practices.
+
+</p>
 
 </section>
 
-<section class="content-section">
+<section id="equipment-section">
 
 <div class="section-header">
 
 <h2>
 
-Heavy Equipment Division
+Equipment Division
 
 </h2>
 
@@ -352,11 +483,11 @@ Heavy Equipment Division
 
 <div class="equipment-grid">
 
-<div class="equipment-card">
+<article class="equipment-card">
 
 <img
 src="/img/white-dingo.jpeg"
-alt="Dingo">
+class="equipment-photo">
 
 <h3>
 
@@ -366,17 +497,17 @@ Dingo Skid-Steer
 
 <p>
 
-Brush removal, grading and property clearing.
+Brush removal, grading and material handling.
 
 </p>
 
-</div>
+</article>
 
-<div class="equipment-card">
+<article class="equipment-card">
 
 <img
 src="/img/grapple-clay.jpg.jpeg"
-alt="Grapple Truck">
+class="equipment-photo">
 
 <h3>
 
@@ -386,17 +517,17 @@ Grapple Truck
 
 <p>
 
-Storm cleanup, debris hauling and log handling.
+Large debris removal and storm cleanup.
 
 </p>
 
-</div>
+</article>
 
 </div>
 
 </section>
 
-<section class="content-section">
+<section id="woodworking-section">
 
 <div class="section-header">
 
@@ -408,37 +539,19 @@ Woodworking & Lumber
 
 </div>
 
-<div class="content-grid">
-
-<div class="content-image">
-
 <img
 src="/img/done-climb.jpg"
-alt="Woodworking">
+class="section-photo">
 
-</div>
+<p class="section-body">
 
-<div class="content-copy">
-
-<p>
-
-Trees we remove can become slabs, mantels, furniture, signs and custom projects.
+Trees don't always become firewood. Many become slabs, mantels, furniture and custom projects.
 
 </p>
-
-<p>
-
-Every tree has a story. We help preserve it.
-
-</p>
-
-</div>
-
-</div>
 
 </section>
 
-<section class="content-section">
+<section id="technology-section">
 
 <div class="section-header">
 
@@ -450,25 +563,28 @@ Technology & Innovation
 
 </div>
 
-<div class="content-grid">
+<p class="section-body">
 
-<div class="content-copy full">
-
-<p>
-
-Chainsaw Clay combines arboriculture, training, software development, automation, business systems and educational technology under one brand.
+Software development, automation tools, educational systems and digital solutions built by Chainsaw Clay.
 
 </p>
 
-</div>
-
-</div>
-
 </section>
 
-<section class="content-section">
+<section id="academy-section">
 
 <div class="section-header">
+
+<a
+href="/climbing-class/public/index.html">
+
+<img
+src="/img/climb-logo.jpg"
+class="section-logo">
+
+</a>
+
+<div>
 
 <h2>
 
@@ -476,35 +592,29 @@ Chainsaw Clay Climbing Academy
 
 </h2>
 
-</div>
-
-<div class="content-grid">
-
-<div class="content-image">
-
-<img
-src="/img/climbing-photo-red.jpg"
-alt="Climbing Academy">
-
-</div>
-
-<div class="content-copy">
-
 <p>
 
-Professional climbing instruction built on real production experience.
+Throwline • Rope Systems • Climbing • Safety
 
 </p>
 
-<a
-href="/climbing-class/public/index.html"
-class="section-button">
-
-Enter Academy
-
-</a>
+</div>
 
 </div>
+
+<img
+src="/img/climbing-photo-red.jpg"
+class="section-photo">
+
+<div class="section-links">
+
+<a
+href="/climbing-class/public/index.html"
+class="link-btn">
+
+Visit Academy
+
+</a>
 
 </div>
 
@@ -512,15 +622,11 @@ Enter Academy
 
 <section id="reviews">
 
-<div class="section-header">
-
 <h2>
 
 Customer Reviews
 
 </h2>
-
-</div>
 
 <div id="reviews-list">
 
@@ -536,27 +642,11 @@ Reviews Load Here
 
 </div>
 
-<a
-href="/pages/request-review.html"
-class="section-button">
-
-Leave A Review
-
-</a>
-
 </section>
 
+</main>
+
 <footer>
-
-<div class="footer-grid">
-
-<div>
-
-<h3>
-
-Contact
-
-</h3>
 
 <p>
 
@@ -570,83 +660,67 @@ Contact
 
 </p>
 
-</div>
+<p>
 
-<div>
+© Chainsaw Clay
 
-<h3>
-
-Quick Links
-
-</h3>
-
-<a href="/pages/privacy.html">
-
-Privacy Policy
-
-</a>
-
-<br>
-
-<a href="/pages/terms.html">
-
-Terms & Conditions
-
-</a>
-
-</div>
-
-<div>
-
-<h3>
-
-Portals
-
-</h3>
-
-<a href="/staff/index.html">
-
-Staff Portal
-
-</a>
-
-<br>
-
-<a href="/sales/index.html">
-
-Sales Portal
-
-</a>
-
-<br>
-
-<a href="/climbing-class/public/index.html">
-
-Academy
-
-</a>
-
-</div>
-
-</div>
+</p>
 
 </footer>
 
-<div id="floating-contact">
+<button
+id="contact-now-btn">
+
+Contact Now
+
+</button>
+
+<div id="contact-popup">
+
+<div id="contact-box">
+
+<h3>
+
+Contact Clay
+
+</h3>
 
 <a
-href="tel:+14704692358">
+href="tel:+14704692358"
+class="contact-link">
 
-📞 Call Now
+📞 Call
 
 </a>
 
+<a
+href="sms:+14704692358"
+class="contact-link">
+
+💬 Text
+
+</a>
+
+<a
+href="mailto:support@chainsawclay.com"
+class="contact-link">
+
+✉️ Email
+
+</a>
+
+<button
+id="close-contact">
+
+Close
+
+</button>
+
 </div>
 
-<script
-src="/js/index.js">
+</div>
 
-</script>
+<script src="/js/index.js"></script>
 
 </body>
 
