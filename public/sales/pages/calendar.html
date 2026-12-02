@@ -11,7 +11,7 @@ content="width=device-width, initial-scale=1.0">
 
 <title>
 
-Sales Calendar
+📈 Sales Calendar
 
 </title>
 
@@ -31,20 +31,16 @@ href="/sales/css/calendar.css">
 
 <header class="calendar-header">
 
-<a href="/sales/index.html">
-
 <img
 src="/img/tree-service-logo.png"
 class="calendar-logo"
 alt="Chainsaw Clay">
 
-</a>
-
 <div>
 
 <h1>
 
-Sales Calendar
+📈 SALES CALENDAR
 
 </h1>
 
@@ -66,159 +62,233 @@ Dashboard
 
 </header>
 
-<main id="calendarApp">
+<main>
 
-<aside id="calendarSidebar">
-
-<h2>
-
-Event Types
-
-</h2>
-
-<div class="legend-item">
-
-<span class="legend-color estimate"></span>
-
-Estimate
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color followup"></span>
-
-Follow Up
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color commission"></span>
-
-Commission
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color closing"></span>
-
-Closing
-
-</div>
-
-<hr>
+<section class="card">
 
 <h2>
 
-Upcoming Sales Events
+📈 Sales Overview
 
 </h2>
 
-<div id="upcomingEvents">
+<div id="dashboard-stats">
 
-Loading...
+<div class="stat-card">
 
-</div>
+<h3>
 
-</aside>
+🏡 Estimates
 
-<section id="calendarWorkspace">
+</h3>
 
-<div id="calendarToolbar">
+<span id="todaysEstimates">
 
-<button
-id="calendarPrev">
+0
 
-◀
-
-</button>
-
-<h2 id="calendarCurrentMonth">
-
-Loading...
-
-</h2>
-
-<button
-id="calendarNext">
-
-▶
-
-</button>
+</span>
 
 </div>
 
-<div id="calendarWeekdays">
+<div class="stat-card">
 
-<div>Sun</div>
-<div>Mon</div>
-<div>Tue</div>
-<div>Wed</div>
-<div>Thu</div>
-<div>Fri</div>
-<div>Sat</div>
+<h3>
+
+📞 Follow Ups
+
+</h3>
+
+<span id="todaysFollowups">
+
+0
+
+</span>
 
 </div>
 
-<div id="calendarGrid">
+<div class="stat-card">
 
-<div class="calendar-day"></div>
-<div class="calendar-day"></div>
-<div class="calendar-day"></div>
+<h3>
 
-<div class="calendar-day"><div class="day-number">1</div></div>
-<div class="calendar-day"><div class="day-number">2</div></div>
-<div class="calendar-day"><div class="day-number">3</div></div>
-<div class="calendar-day"><div class="day-number">4</div></div>
-<div class="calendar-day"><div class="day-number">5</div></div>
-<div class="calendar-day"><div class="day-number">6</div></div>
-<div class="calendar-day"><div class="day-number">7</div></div>
-<div class="calendar-day"><div class="day-number">8</div></div>
-<div class="calendar-day"><div class="day-number">9</div></div>
-<div class="calendar-day"><div class="day-number">10</div></div>
-<div class="calendar-day"><div class="day-number">11</div></div>
-<div class="calendar-day"><div class="day-number">12</div></div>
-<div class="calendar-day"><div class="day-number">13</div></div>
-<div class="calendar-day"><div class="day-number">14</div></div>
-<div class="calendar-day"><div class="day-number">15</div></div>
-<div class="calendar-day"><div class="day-number">16</div></div>
-<div class="calendar-day"><div class="day-number">17</div></div>
-<div class="calendar-day"><div class="day-number">18</div></div>
-<div class="calendar-day"><div class="day-number">19</div></div>
-<div class="calendar-day"><div class="day-number">20</div></div>
-<div class="calendar-day"><div class="day-number">21</div></div>
-<div class="calendar-day"><div class="day-number">22</div></div>
-<div class="calendar-day"><div class="day-number">23</div></div>
-<div class="calendar-day"><div class="day-number">24</div></div>
-<div class="calendar-day"><div class="day-number">25</div></div>
-<div class="calendar-day"><div class="day-number">26</div></div>
-<div class="calendar-day"><div class="day-number">27</div></div>
-<div class="calendar-day"><div class="day-number">28</div></div>
-<div class="calendar-day"><div class="day-number">29</div></div>
-<div class="calendar-day"><div class="day-number">30</div></div>
-<div class="calendar-day"><div class="day-number">31</div></div>
+✅ Closings
+
+</h3>
+
+<span id="todaysClosings">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+💰 Commissions
+
+</h3>
+
+<span id="todaysCommissions">
+
+0
+
+</span>
+
+</div>
 
 </div>
 
 </section>
 
-<aside id="eventDrawer">
+<section class="card">
 
 <h2>
 
-Lead / Event Details
+📅 Monthly Calendar
 
 </h2>
 
-<div id="eventDrawerContent">
+<div class="calendar-navigation">
 
-Select an estimate, follow up, closing or commission event.
+<button id="calendarPrev">
+
+◀ Previous
+
+</button>
+
+<h3 id="calendarCurrentMonth">
+
+Loading...
+
+</h3>
+
+<button id="calendarNext">
+
+Next ▶
+
+</button>
 
 </div>
 
-</aside>
+<div class="calendar-legend">
+
+<div class="legend-item">
+<span class="legend estimate"></span>
+Estimate
+</div>
+
+<div class="legend-item">
+<span class="legend followup"></span>
+Follow Up
+</div>
+
+<div class="legend-item">
+<span class="legend closing"></span>
+Closing
+</div>
+
+<div class="legend-item">
+<span class="legend commission"></span>
+Commission
+</div>
+
+</div>
+
+<div id="calendarContainer">
+
+<table id="calendarTable">
+
+<thead>
+
+<tr>
+
+<th>Sun</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+
+</tr>
+
+</thead>
+
+<tbody id="calendarBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📋 Selected Day
+
+</h2>
+
+<div id="selectedDayEvents">
+
+Click a calendar day.
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🏡 Estimates
+
+</h2>
+
+<div id="estimateSchedule">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📞 Follow Ups
+
+</h2>
+
+<div id="followupSchedule">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+💰 Commission Events
+
+</h2>
+
+<div id="commissionSchedule">
+
+Loading...
+
+</div>
+
+</section>
 
 </main>
 
