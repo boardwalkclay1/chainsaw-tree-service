@@ -6,7 +6,9 @@
 <meta charset="UTF-8">
 
 <title>
-🌲 Chainsaw Clay Calendar
+
+🌲 MY SCHEDULE
+
 </title>
 
 <meta
@@ -15,7 +17,7 @@ content="width=device-width, initial-scale=1">
 
 <link
 rel="stylesheet"
-href="/climbing-class/admin/admin.css">
+href="/staff/css/calendar.css">
 
 </head>
 
@@ -37,13 +39,13 @@ alt="Chainsaw Clay">
 
 <h1>
 
-📅 CALENDAR COMMAND CENTER
+🌲 MY SCHEDULE
 
 </h1>
 
 <p>
 
-Classes • Jobs • Estimates • Events
+Jobs • Crew • Training • Payroll
 
 </p>
 
@@ -59,27 +61,59 @@ Classes • Jobs • Estimates • Events
 
 <nav>
 
-<a href="dashboard.html">🏠 Dashboard</a>
+<a href="/staff/index.html">
 
-<a href="lead-board.html">📋 Leads</a>
+🏠 Dashboard
 
-<a href="clients.html">🤝 Clients</a>
+</a>
 
-<a href="estimates.html">🧾 Estimates</a>
+<a href="/staff/pages/calendar.html">
 
-<a href="jobs.html">🌲 Jobs</a>
+📅 My Schedule
 
-<a href="students.html">🎓 Students</a>
+</a>
 
-<a href="calendar.html">📅 Calendar</a>
+<a href="/staff/pages/jobs.html">
 
-<a href="messages.html">💬 Messages</a>
+🌲 My Jobs
 
-<a href="payments.html">💰 Payments</a>
+</a>
 
-<a href="analytics.html">📈 Analytics</a>
+<a href="/staff/pages/crew.html">
 
-<a href="settings.html">⚙️ Settings</a>
+👷 My Crew
+
+</a>
+
+<a href="/staff/pages/training.html">
+
+🎓 Training
+
+</a>
+
+<a href="/staff/pages/payroll.html">
+
+💰 Payroll
+
+</a>
+
+<a href="/staff/pages/messages.html">
+
+💬 Messages
+
+</a>
+
+<a href="/staff/pages/equipment.html">
+
+🪵 Equipment
+
+</a>
+
+<a href="/staff/pages/settings.html">
+
+⚙️ Settings
+
+</a>
 
 </nav>
 
@@ -91,7 +125,7 @@ Classes • Jobs • Estimates • Events
 
 <h2>
 
-📅 Schedule Overview
+📅 My Schedule Overview
 
 </h2>
 
@@ -101,11 +135,11 @@ Classes • Jobs • Estimates • Events
 
 <h3>
 
-🌲 Jobs Today
+🌲 Assigned Jobs
 
 </h3>
 
-<span id="todaysJobs">
+<span id="assignedJobs">
 
 0
 
@@ -117,11 +151,11 @@ Classes • Jobs • Estimates • Events
 
 <h3>
 
-🎓 Classes
+👷 Crew Events
 
 </h3>
 
-<span id="todaysClasses">
+<span id="crewEvents">
 
 0
 
@@ -133,11 +167,11 @@ Classes • Jobs • Estimates • Events
 
 <h3>
 
-👥 Consultations
+🎓 Training Events
 
 </h3>
 
-<span id="todaysConsults">
+<span id="trainingEvents">
 
 0
 
@@ -149,69 +183,15 @@ Classes • Jobs • Estimates • Events
 
 <h3>
 
-📍 Upcoming Events
+💰 Payroll Events
 
 </h3>
 
-<span id="upcomingEvents">
+<span id="payrollEvents">
 
 0
 
 </span>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="card">
-
-<h2>
-
-⚡ Quick Actions
-
-</h2>
-
-<div id="dashboard-stats">
-
-<div class="stat-card">
-
-<button id="newJobBtn">
-
-🌲 New Job
-
-</button>
-
-</div>
-
-<div class="stat-card">
-
-<button id="newClassBtn">
-
-🎓 New Class
-
-</button>
-
-</div>
-
-<div class="stat-card">
-
-<button id="newEstimateBtn">
-
-🧾 New Estimate
-
-</button>
-
-</div>
-
-<div class="stat-card">
-
-<button id="newEventBtn">
-
-📅 New Event
-
-</button>
 
 </div>
 
@@ -263,7 +243,7 @@ style="width:100%;text-align:center;">
 
 <h2>
 
-🌲 Scheduled Jobs
+🌲 My Assigned Jobs
 
 </h2>
 
@@ -271,7 +251,7 @@ style="width:100%;text-align:center;">
 
 <div class="admin-card">
 
-Loading Job Schedule...
+Loading Jobs...
 
 </div>
 
@@ -283,7 +263,27 @@ Loading Job Schedule...
 
 <h2>
 
-🎓 Class Schedule
+👷 Crew Assignments
+
+</h2>
+
+<div id="crewSchedule">
+
+<div class="admin-card">
+
+Loading Crew Assignments...
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🎓 Upcoming Training
 
 </h2>
 
@@ -291,7 +291,7 @@ Loading Job Schedule...
 
 <div class="admin-card">
 
-Loading Classes...
+Loading Training...
 
 </div>
 
@@ -303,15 +303,15 @@ Loading Classes...
 
 <h2>
 
-📞 Consultations
+💰 Payroll Schedule
 
 </h2>
 
-<div id="consultSchedule">
+<div id="paydaySchedule">
 
 <div class="admin-card">
 
-Loading Consultations...
+Loading Payroll Schedule...
 
 </div>
 
@@ -323,40 +323,7 @@ Loading Consultations...
 
 <h2>
 
-📝 Create Calendar Event
-
-</h2>
-
-<input
-type="text"
-id="eventTitle"
-placeholder="Event Title">
-
-<input
-type="date"
-id="eventDate">
-
-<input
-type="time"
-id="eventTime">
-
-<textarea
-id="eventNotes"
-placeholder="Notes"></textarea>
-
-<button id="saveEventBtn">
-
-💾 Save Event
-
-</button>
-
-</section>
-
-<section class="card">
-
-<h2>
-
-🗓 Upcoming Events
+📬 Upcoming Events
 
 </h2>
 
@@ -374,120 +341,8 @@ No Upcoming Events
 
 </main>
 
-<script>
-
-const now = new Date();
-
-const year = now.getFullYear();
-
-const month = now.getMonth();
-
-const firstDay =
-new Date(
-year,
-month,
-1
-).getDay();
-
-const daysInMonth =
-new Date(
-year,
-month + 1,
-0
-).getDate();
-
-const calendarBody =
-document.getElementById(
-"calendarBody"
-);
-
-let row =
-document.createElement(
-"tr"
-);
-
-for(
-let i=0;
-i<firstDay;
-i++
-){
-
-row.innerHTML +=
-"<td></td>";
-
-}
-
-for(
-let day=1;
-day<=daysInMonth;
-day++
-){
-
-if(
-(firstDay + day - 1) % 7 === 0
-){
-
-calendarBody.appendChild(
-row
-);
-
-row =
-document.createElement(
-"tr"
-);
-
-}
-
-row.innerHTML +=
-`<td style="
-padding:12px;
-border:1px solid #222;
-cursor:pointer;
-">${day}</td>`;
-
-}
-
-calendarBody.appendChild(
-row
-);
-
-</script>
-
-<script>
-
-document
-.getElementById(
-"menuLogo"
-)
-.addEventListener(
-"click",
-()=>{
-document
-.getElementById(
-"sideMenu"
-)
-.classList.add(
-"open"
-);
-}
-);
-
-document
-.getElementById(
-"closeMenu"
-)
-.addEventListener(
-"click",
-()=>{
-document
-.getElementById(
-"sideMenu"
-)
-.classList.remove(
-"open"
-);
-}
-);
+<script
+src="/staff/js/calendar.js">
 
 </script>
 
