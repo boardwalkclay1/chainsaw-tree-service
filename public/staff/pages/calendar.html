@@ -15,10 +15,6 @@ Staff Calendar | Chainsaw Clay
 
 </title>
 
-<meta
-name="description"
-content="Staff Calendar for Jobs, Training, Meetings, Paydays and Company Events.">
-
 <link
 rel="icon"
 href="/img/tree-service-logo.png">
@@ -37,9 +33,9 @@ href="/staff/css/calendar.css">
 
 <div id="bg-lock"></div>
 
-<header id="calendar-header">
+<header class="calendar-header">
 
-<div class="header-left">
+<div class="calendar-brand">
 
 <a href="/staff/index.html">
 
@@ -60,7 +56,7 @@ Staff Calendar
 
 <p>
 
-Jobs • Training • Meetings • Payroll
+Jobs • Meetings • Training • Paydays
 
 </p>
 
@@ -68,7 +64,7 @@ Jobs • Training • Meetings • Payroll
 
 </div>
 
-<div class="header-actions">
+<div class="calendar-actions">
 
 <a
 href="/staff/index.html"
@@ -92,27 +88,27 @@ Jobs
 
 <main>
 
-<section class="calendar-toolbar">
+<section class="calendar-controls">
 
 <button
-id="previousMonth"
+id="calendarPrev"
 class="link-btn">
 
-◀ Previous
+◀
 
 </button>
 
-<h2 id="calendarMonth">
+<h2 id="calendarCurrentMonth">
 
 Loading...
 
 </h2>
 
 <button
-id="nextMonth"
+id="calendarNext"
 class="link-btn">
 
-Next ▶
+▶
 
 </button>
 
@@ -122,7 +118,7 @@ Next ▶
 
 <div class="legend-item">
 
-<span class="event-job"></span>
+<span class="legend-color legend-job"></span>
 
 Job
 
@@ -130,15 +126,7 @@ Job
 
 <div class="legend-item">
 
-<span class="event-academy"></span>
-
-Training
-
-</div>
-
-<div class="legend-item">
-
-<span class="event-meeting"></span>
+<span class="legend-color legend-meeting"></span>
 
 Meeting
 
@@ -146,7 +134,15 @@ Meeting
 
 <div class="legend-item">
 
-<span class="event-payday"></span>
+<span class="legend-color legend-academy"></span>
+
+Training
+
+</div>
+
+<div class="legend-item">
+
+<span class="legend-color legend-payday"></span>
 
 Payday
 
@@ -154,7 +150,19 @@ Payday
 
 </section>
 
-<section id="calendarContainer">
+<section id="calendarWrapper">
+
+<div id="calendarWeekdays">
+
+<div>Sun</div>
+<div>Mon</div>
+<div>Tue</div>
+<div>Wed</div>
+<div>Thu</div>
+<div>Fri</div>
+<div>Sat</div>
+
+</div>
 
 <div id="calendarGrid">
 
@@ -162,85 +170,21 @@ Payday
 
 </section>
 
-<section class="dashboard-card">
+<aside id="eventPreviewPanel">
 
 <h2>
 
-Today's Schedule
+Event Details
 
 </h2>
 
-<div id="todayEvents">
+<div id="eventPreviewContent">
 
-No Events Scheduled
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Upcoming Jobs
-
-</h2>
-
-<div id="upcomingJobs">
-
-Loading...
+Select a day
 
 </div>
 
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Upcoming Training
-
-</h2>
-
-<div id="trainingEvents">
-
-Loading...
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Payroll Schedule
-
-</h2>
-
-<div id="paydayEvents">
-
-Loading...
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-All Upcoming Events
-
-</h2>
-
-<div id="eventList">
-
-Loading...
-
-</div>
-
-</section>
+</aside>
 
 </main>
 
