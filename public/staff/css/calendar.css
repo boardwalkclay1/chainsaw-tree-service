@@ -1,0 +1,239 @@
+:root {
+
+    --primary:#5dd6ff;
+    --primary-dark:#1eb6eb;
+    --card:#101722;
+    --bg:#081018;
+    --border:#204060;
+    --text:#dff8ff;
+
+}
+
+body {
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:Arial,sans-serif;
+
+    margin:0;
+
+}
+
+.admin-header {
+
+    text-align:center;
+
+    padding:30px;
+
+    background:#122030;
+
+    border-bottom:3px solid var(--primary);
+
+}
+
+.admin-logo {
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:contain;
+
+    cursor:pointer;
+
+}
+
+.card {
+
+    background:var(--card);
+
+    border:2px solid var(--primary);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin:20px;
+
+    box-shadow:
+    0 0 25px rgba(93,214,255,.2);
+
+}
+
+#dashboard-stats {
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+.stat-card {
+
+    background:#172332;
+
+    border:1px solid var(--primary);
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+
+}
+
+.stat-card span {
+
+    display:block;
+
+    font-size:2rem;
+
+    font-weight:bold;
+
+    color:var(--primary);
+
+}
+
+#calendarTable {
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+#calendarTable th {
+
+    background:#0f1f2f;
+
+    padding:15px;
+
+    color:var(--primary);
+
+}
+
+#calendarTable td {
+
+    height:120px;
+
+    border:1px solid var(--border);
+
+    vertical-align:top;
+
+    padding:8px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+#calendarTable td:hover {
+
+    background:#163048;
+
+}
+
+#sideMenu {
+
+    position:fixed;
+
+    left:-320px;
+
+    top:0;
+
+    width:320px;
+
+    height:100%;
+
+    background:#122030;
+
+    transition:.3s;
+
+    z-index:9999;
+
+}
+
+#sideMenu.open {
+
+    left:0;
+
+}
+
+#sideMenu nav {
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+#sideMenu a {
+
+    color:var(--text);
+
+    padding:15px 20px;
+
+    text-decoration:none;
+
+}
+
+#sideMenu a:hover {
+
+    background:#18324c;
+
+}
+
+button {
+
+    background:var(--primary);
+
+    color:#081018;
+
+    border:none;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+.admin-card {
+
+    background:#172332;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    margin-top:10px;
+
+}
+
+input,
+textarea {
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    border:1px solid var(--border);
+
+    background:#0d1824;
+
+    color:white;
+
+}
