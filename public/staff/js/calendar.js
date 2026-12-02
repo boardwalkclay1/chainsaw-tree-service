@@ -1,33 +1,80 @@
 /*
 =================================================
-CHAINSAW CLAY
-STAFF CALENDAR UI
+STAFF CALENDAR
 =================================================
 */
 
-const calendarState = {
+const calendar = {
 
-    currentDate:
-        new Date(),
-
-    events: []
+    date: new Date()
 
 };
 
 document.addEventListener(
     "DOMContentLoaded",
-    initializeCalendar
+    init
 );
 
-function initializeCalendar() {
+function init() {
 
     buildCalendar();
 
-    bindControls();
+    setupMenu();
+
+    setupCalendarButtons();
 
 }
 
-function bindControls() {
+function setupMenu() {
+
+    const logo =
+        document.getElementById(
+            "menuLogo"
+        );
+
+    const close =
+        document.getElementById(
+            "closeMenu"
+        );
+
+    const menu =
+        document.getElementById(
+            "sideMenu"
+        );
+
+    if (
+        logo &&
+        menu
+    ) {
+
+        logo.addEventListener(
+            "click",
+            () =>
+                menu.classList.add(
+                    "open"
+                )
+        );
+
+    }
+
+    if (
+        close &&
+        menu
+    ) {
+
+        close.addEventListener(
+            "click",
+            () =>
+                menu.classList.remove(
+                    "open"
+                )
+        );
+
+    }
+
+}
+
+function setupCalendarButtons() {
 
     const prev =
         document.getElementById(
@@ -45,12 +92,9 @@ function bindControls() {
             "click",
             () => {
 
-                calendarState.currentDate
-                    .setMonth(
-                        calendarState
-                        .currentDate
-                        .getMonth() - 1
-                    );
+                calendar.date.setMonth(
+                    calendar.date.getMonth() - 1
+                );
 
                 buildCalendar();
 
@@ -65,12 +109,9 @@ function bindControls() {
             "click",
             () => {
 
-                calendarState.currentDate
-                    .setMonth(
-                        calendarState
-                        .currentDate
-                        .getMonth() + 1
-                    );
+                calendar.date.setMonth(
+                    calendar.date.getMonth() + 1
+                );
 
                 buildCalendar();
 
@@ -88,7 +129,7 @@ function buildCalendar() {
             "calendarBody"
         );
 
-    const monthLabel =
+    const title =
         document.getElementById(
             "calendarCurrentMonth"
         );
@@ -102,26 +143,23 @@ function buildCalendar() {
     body.innerHTML = "";
 
     const year =
-        calendarState.currentDate
-            .getFullYear();
+        calendar.date.getFullYear();
 
     const month =
-        calendarState.currentDate
-            .getMonth();
+        calendar.date.getMonth();
 
-    if (monthLabel) {
+    if (title) {
 
-        monthLabel.textContent =
+        title.textContent =
 
-            calendarState
-                .currentDate
-                .toLocaleDateString(
-                    "en-US",
-                    {
-                        month: "long",
-                        year: "numeric"
-                    }
-                );
+            calendar.date
+            .toLocaleDateString(
+                "en-US",
+                {
+                    month:"long",
+                    year:"numeric"
+                }
+            );
 
     }
 
@@ -150,17 +188,8 @@ function buildCalendar() {
         i++
     ) {
 
-        const empty =
-            document.createElement(
-                "td"
-            );
-
-        empty.className =
-            "calendar-empty";
-
-        row.appendChild(
-            empty
-        );
+        row.innerHTML +=
+            "<td></td>";
 
     }
 
@@ -175,20 +204,14 @@ function buildCalendar() {
                 "td"
             );
 
-        cell.className =
-            "calendar-day";
-
         cell.innerHTML = `
 
-            <div class="day-number">
-
+            <div style="
+                font-size:1.2rem;
+                font-weight:bold;
+                margin-bottom:10px;
+            ">
                 ${day}
-
-            </div>
-
-            <div
-            class="day-events">
-
             </div>
 
         `;
@@ -197,9 +220,41 @@ function buildCalendar() {
             "click",
             () => {
 
-                openDayDrawer(
-                    day
-                );
+                const panel =
+                    document.getElementById(
+                        "selectedDayEvents"
+                    );
+
+                if (
+                    panel
+                ) {
+
+                    panel.innerHTML = `
+
+                        <div class="admin-card">
+
+                            <h3>
+
+                                ${day} ${calendar.date.toLocaleString(
+                                    "en-US",
+                                    {
+                                        month:"long"
+                                    }
+                                )}
+
+                            </h3>
+
+                            <p>
+
+                                No events assigned.
+
+                            </p>
+
+                        </div>
+
+                    `;
+
+                }
 
             }
         );
@@ -236,42 +291,5 @@ function buildCalendar() {
         );
 
     }
-
-}
-
-function openDayDrawer(
-    day
-) {
-
-    const panel =
-        document.getElementById(
-            "selectedDayEvents"
-        );
-
-    if (!panel) {
-
-        return;
-
-    }
-
-    panel.innerHTML = `
-
-        <div class="admin-card">
-
-            <h3>
-
-                ${day}
-
-            </h3>
-
-            <p>
-
-                Events will load here.
-
-            </p>
-
-        </div>
-
-    `;
 
 }
