@@ -1,11 +1,11 @@
 :root {
 
-    --primary:#5dd6ff;
-    --primary-dark:#1eb6eb;
-    --card:#101722;
-    --bg:#081018;
-    --border:#204060;
-    --text:#dff8ff;
+    --primary:#2a60ff;
+    --primary-dark:#193cb5;
+    --card:#091222;
+    --bg:#050b14;
+    --border:#1a2d55;
+    --text:#d7e5ff;
 
 }
 
@@ -27,7 +27,7 @@ body {
 
     padding:30px;
 
-    background:#122030;
+    background:#0d1730;
 
     border-bottom:3px solid var(--primary);
 
@@ -58,7 +58,7 @@ body {
     margin:20px;
 
     box-shadow:
-    0 0 25px rgba(93,214,255,.2);
+    0 0 25px rgba(42,96,255,.25);
 
 }
 
@@ -75,7 +75,7 @@ body {
 
 .stat-card {
 
-    background:#172332;
+    background:#101d38;
 
     border:1px solid var(--primary);
 
@@ -109,11 +109,11 @@ body {
 
 #calendarTable th {
 
-    background:#0f1f2f;
-
-    padding:15px;
+    background:#0c1835;
 
     color:var(--primary);
+
+    padding:15px;
 
 }
 
@@ -135,7 +135,7 @@ body {
 
 #calendarTable td:hover {
 
-    background:#163048;
+    background:#162753;
 
 }
 
@@ -151,7 +151,7 @@ body {
 
     height:100%;
 
-    background:#122030;
+    background:#0d1730;
 
     transition:.3s;
 
@@ -177,15 +177,15 @@ body {
 
     color:var(--text);
 
-    padding:15px 20px;
-
     text-decoration:none;
+
+    padding:15px 20px;
 
 }
 
 #sideMenu a:hover {
 
-    background:#18324c;
+    background:#162753;
 
 }
 
@@ -193,7 +193,7 @@ button {
 
     background:var(--primary);
 
-    color:#081018;
+    color:white;
 
     border:none;
 
@@ -209,7 +209,7 @@ button {
 
 .admin-card {
 
-    background:#172332;
+    background:#101d38;
 
     padding:15px;
 
@@ -232,7 +232,7 @@ textarea {
 
     border:1px solid var(--border);
 
-    background:#0d1824;
+    background:#091222;
 
     color:white;
 
