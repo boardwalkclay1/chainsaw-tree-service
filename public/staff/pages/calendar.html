@@ -1,4 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Staff Calendar | Chainsaw Clay
+
+</title>
+
+<meta
+name="description"
+content="Staff Calendar for Jobs, Training, Meetings, Paydays and Company Events.">
+
+<link
+rel="icon"
+href="/img/tree-service-logo.png">
+
+<link
+rel="stylesheet"
+href="/css/index.css">
+
+<link
+rel="stylesheet"
+href="/staff/css/calendar.css">
+
+</head>
+
+<body>
+
+<div id="bg-lock"></div>
+
+<header id="calendar-header">
+
+<div class="header-left">
+
+<a href="/staff/index.html">
+
+<img
+src="/img/tree-service-logo.png"
+class="calendar-logo"
+alt="Chainsaw Clay">
+
+</a>
+
+<div>
+
+<h1>
+
+Staff Calendar
+
+</h1>
+
+<p>
+
+Jobs • Training • Meetings • Payroll
+
+</p>
+
+</div>
+
+</div>
+
+<div class="header-actions">
+
+<a
+href="/staff/index.html"
+class="link-btn">
+
+Dashboard
+
+</a>
+
+<a
+href="/staff/pages/jobs.html"
+class="link-btn">
+
+Jobs
+
+</a>
+
+</div>
+
+</header>
+
+<main>
+
+<section class="calendar-toolbar">
+
+<button
+id="previousMonth"
+class="link-btn">
+
+◀ Previous
+
+</button>
+
+<h2 id="calendarMonth">
+
+Loading...
+
+</h2>
+
+<button
+id="nextMonth"
+class="link-btn">
+
+Next ▶
+
+</button>
+
+</section>
+
+<section class="calendar-legend">
+
+<div class="legend-item">
+
+<span class="event-job"></span>
+
+Job
+
+</div>
+
+<div class="legend-item">
+
+<span class="event-academy"></span>
+
+Training
+
+</div>
+
+<div class="legend-item">
+
+<span class="event-meeting"></span>
+
+Meeting
+
+</div>
+
+<div class="legend-item">
+
+<span class="event-payday"></span>
+
+Payday
+
+</div>
+
+</section>
+
+<section id="calendarContainer">
+
+<div id="calendarGrid">
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+Today's Schedule
+
+</h2>
+
+<div id="todayEvents">
+
+No Events Scheduled
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+Upcoming Jobs
+
+</h2>
+
+<div id="upcomingJobs">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+Upcoming Training
+
+</h2>
+
+<div id="trainingEvents">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+Payroll Schedule
+
+</h2>
+
+<div id="paydayEvents">
+
+Loading...
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+All Upcoming Events
+
+</h2>
+
+<div id="eventList">
+
+Loading...
+
+</div>
+
+</section>
+
+</main>
+
 <script
 type="module"
 src="/js/calendar/calendar-employee.js">
+
 </script>
+
+</body>
+
+</html>
