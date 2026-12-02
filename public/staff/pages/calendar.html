@@ -5,192 +5,489 @@
 
 <meta charset="UTF-8">
 
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1.0">
-
 <title>
-
-Staff Calendar | Chainsaw Clay
-
+🌲 Chainsaw Clay Calendar
 </title>
 
-<link
-rel="icon"
-href="/img/tree-service-logo.png">
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
 
 <link
 rel="stylesheet"
-href="/css/index.css">
-
-<link
-rel="stylesheet"
-href="/staff/css/calendar.css">
+href="/climbing-class/admin/admin.css">
 
 </head>
 
 <body>
 
-<div id="bg-lock"></div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
 
-<header class="calendar-header">
-
-<div class="calendar-brand">
-
-<a href="/staff/index.html">
+<header class="admin-header">
 
 <img
 src="/img/tree-service-logo.png"
-class="calendar-logo"
+class="admin-logo"
+id="menuLogo"
 alt="Chainsaw Clay">
-
-</a>
-
-<div>
 
 <h1>
 
-Staff Calendar
+📅 CALENDAR COMMAND CENTER
 
 </h1>
 
 <p>
 
-Jobs • Meetings • Training • Paydays
+Classes • Jobs • Estimates • Events
 
 </p>
 
-</div>
-
-</div>
-
-<div class="calendar-actions">
-
-<a
-href="/staff/index.html"
-class="link-btn">
-
-Dashboard
-
-</a>
-
-<a
-href="/staff/pages/jobs.html"
-class="link-btn">
-
-Jobs
-
-</a>
-
-</div>
-
 </header>
+
+<div id="sideMenu">
+
+<button id="closeMenu">
+
+✕ Close Menu
+
+</button>
+
+<nav>
+
+<a href="dashboard.html">🏠 Dashboard</a>
+
+<a href="lead-board.html">📋 Leads</a>
+
+<a href="clients.html">🤝 Clients</a>
+
+<a href="estimates.html">🧾 Estimates</a>
+
+<a href="jobs.html">🌲 Jobs</a>
+
+<a href="students.html">🎓 Students</a>
+
+<a href="calendar.html">📅 Calendar</a>
+
+<a href="messages.html">💬 Messages</a>
+
+<a href="payments.html">💰 Payments</a>
+
+<a href="analytics.html">📈 Analytics</a>
+
+<a href="settings.html">⚙️ Settings</a>
+
+</nav>
+
+</div>
 
 <main>
 
-<section class="calendar-controls">
-
-<button
-id="calendarPrev"
-class="link-btn">
-
-◀
-
-</button>
-
-<h2 id="calendarCurrentMonth">
-
-Loading...
-
-</h2>
-
-<button
-id="calendarNext"
-class="link-btn">
-
-▶
-
-</button>
-
-</section>
-
-<section class="calendar-legend">
-
-<div class="legend-item">
-
-<span class="legend-color legend-job"></span>
-
-Job
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color legend-meeting"></span>
-
-Meeting
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color legend-academy"></span>
-
-Training
-
-</div>
-
-<div class="legend-item">
-
-<span class="legend-color legend-payday"></span>
-
-Payday
-
-</div>
-
-</section>
-
-<section id="calendarWrapper">
-
-<div id="calendarWeekdays">
-
-<div>Sun</div>
-<div>Mon</div>
-<div>Tue</div>
-<div>Wed</div>
-<div>Thu</div>
-<div>Fri</div>
-<div>Sat</div>
-
-</div>
-
-<div id="calendarGrid">
-
-</div>
-
-</section>
-
-<aside id="eventPreviewPanel">
+<section class="card">
 
 <h2>
 
-Event Details
+📅 Schedule Overview
 
 </h2>
 
-<div id="eventPreviewContent">
+<div id="dashboard-stats">
 
-Select a day
+<div class="stat-card">
+
+<h3>
+
+🌲 Jobs Today
+
+</h3>
+
+<span id="todaysJobs">
+
+0
+
+</span>
 
 </div>
 
-</aside>
+<div class="stat-card">
+
+<h3>
+
+🎓 Classes
+
+</h3>
+
+<span id="todaysClasses">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+👥 Consultations
+
+</h3>
+
+<span id="todaysConsults">
+
+0
+
+</span>
+
+</div>
+
+<div class="stat-card">
+
+<h3>
+
+📍 Upcoming Events
+
+</h3>
+
+<span id="upcomingEvents">
+
+0
+
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+⚡ Quick Actions
+
+</h2>
+
+<div id="dashboard-stats">
+
+<div class="stat-card">
+
+<button id="newJobBtn">
+
+🌲 New Job
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newClassBtn">
+
+🎓 New Class
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newEstimateBtn">
+
+🧾 New Estimate
+
+</button>
+
+</div>
+
+<div class="stat-card">
+
+<button id="newEventBtn">
+
+📅 New Event
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📅 Monthly Calendar
+
+</h2>
+
+<div id="calendarContainer">
+
+<table
+id="calendarTable"
+style="width:100%;text-align:center;">
+
+<thead>
+
+<tr>
+
+<th>Sun</th>
+<th>Mon</th>
+<th>Tue</th>
+<th>Wed</th>
+<th>Thu</th>
+<th>Fri</th>
+<th>Sat</th>
+
+</tr>
+
+</thead>
+
+<tbody id="calendarBody">
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🌲 Scheduled Jobs
+
+</h2>
+
+<div id="jobSchedule">
+
+<div class="admin-card">
+
+Loading Job Schedule...
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🎓 Class Schedule
+
+</h2>
+
+<div id="classSchedule">
+
+<div class="admin-card">
+
+Loading Classes...
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📞 Consultations
+
+</h2>
+
+<div id="consultSchedule">
+
+<div class="admin-card">
+
+Loading Consultations...
+
+</div>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📝 Create Calendar Event
+
+</h2>
+
+<input
+type="text"
+id="eventTitle"
+placeholder="Event Title">
+
+<input
+type="date"
+id="eventDate">
+
+<input
+type="time"
+id="eventTime">
+
+<textarea
+id="eventNotes"
+placeholder="Notes"></textarea>
+
+<button id="saveEventBtn">
+
+💾 Save Event
+
+</button>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🗓 Upcoming Events
+
+</h2>
+
+<div id="eventList">
+
+<div class="admin-card">
+
+No Upcoming Events
+
+</div>
+
+</div>
+
+</section>
 
 </main>
 
-<script
-type="module"
-src="/js/calendar/calendar-employee.js">
+<script>
+
+const now = new Date();
+
+const year = now.getFullYear();
+
+const month = now.getMonth();
+
+const firstDay =
+new Date(
+year,
+month,
+1
+).getDay();
+
+const daysInMonth =
+new Date(
+year,
+month + 1,
+0
+).getDate();
+
+const calendarBody =
+document.getElementById(
+"calendarBody"
+);
+
+let row =
+document.createElement(
+"tr"
+);
+
+for(
+let i=0;
+i<firstDay;
+i++
+){
+
+row.innerHTML +=
+"<td></td>";
+
+}
+
+for(
+let day=1;
+day<=daysInMonth;
+day++
+){
+
+if(
+(firstDay + day - 1) % 7 === 0
+){
+
+calendarBody.appendChild(
+row
+);
+
+row =
+document.createElement(
+"tr"
+);
+
+}
+
+row.innerHTML +=
+`<td style="
+padding:12px;
+border:1px solid #222;
+cursor:pointer;
+">${day}</td>`;
+
+}
+
+calendarBody.appendChild(
+row
+);
+
+</script>
+
+<script>
+
+document
+.getElementById(
+"menuLogo"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.add(
+"open"
+);
+}
+);
+
+document
+.getElementById(
+"closeMenu"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.remove(
+"open"
+);
+}
+);
 
 </script>
 
