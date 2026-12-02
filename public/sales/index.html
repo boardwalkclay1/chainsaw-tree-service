@@ -7,25 +7,25 @@
 
 <meta
 name="viewport"
-content="width=device-width, initial-scale=1">
+content="width=device-width, initial-scale=1.0">
 
 <title>
 
-Staff Dashboard | Chainsaw Clay
+Sales Dashboard | Chainsaw Clay
 
 </title>
 
 <meta
 name="description"
-content="Staff Portal for Chainsaw Clay. Manage jobs, payroll, equipment, schedules, notifications and crew communication.">
+content="Chainsaw Clay Sales Portal. Manage leads, appointments, estimates, commissions, follow ups and sales performance.">
 
 <meta
 property="og:title"
-content="Chainsaw Clay Staff Portal">
+content="Chainsaw Clay Sales Dashboard">
 
 <meta
 property="og:description"
-content="Employee scheduling, payroll tracking, equipment management and crew communication.">
+content="Lead management, estimate scheduling, revenue tracking, commission tracking and sales performance.">
 
 <meta
 property="og:image"
@@ -37,6 +37,7 @@ content="website">
 
 <link
 rel="icon"
+type="image/jpeg"
 href="/img/climb-logo.jpg">
 
 <link
@@ -45,7 +46,7 @@ href="/css/climb-index.css">
 
 <link
 rel="stylesheet"
-href="/staff/css/dashboard.css">
+href="/sales/css/dashboard.css">
 
 </head>
 
@@ -53,93 +54,134 @@ href="/staff/css/dashboard.css">
 
 <div id="academy-watermark"></div>
 
-<header id="staff-header">
+<header id="sales-header">
+
+<div class="header-left">
 
 <img
 src="/img/climb-logo.jpg"
-class="portal-logo">
+class="portal-logo"
+alt="Chainsaw Clay">
 
 <div>
 
 <h1>
 
-Staff Dashboard
+Sales Dashboard
 
 </h1>
 
 <p>
 
-Chainsaw Clay Operations
+Chainsaw Clay Sales Team
 
 </p>
 
 </div>
 
+</div>
+
+<div class="header-right">
+
+<div class="status-badge">
+
+🎯 Sales Portal
+
+</div>
+
+</div>
+
 </header>
 
-<main>
+<main class="dashboard-container">
 
 <section class="hero-grid">
 
-<div class="dashboard-card">
+<div class="dashboard-card stat-card">
 
-<h2>
+<h3>
 
-🟢 Today's Status
+📞 Active Leads
 
-</h2>
+</h3>
 
-<div id="currentStatus">
+<div
+id="leadCount"
+class="stat-value">
 
-Available
-
-</div>
-
-</div>
-
-<div class="dashboard-card">
-
-<h2>
-
-🌲 Current Job
-
-</h2>
-
-<div id="currentJob">
-
-No Assignment
+0
 
 </div>
 
 </div>
 
-<div class="dashboard-card">
+<div class="dashboard-card stat-card">
 
-<h2>
+<h3>
 
-💰 Next Payday
+💰 Pending Commission
 
-</h2>
+</h3>
 
-<div id="nextPayday">
+<div
+id="pendingCommission"
+class="stat-value">
 
-Loading...
+$0.00
 
 </div>
 
 </div>
 
-<div class="dashboard-card">
+<div class="dashboard-card stat-card">
 
-<h2>
+<h3>
 
-⏱ Weekly Hours
+✅ Paid Commission
 
-</h2>
+</h3>
 
-<div id="weeklyHours">
+<div
+id="paidCommission"
+class="stat-value">
 
-0.0
+$0.00
+
+</div>
+
+</div>
+
+<div class="dashboard-card stat-card">
+
+<h3>
+
+📈 Revenue Closed
+
+</h3>
+
+<div
+id="closedRevenue"
+class="stat-value">
+
+$0.00
+
+</div>
+
+</div>
+
+<div class="dashboard-card stat-card">
+
+<h3>
+
+🎯 Conversion Rate
+
+</h3>
+
+<div
+id="conversionRate"
+class="stat-value">
+
+0%
 
 </div>
 
@@ -149,61 +191,245 @@ Loading...
 
 <section class="dashboard-card">
 
+<div class="section-header">
+
 <h2>
 
-🕒 Time Clock
+📅 Appointments & Estimates
 
 </h2>
 
-<div class="clock-actions">
+<a
+href="/sales/pages/calendar.html"
+class="dashboard-btn">
 
-<button id="clockInBtn">
+Open Calendar
 
-Clock In
-
-</button>
-
-<button id="startBreakBtn">
-
-Start Break
-
-</button>
-
-<button id="endBreakBtn">
-
-End Break
-
-</button>
-
-<button id="clockOutBtn">
-
-Clock Out
-
-</button>
+</a>
 
 </div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-📅 Schedule Preview
-
-</h2>
 
 <div id="calendarPreview">
 
+Loading Appointments...
+
 </div>
 
+</section>
+
+<section class="dashboard-card">
+
+<div class="section-header">
+
+<h2>
+
+📋 Lead Pipeline
+
+</h2>
+
 <a
-href="/staff/pages/calendar.html"
+href="/sales/pages/leads.html"
 class="dashboard-btn">
 
-Open Full Calendar
+Manage Leads
 
 </a>
+
+</div>
+
+<div class="pipeline-grid">
+
+<div class="pipeline-card">
+
+<h4>New</h4>
+
+<div id="newLeads">
+
+0
+
+</div>
+
+</div>
+
+<div class="pipeline-card">
+
+<h4>Scheduled</h4>
+
+<div id="scheduledLeads">
+
+0
+
+</div>
+
+</div>
+
+<div class="pipeline-card">
+
+<h4>Quoted</h4>
+
+<div id="quotedLeads">
+
+0
+
+</div>
+
+</div>
+
+<div class="pipeline-card">
+
+<h4>Won</h4>
+
+<div id="wonLeads">
+
+0
+
+</div>
+
+</div>
+
+<div class="pipeline-card">
+
+<h4>Lost</h4>
+
+<div id="lostLeads">
+
+0
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<div class="section-header">
+
+<h2>
+
+📞 Follow Ups
+
+</h2>
+
+<a
+href="/sales/pages/followups.html"
+class="dashboard-btn">
+
+View All
+
+</a>
+
+</div>
+
+<div id="followUpContainer">
+
+No Follow Ups
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<div class="section-header">
+
+<h2>
+
+🏡 Assigned Leads
+
+</h2>
+
+<a
+href="/sales/pages/leads.html"
+class="dashboard-btn">
+
+Open Lead Center
+
+</a>
+
+</div>
+
+<div id="leadContainer">
+
+No Assigned Leads
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<div class="section-header">
+
+<h2>
+
+💵 Commission Tracker
+
+</h2>
+
+<a
+href="/sales/pages/commissions.html"
+class="dashboard-btn">
+
+Commission Details
+
+</a>
+
+</div>
+
+<div class="commission-grid">
+
+<div>
+
+<label>
+
+Pending
+
+</label>
+
+<span id="commissionPendingValue">
+
+$0.00
+
+</span>
+
+</div>
+
+<div>
+
+<label>
+
+Paid
+
+</label>
+
+<span id="commissionPaidValue">
+
+$0.00
+
+</span>
+
+</div>
+
+<div>
+
+<label>
+
+Projected
+
+</label>
+
+<span id="commissionProjectedValue">
+
+$0.00
+
+</span>
+
+</div>
+
+</div>
 
 </section>
 
@@ -211,43 +437,75 @@ Open Full Calendar
 
 <h2>
 
-🧰 Assigned Equipment
+➕ Quick Lead Entry
 
 </h2>
 
-<div id="equipmentPreview">
+<form id="quickLeadForm">
 
-</div>
+<input
+type="text"
+id="clientName"
+placeholder="Client Name"
+required>
 
-<a
-href="/staff/pages/equipment.html"
-class="dashboard-btn">
+<input
+type="tel"
+id="clientPhone"
+placeholder="Phone Number">
 
-View Equipment
+<input
+type="email"
+id="clientEmail"
+placeholder="Email Address">
 
-</a>
+<input
+type="text"
+id="clientAddress"
+placeholder="Property Address">
+
+<textarea
+id="serviceRequested"
+placeholder="Services Requested">
+
+</textarea>
+
+<button
+type="submit">
+
+Create Lead
+
+</button>
+
+</form>
 
 </section>
 
 <section class="dashboard-card">
 
+<div class="section-header">
+
 <h2>
 
-📬 Crew Messages
+📬 Messages
 
 </h2>
 
-<div id="messagePreview">
-
-</div>
-
 <a
-href="/staff/pages/messages.html"
+href="/sales/pages/messages.html"
 class="dashboard-btn">
 
 Open Messages
 
 </a>
+
+</div>
+
+<div id="messageContainer">
+
+No Messages
+
+</div>
 
 </section>
 
@@ -259,7 +517,53 @@ Open Messages
 
 </h2>
 
-<div id="notificationPreview">
+<div id="notificationContainer">
+
+No Notifications
+
+</div>
+
+</section>
+
+<section class="dashboard-card">
+
+<h2>
+
+⚡ Quick Actions
+
+</h2>
+
+<div class="quick-actions">
+
+<a href="/sales/pages/leads.html">
+
+📋 Leads
+
+</a>
+
+<a href="/sales/pages/calendar.html">
+
+📅 Calendar
+
+</a>
+
+<a href="/sales/pages/commissions.html">
+
+💰 Commissions
+
+</a>
+
+<a href="/sales/pages/messages.html">
+
+📬 Messages
+
+</a>
+
+<a href="/sales/pages/appointments.html">
+
+📞 Appointments
+
+</a>
 
 </div>
 
@@ -268,7 +572,7 @@ Open Messages
 </main>
 
 <script
-src="/staff/js/dashboard.js">
+src="/sales/js/dashboard.js">
 
 </script>
 
