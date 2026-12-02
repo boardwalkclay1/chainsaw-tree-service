@@ -11,13 +11,9 @@ content="width=device-width, initial-scale=1.0">
 
 <title>
 
-Sales Calendar | Chainsaw Clay
+Staff Calendar | Chainsaw Clay
 
 </title>
-
-<meta
-name="description"
-content="Sales Calendar for Leads, Estimates, Follow Ups, Closings and Commission Events.">
 
 <link
 rel="icon"
@@ -29,7 +25,7 @@ href="/css/index.css">
 
 <link
 rel="stylesheet"
-href="/sales/css/calendar.css">
+href="/staff/css/calendar.css">
 
 </head>
 
@@ -37,11 +33,11 @@ href="/sales/css/calendar.css">
 
 <div id="bg-lock"></div>
 
-<header id="calendar-header">
+<header class="calendar-header">
 
-<div class="header-left">
+<div class="calendar-brand">
 
-<a href="/sales/index.html">
+<a href="/staff/index.html">
 
 <img
 src="/img/tree-service-logo.png"
@@ -54,13 +50,13 @@ alt="Chainsaw Clay">
 
 <h1>
 
-Sales Calendar
+Staff Calendar
 
 </h1>
 
 <p>
 
-Leads • Estimates • Follow Ups • Commissions
+Jobs • Meetings • Training • Paydays
 
 </p>
 
@@ -68,10 +64,10 @@ Leads • Estimates • Follow Ups • Commissions
 
 </div>
 
-<div class="header-actions">
+<div class="calendar-actions">
 
 <a
-href="/sales/index.html"
+href="/staff/index.html"
 class="link-btn">
 
 Dashboard
@@ -79,10 +75,10 @@ Dashboard
 </a>
 
 <a
-href="/sales/pages/leads.html"
+href="/staff/pages/jobs.html"
 class="link-btn">
 
-Lead Center
+Jobs
 
 </a>
 
@@ -92,27 +88,27 @@ Lead Center
 
 <main>
 
-<section class="calendar-toolbar">
+<section class="calendar-controls">
 
 <button
-id="previousMonth"
+id="calendarPrev"
 class="link-btn">
 
-◀ Previous
+◀
 
 </button>
 
-<h2 id="calendarMonth">
+<h2 id="calendarCurrentMonth">
 
 Loading...
 
 </h2>
 
 <button
-id="nextMonth"
+id="calendarNext"
 class="link-btn">
 
-Next ▶
+▶
 
 </button>
 
@@ -122,39 +118,51 @@ Next ▶
 
 <div class="legend-item">
 
-<span class="event-estimate"></span>
+<span class="legend-color legend-job"></span>
 
-Estimate
-
-</div>
-
-<div class="legend-item">
-
-<span class="event-followup"></span>
-
-Follow Up
+Job
 
 </div>
 
 <div class="legend-item">
 
-<span class="event-closing"></span>
+<span class="legend-color legend-meeting"></span>
 
-Closing
+Meeting
 
 </div>
 
 <div class="legend-item">
 
-<span class="event-commission"></span>
+<span class="legend-color legend-academy"></span>
 
-Commission
+Training
+
+</div>
+
+<div class="legend-item">
+
+<span class="legend-color legend-payday"></span>
+
+Payday
 
 </div>
 
 </section>
 
-<section id="calendarContainer">
+<section id="calendarWrapper">
+
+<div id="calendarWeekdays">
+
+<div>Sun</div>
+<div>Mon</div>
+<div>Tue</div>
+<div>Wed</div>
+<div>Thu</div>
+<div>Fri</div>
+<div>Sat</div>
+
+</div>
 
 <div id="calendarGrid">
 
@@ -162,91 +170,27 @@ Commission
 
 </section>
 
-<section class="dashboard-card">
+<aside id="eventPreviewPanel">
 
 <h2>
 
-Today's Appointments
+Event Details
 
 </h2>
 
-<div id="todayAppointments">
+<div id="eventPreviewContent">
 
-No Appointments Scheduled
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Upcoming Estimates
-
-</h2>
-
-<div id="estimateEvents">
-
-Loading...
+Select a day
 
 </div>
 
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Follow Ups
-
-</h2>
-
-<div id="followupEvents">
-
-Loading...
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Commission Events
-
-</h2>
-
-<div id="commissionEvents">
-
-Loading...
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-Lead Activity
-
-</h2>
-
-<div id="salesEventList">
-
-Loading...
-
-</div>
-
-</section>
+</aside>
 
 </main>
 
 <script
 type="module"
-src="/js/calendar/calendar-sales.js">
+src="/js/calendar/calendar-employee.js">
 
 </script>
 
