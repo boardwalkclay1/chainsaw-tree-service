@@ -58,6 +58,21 @@ header h1{
     margin-bottom:10px;
 }
 
+.top-buttons{
+    margin-top:25px;
+}
+
+.doc-btn{
+    display:inline-block;
+    padding:12px 24px;
+    margin:5px;
+    background:var(--gold);
+    color:#000;
+    font-weight:bold;
+    text-decoration:none;
+    border-radius:10px;
+}
+
 .container{
     width:90%;
     max-width:1400px;
@@ -133,6 +148,12 @@ footer{
     margin-top:50px;
 }
 
+footer img{
+    max-width:200px;
+    width:100%;
+    margin-bottom:20px;
+}
+
 </style>
 
 </head>
@@ -152,6 +173,26 @@ Departure Station™
 <p>
 Boardwalk Woodwork Internal Wiring Guide
 </p>
+
+<div class="top-buttons">
+
+<a
+href="/woodworks/departure/code/instructions/module-wiring.html"
+class="doc-btn">
+
+Module Wiring Guide
+
+</a>
+
+<a
+href="/woodworks/departure/code/instructions/diagram.html"
+class="doc-btn">
+
+📐 Wiring Diagram
+
+</a>
+
+</div>
 
 </header>
 
@@ -359,8 +400,7 @@ Motion wakes the display.
 </p>
 
 <p>
-Display timeout:
-20 Seconds
+Display timeout: 20 Seconds
 </p>
 
 </div>
@@ -373,22 +413,20 @@ ESP-NOW Communication
 
 <pre>
 TABLE ESP
-    |
-    | ESP-NOW
-    |
+
+     |
+     | ESP-NOW
+     |
+
 DOOR ESP
 </pre>
 
 <ul>
 
 <li>Table reads sensors</li>
-
 <li>Table sends status every 500ms</li>
-
 <li>Door checks departure status</li>
-
 <li>Door triggers alerts</li>
-
 <li>Door requests forgotten-item flash</li>
 
 </ul>
@@ -402,53 +440,33 @@ Light Logic
 </h2>
 
 <div class="logic">
-
-<span class="green">
-GREEN
-</span>
-
+<span class="green">GREEN</span>
+<br>
 All Home
-
 </div>
 
 <div class="logic">
-
-<span class="green">
-GREEN
-</span>
-
+<span class="green">GREEN</span>
+<br>
 All Taken
-
 </div>
 
 <div class="logic">
-
-<span class="red">
-RED
-</span>
-
+<span class="red">RED</span>
+<br>
 Incomplete Set
-
 </div>
 
 <div class="logic">
-
-<span class="blue">
-BLUE
-</span>
-
+<span class="blue">BLUE</span>
+<br>
 Item Collected
-
 </div>
 
 <div class="logic">
-
-<span class="blue">
-FLASHING BLUE
-</span>
-
+<span class="blue">FLASHING BLUE</span>
+<br>
 Forgotten Item
-
 </div>
 
 </div>
@@ -463,8 +481,11 @@ Serial Number Example
 BWW-DS-2026-0001
 
 Boardwalk Woodwork
+
 Departure Station
+
 Year
+
 Sequence Number
 </pre>
 
@@ -475,26 +496,10 @@ Sequence Number
 </div>
 
 <footer>
-    <a
-href="/woodworks/departure/code/instructions/module-wiring.html"
-style="
-display:inline-block;
-padding:12px 20px;
-background:#d4a354;
-color:#000;
-font-weight:bold;
-text-decoration:none;
-border-radius:10px;
-">
-
-Module Wiring Guide
-
-</a>
 
 <img
 src="/woodworks/img/woodwork-logo.jpg"
-alt="Boardwalk Woodwork"
-style="max-width:200px;width:100%;margin-bottom:20px;">
+alt="Boardwalk Woodwork">
 
 <h3>
 Boardwalk Woodwork
