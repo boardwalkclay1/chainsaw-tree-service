@@ -4,50 +4,232 @@
 <head>
 
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>
-Purchase Successful
-</title>
+<title>Purchase Confirmed | Boardwalk Woodwork</title>
 
 <link rel="stylesheet"
-href="/woodworks/css/woodworks.css">
+      href="/woodworks/css/woodworks.css">
+
+<style>
+
+:root{
+    --dark:#1d2430;
+    --wood:#6b4f35;
+    --gold:#c9a36b;
+    --cream:#f5f2eb;
+}
+
+body{
+    margin:0;
+    background:var(--cream);
+    font-family:Georgia, serif;
+}
+
+.purchase-page{
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.purchase-card{
+    background:white;
+    border-radius:20px;
+    padding:60px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    text-align:center;
+}
+
+.logo{
+    max-width:450px;
+    width:100%;
+    margin-bottom:30px;
+}
+
+.success-icon{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:3rem;
+    color:var(--dark);
+    margin-bottom:15px;
+}
+
+h2{
+    font-weight:normal;
+    color:#666;
+    margin-bottom:30px;
+}
+
+.lead{
+    max-width:750px;
+    margin:0 auto 35px auto;
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+.order-box{
+    background:#faf8f4;
+    border:1px solid #e4ddd2;
+    border-radius:15px;
+    padding:30px;
+    margin:40px 0;
+}
+
+.order-box h3{
+    margin-top:0;
+    color:var(--wood);
+}
+
+.process{
+    margin-top:40px;
+    text-align:left;
+    max-width:700px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.process h3{
+    text-align:center;
+    color:var(--dark);
+}
+
+.process ul{
+    line-height:2;
+}
+
+.wood-btn{
+    display:inline-block;
+    margin-top:30px;
+    background:var(--wood);
+    color:white;
+    padding:15px 35px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.25s;
+}
+
+.wood-btn:hover{
+    background:#543a24;
+}
+
+.signature{
+    margin-top:50px;
+}
+
+.signature-name{
+    font-size:1.7rem;
+    color:var(--gold);
+    font-style:italic;
+}
+
+.signature-title{
+    letter-spacing:3px;
+    font-size:.85rem;
+    margin-top:5px;
+    color:#666;
+}
+
+.footer{
+    margin-top:50px;
+    color:#777;
+}
+
+</style>
 
 </head>
 
 <body>
 
-<div class="certificate-page">
+<div class="purchase-page">
+
+<div class="purchase-card">
+
+<img src="/woodworks/img/woodwork-logo.jpg"
+     alt="Boardwalk Woodwork"
+     class="logo">
+
+<div class="success-icon">
+✅
+</div>
 
 <h1>
-Thank You
+Purchase Successful
 </h1>
 
 <h2>
-
 Your Piece Has Been Reserved
-
 </h2>
 
-<p>
+<p class="lead">
 
-Your certificate,
-ownership record,
-and purchase receipt
-have been generated.
+Thank you for supporting handcrafted woodworking.
+
+Your ownership record, purchase receipt, and production registration
+have been successfully generated. Your piece is now secured within
+the Boardwalk Woodwork production schedule and reserved exclusively
+for you.
 
 </p>
+
+<div class="order-box">
+
+<h3>
+Ownership Record
+</h3>
 
 <div id="orderInfo">
 
 </div>
 
-<a
-href="/woodworks/index.html"
-class="wood-btn">
+</div>
+
+<div class="process">
+
+<h3>
+What Happens Next
+</h3>
+
+<ul>
+<li>Your purchase has been securely recorded.</li>
+<li>Your ownership documentation has been generated.</li>
+<li>Your project is scheduled for production.</li>
+<li>Materials are selected and prepared.</li>
+<li>Your piece is handcrafted and inspected before completion.</li>
+</ul>
+
+</div>
+
+<a href="/woodworks/index.html"
+   class="wood-btn">
 
 Return To Collection
 
 </a>
+
+<div class="signature">
+
+<div class="signature-name">
+Boardwalk Clay
+</div>
+
+<div class="signature-title">
+FOUNDER • DESIGNER • CRAFTSMAN
+</div>
+
+</div>
+
+<div class="footer">
+
+© 2026 Boardwalk Woodwork<br>
+Handcrafted Furniture • Custom Creations • Smart Woodworking
+
+</div>
+
+</div>
 
 </div>
 
