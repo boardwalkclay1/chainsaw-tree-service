@@ -48,6 +48,22 @@ header img{
 
 header h1{
     color:var(--gold);
+    margin-bottom:10px;
+}
+
+.top-links{
+    margin-top:25px;
+}
+
+.top-links a{
+    display:inline-block;
+    padding:12px 24px;
+    margin:5px;
+    background:var(--gold);
+    color:#000;
+    font-weight:bold;
+    text-decoration:none;
+    border-radius:10px;
 }
 
 .container{
@@ -101,6 +117,19 @@ li{
     margin-bottom:10px;
 }
 
+footer{
+    text-align:center;
+    padding:40px;
+    border-top:2px solid var(--gold);
+    margin-top:40px;
+}
+
+footer img{
+    max-width:200px;
+    width:100%;
+    margin-bottom:20px;
+}
+
 </style>
 
 </head>
@@ -121,11 +150,27 @@ Departure Station™
 Sensor & Module Wiring Documentation
 </p>
 
+<div class="top-links">
+
+<a
+href="/woodworks/departure/code/instructions/diagram.html">
+
+📐 Wiring Diagram
+
+</a>
+
+<a
+href="/woodworks/departure/code/instructions/wiring-guide.html">
+
+🔌 Wiring Guide
+
+</a>
+
+</div>
+
 </header>
 
 <div class="container">
-
-<!-- BUZZER -->
 
 <details>
 
@@ -146,15 +191,13 @@ Buzzer -
 </pre>
 
 <ul>
-<li>No transistor required for a small active buzzer.</li>
+<li>No transistor required for small active buzzer.</li>
 <li>For larger buzzers use a transistor.</li>
 </ul>
 
 </div>
 
 </details>
-
-<!-- ESP8266 -->
 
 <details>
 
@@ -192,8 +235,6 @@ Main controller for the table unit.
 
 </details>
 
-<!-- GREEN LED -->
-
 <details>
 
 <summary>
@@ -215,18 +256,13 @@ GND
 </pre>
 
 <ul>
-
 <li>220Ω resistor required.</li>
-
 <li>No transistor needed.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- IR LED ARRAY -->
 
 <details>
 
@@ -259,20 +295,14 @@ Collector
 </pre>
 
 <ul>
-
 <li>Transistor required.</li>
-
 <li>One transistor powers all emitters.</li>
-
 <li>Recommended 2N2222.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- IR RECEIVER -->
 
 <details>
 
@@ -292,24 +322,19 @@ OUT --> D2
 Wallet Receiver
 OUT --> D5
 
-All VCC --> 3.3V
+VCC --> 3.3V
 
-All GND --> GND
+GND --> GND
 </pre>
 
 <ul>
-
 <li>No transistor required.</li>
-
 <li>Receiver output goes directly to ESP input.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- KEYS LED -->
 
 <details>
 
@@ -332,18 +357,13 @@ GND
 </pre>
 
 <ul>
-
 <li>220Ω resistor required.</li>
-
 <li>No transistor needed.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- PHONE LED -->
 
 <details>
 
@@ -366,18 +386,13 @@ GND
 </pre>
 
 <ul>
-
 <li>220Ω resistor required.</li>
-
 <li>No transistor needed.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- PIR -->
 
 <details>
 
@@ -396,20 +411,14 @@ OUT --> D1
 </pre>
 
 <ul>
-
 <li>No transistor needed.</li>
-
 <li>Used by the door unit.</li>
-
 <li>Triggers departure checks.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- RADAR -->
 
 <details>
 
@@ -428,20 +437,14 @@ OUT --> D4
 </pre>
 
 <ul>
-
 <li>No transistor required.</li>
-
 <li>Wakes display for 20 seconds.</li>
-
 <li>Table unit only.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- RED LED -->
 
 <details>
 
@@ -464,18 +467,13 @@ GND
 </pre>
 
 <ul>
-
 <li>220Ω resistor required.</li>
-
 <li>No transistor needed.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- WALLET -->
 
 <details>
 
@@ -498,18 +496,13 @@ GND
 </pre>
 
 <ul>
-
 <li>220Ω resistor required.</li>
-
 <li>No transistor needed.</li>
-
 </ul>
 
 </div>
 
 </details>
-
-<!-- SYSTEM -->
 
 <details>
 
@@ -539,11 +532,11 @@ System Logic
 
 <li>PIR detects approach to door.</li>
 
-<li>Door unit checks all items.</li>
+<li>Door checks all items.</li>
 
-<li>If item missing, forgotten item flashes.</li>
+<li>Forgotten item flashes.</li>
 
-<li>Double beep alert sounds.</li>
+<li>Double beep sounds.</li>
 
 </ul>
 
@@ -552,23 +545,26 @@ System Logic
 </details>
 
 </div>
-    <a
-href="/woodworks/departure/code/instructions/diagram.html"
-style="
-display:inline-block;
-padding:12px 24px;
-margin:5px;
-background:#d4a354;
-color:#000;
-font-weight:bold;
-text-decoration:none;
-border-radius:10px;
-box-shadow:0 2px 8px rgba(0,0,0,.25);
-">
 
-📐 Wiring Diagram
+<footer>
 
-</a>
+<img
+src="/woodworks/img/woodwork-logo.jpg"
+alt="Boardwalk Woodwork">
+
+<h3>
+Boardwalk Woodwork
+</h3>
+
+<p>
+Departure Station™ Development Documentation
+</p>
+
+<p>
+Boardwalk Clay
+</p>
+
+</footer>
 
 <script>
 
