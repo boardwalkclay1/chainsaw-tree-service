@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+🪵 Boardwalk Woodwork Command Center
+</title>
+
+<link
+rel="stylesheet"
+href="/climbing-class/admin/admin.css">
+
+<style>
+
+.dashboard-link{
+    text-decoration:none;
+    color:inherit;
+    display:block;
+}
+
+.dashboard-link:hover{
+    text-decoration:none;
+}
+
+.dashboard-link .stat-card{
+    cursor:pointer;
+    transition:.25s;
+}
+
+.dashboard-link:hover .stat-card{
+    transform:
+    scale(1.04)
+    translateY(-5px);
+
+    box-shadow:
+    0 0 20px #d4a354,
+    0 0 30px #8b5a2b;
+}
+
+.logo-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.logo-row img{
+    max-width:140px;
+    height:auto;
+}
+
+.logo-link{
+    transition:.25s;
+}
+
+.logo-link:hover{
+    transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+<div class="leaf">🍂</div>
+<div class="leaf">🍃</div>
+
+<header class="admin-header">
+
+<div class="logo-row">
+
+<a
+href="/"
+class="logo-link">
+
+<img
+src="/img/tree-service-logo.png"
+alt="Chainsaw Clay"
+id="menuLogo">
+
+</a>
+
+<a
+href="/woodworks/index.html"
+class="logo-link">
+
+<img
+src="/woodworks/img/woodwork-logo.jpg"
+alt="Boardwalk Woodwork">
+
+</a>
+
+</div>
+
+<h1>
+
+🪵 BOARDWALK WOODWORK
+COMMAND CENTER
+
+</h1>
+
+<p>
+
+Registry • Orders • Certificates • Commissions • Departure Station™
+
+</p>
+
+</header>
+
+<div id="sideMenu">
+
+<button id="closeMenu">
+
+✕ Close Menu
+
+</button>
+
+<nav>
+
+<a href="dashboard.html">
+🏠 Main Command Center
+</a>
+
+<a href="/woodworks/index.html">
+🪵 Woodwork Site
+</a>
+
+<a href="/woodworks/pages/available.html">
+🛒 Available Pieces
+</a>
+
+<a href="/woodworks/pages/commissions.html">
+✏️ Commissions
+</a>
+
+<a href="/woodworks/pages/gallery.html">
+🖼 Gallery
+</a>
+
+<a href="/woodworks/pages/verify.html">
+✅ Ownership Registry
+</a>
+
+<a href="orders.html">
+📦 Orders
+</a>
+
+<a href="customers.html">
+👤 Customers
+</a>
+
+<a href="pieces.html">
+🪵 Piece Registry
+</a>
+
+<a href="certificates.html">
+📜 Certificates
+</a>
+
+<a href="transfers.html">
+🔄 Ownership Transfers
+</a>
+
+<a href="serials.html">
+🔢 Serial Numbers
+</a>
+
+<a href="woodwork-analytics.html">
+📊 Analytics
+</a>
+
+<a href="/woodworks/departure/index.html">
+🚪 Departure Station
+</a>
+
+<a href="/woodworks/departure/code/instructions/module-wiring.html">
+🔌 Module Wiring
+</a>
+
+<a href="/woodworks/departure/code/instructions/diagram.html">
+📐 Wiring Diagram
+</a>
+
+<a href="woodwork-settings.html">
+⚙️ Settings
+</a>
+
+</nav>
+
+</div>
+
+<main>
+
+<section class="card">
+
+<h2>
+
+🪵 Woodworking Overview
+
+</h2>
+
+<div id="dashboard-stats">
+
+<a
+href="orders.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+<h3>
+
+📦 Orders
+
+</h3>
+
+<span id="orderCount">
+
+0
+
+</span>
+
+</div>
+
+</a>
+
+<a
+href="customers.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+<h3>
+
+👤 Customers
+
+</h3>
+
+<span id="customerCount">
+
+0
+
+</span>
+
+</div>
+
+</a>
+
+<a
+href="pieces.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+<h3>
+
+🪵 Pieces
+
+</h3>
+
+<span id="pieceCount">
+
+0
+
+</span>
+
+</div>
+
+</a>
+
+<a
+href="certificates.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+<h3>
+
+📜 Certificates
+
+</h3>
+
+<span id="certificateCount">
+
+0
+
+</span>
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+⚡ Quick Actions
+
+</h2>
+
+<div id="dashboard-stats">
+
+<a
+href="orders.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+📦
+
+<br><br>
+
+Orders
+
+</div>
+
+</a>
+
+<a
+href="pieces.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+🪵
+
+<br><br>
+
+Registry
+
+</div>
+
+</a>
+
+<a
+href="certificates.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+📜
+
+<br><br>
+
+Certificates
+
+</div>
+
+</a>
+
+<a
+href="/woodworks/departure/index.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+🚪
+
+<br><br>
+
+Departure Station
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📦 Recent Orders
+
+</h2>
+
+<div
+id="recentOrders"
+class="admin-card">
+
+Loading Orders...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🪵 Registry Activity
+
+</h2>
+
+<div
+id="registryActivity"
+class="admin-card">
+
+Loading Registry...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+📜 Certificate Activity
+
+</h2>
+
+<div
+id="certificateActivity"
+class="admin-card">
+
+Loading Certificates...
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+🚪 Departure Station Development
+
+</h2>
+
+<div id="dashboard-stats">
+
+<a
+href="/woodworks/departure/index.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+🚪
+
+<br><br>
+
+Project Home
+
+</div>
+
+</a>
+
+<a
+href="/woodworks/departure/code/instructions/module-wiring.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+🔌
+
+<br><br>
+
+Module Wiring
+
+</div>
+
+</a>
+
+<a
+href="/woodworks/departure/code/instructions/diagram.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+📐
+
+<br><br>
+
+Diagram
+
+</div>
+
+</a>
+
+<a
+href="/woodworks/departure/code/instructions/wiring-guide.html"
+class="dashboard-link">
+
+<div class="stat-card">
+
+📚
+
+<br><br>
+
+Wiring Guide
+
+</div>
+
+</a>
+
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>
+
+✅ System Status
+
+</h2>
+
+<div class="admin-card">
+✅ Order System Active
+</div>
+
+<div class="admin-card">
+✅ Registry Active
+</div>
+
+<div class="admin-card">
+✅ Certificates Active
+</div>
+
+<div class="admin-card">
+✅ Ownership Tracking Active
+</div>
+
+<div class="admin-card">
+✅ Departure Station Development Active
+</div>
+
+</section>
+
+</main>
+
+<script>
+
+document
+.getElementById(
+"menuLogo"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.add(
+"open"
+);
+}
+);
+
+document
+.getElementById(
+"closeMenu"
+)
+.addEventListener(
+"click",
+()=>{
+document
+.getElementById(
+"sideMenu"
+)
+.classList.remove(
+"open"
+);
+}
+);
+
+</script>
+
+<script
+type="module"
+src="/climbing-class/admin/admin.js">
+</script>
+
+</body>
+
+</html>
