@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Departure Station™ Wiring Guide
+</title>
+
+<meta name="description"
+content="Boardwalk Woodwork Departure Station Wiring Guide">
+
+<style>
+
+:root{
+    --bg:#0f1117;
+    --card:#171b24;
+    --gold:#d4a354;
+    --text:#f5f5f5;
+    --line:#2a3040;
+    --green:#00c853;
+    --red:#ff5252;
+    --blue:#448aff;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Arial,sans-serif;
+    line-height:1.6;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    border-bottom:2px solid var(--gold);
+}
+
+header img{
+    max-width:350px;
+    width:100%;
+    margin-bottom:20px;
+}
+
+header h1{
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+    padding:40px 0;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(500px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:15px;
+    padding:25px;
+}
+
+.card h2{
+    color:var(--gold);
+    margin-bottom:15px;
+}
+
+.pin{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.pin:last-child{
+    border:none;
+}
+
+.pin-name{
+    color:var(--gold);
+    font-weight:bold;
+}
+
+pre{
+    background:#11151d;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+    border:1px solid var(--line);
+}
+
+.logic{
+    background:#11151d;
+    padding:15px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+.green{
+    color:var(--green);
+}
+
+.red{
+    color:var(--red);
+}
+
+.blue{
+    color:var(--blue);
+}
+
+footer{
+    text-align:center;
+    padding:50px 20px;
+    border-top:2px solid var(--gold);
+    margin-top:50px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img
+src="/woodworks/img/woodwork-logo.jpg"
+alt="Boardwalk Woodwork">
+
+<h1>
+Departure Station™
+</h1>
+
+<p>
+Boardwalk Woodwork Internal Wiring Guide
+</p>
+
+</header>
+
+<div class="container">
+
+<div class="grid">
+
+<div class="card">
+
+<h2>
+Table ESP8266 Pinout
+</h2>
+
+<div class="pin">
+<span class="pin-name">D0</span>
+<span>IR Emitter Transistor</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D1</span>
+<span>Phone Sensor Receiver</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D2</span>
+<span>Keys Sensor Receiver</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D4</span>
+<span>RCWL-0516 Radar Output</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D5</span>
+<span>Wallet Sensor Receiver</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D6</span>
+<span>Green LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D7</span>
+<span>Red LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D8</span>
+<span>Phone Blue LED</span>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Door ESP8266 Pinout
+</h2>
+
+<div class="pin">
+<span class="pin-name">D1</span>
+<span>PIR Motion Sensor</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D2</span>
+<span>Phone Blue LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D5</span>
+<span>Keys Blue LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D6</span>
+<span>Wallet Blue LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D7</span>
+<span>Green LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D8</span>
+<span>Red LED</span>
+</div>
+
+<div class="pin">
+<span class="pin-name">D3</span>
+<span>Buzzer</span>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+IR Power Rail
+</h2>
+
+<pre>
+NodeMCU D0
+      |
+    1KΩ
+      |
+   Base
+
+   2N2222
+
+Collector
+      |
+      +--- IR LED 1
+      |
+      +--- IR LED 2
+      |
+      +--- IR LED 3
+
+Emitter
+      |
+     GND
+</pre>
+
+<p>
+One transistor drives all IR emitters.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+Phone Sensor
+</h2>
+
+<pre>
+IR LED ---------------- Receiver
+
+          PHONE
+
+Blocked Beam = Present
+
+Clear Beam = Removed
+</pre>
+
+</div>
+
+<div class="card">
+
+<h2>
+Keys Sensor
+</h2>
+
+<pre>
+IR LED ---------------- Receiver
+
+           KEYS
+
+Blocked Beam = Present
+
+Clear Beam = Removed
+</pre>
+
+</div>
+
+<div class="card">
+
+<h2>
+Wallet Sensor
+</h2>
+
+<pre>
+IR LED ---------------- Receiver
+
+          WALLET
+
+Blocked Beam = Present
+
+Clear Beam = Removed
+</pre>
+
+</div>
+
+<div class="card">
+
+<h2>
+Radar Sensor
+</h2>
+
+<pre>
+RCWL-0516
+
+VIN ---- 5V
+
+GND ---- GND
+
+OUT ---- D4
+</pre>
+
+<p>
+Motion wakes the display.
+</p>
+
+<p>
+Display timeout:
+20 Seconds
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+ESP-NOW Communication
+</h2>
+
+<pre>
+TABLE ESP
+    |
+    | ESP-NOW
+    |
+DOOR ESP
+</pre>
+
+<ul>
+
+<li>Table reads sensors</li>
+
+<li>Table sends status every 500ms</li>
+
+<li>Door checks departure status</li>
+
+<li>Door triggers alerts</li>
+
+<li>Door requests forgotten-item flash</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>
+Light Logic
+</h2>
+
+<div class="logic">
+
+<span class="green">
+GREEN
+</span>
+
+All Home
+
+</div>
+
+<div class="logic">
+
+<span class="green">
+GREEN
+</span>
+
+All Taken
+
+</div>
+
+<div class="logic">
+
+<span class="red">
+RED
+</span>
+
+Incomplete Set
+
+</div>
+
+<div class="logic">
+
+<span class="blue">
+BLUE
+</span>
+
+Item Collected
+
+</div>
+
+<div class="logic">
+
+<span class="blue">
+FLASHING BLUE
+</span>
+
+Forgotten Item
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>
+Serial Number Example
+</h2>
+
+<pre>
+BWW-DS-2026-0001
+
+Boardwalk Woodwork
+Departure Station
+Year
+Sequence Number
+</pre>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<img
+src="/woodworks/img/woodwork-logo.jpg"
+alt="Boardwalk Woodwork"
+style="max-width:200px;width:100%;margin-bottom:20px;">
+
+<h3>
+Boardwalk Woodwork
+</h3>
+
+<p>
+Departure Station™ Development Documentation
+</p>
+
+<p>
+Boardwalk Clay
+</p>
+
+</footer>
+
+</body>
+
+</html>
