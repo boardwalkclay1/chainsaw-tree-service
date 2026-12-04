@@ -11,17 +11,17 @@
 #define KEYS_SENSOR D2
 #define WALLET_SENSOR D5
 
-#define GREEN_LED D3
-#define RED_LED D4
+#define RADAR_PIN D4
 
-#define PHONE_LED D6
-#define KEYS_LED D7
-#define WALLET_LED D8
+#define GREEN_LED D6
+#define RED_LED D7
 
-#define RADAR_PIN D9
+#define PHONE_LED D8
+#define KEYS_LED D3
+#define WALLET_LED A0   // REMOVE IF USING DIGITAL SENSOR
 
 // =========================
-// DISPLAY SETTINGS
+// SETTINGS
 // =========================
 
 const unsigned long DISPLAY_TIMEOUT = 20000;
@@ -35,54 +35,55 @@ bool blinkState = false;
 bool alertMode = false;
 
 // =========================
-// ESP NOW STRUCT
+// ESP-NOW STRUCT
 // =========================
 
 typedef struct
 {
-  bool phoneHome;
-  bool keysHome;
-  bool walletHome;
-  bool alertMode;
-} DepartureData;
+    bool phoneHome;
+    bool keysHome;
+    bool walletHome;
+    bool alertMode;
+}
+DepartureData;
 
-DepartureData data;
+DepartureData incomingData;
 
-// REPLACE WITH DOOR ESP MAC
+// =========================
+// REPLACE WITH DOOR MAC
+// =========================
 
 uint8_t doorAddress[] =
 {
-  0xAA,0xBB,0xCC,
-  0xDD,0xEE,0xFF
+    0xAA,0xBB,0xCC,
+    0xDD,0xEE,0xFF
 };
 
 // =========================
-// RECEIVE CALLBACK
+// CALLBACKS
 // =========================
 
 void onReceive(uint8_t *mac,
-               uint8_t *incomingData,
+               uint8_t *data,
                uint8_t len)
 {
-  if(len == sizeof(DepartureData))
-  {
-    memcpy(&data,
-           incomingData,
-           sizeof(data));
-
-    alertMode = data.alertMode;
-
-    if(alertMode)
+    if(len == sizeof(DepartureData))
     {
-      displayActive = true;
-      lastMotionTime = millis();
-    }
-  }
-}
+        memcpy(
+            &incomingData,
+            data,
+            sizeof(incomingData));
 
-// =========================
-// SEND CALLBACK
-// =========================
+        alertMode =
+            incomingData.alertMode;
+
+        if(alertMode)
+        {
+            displayActive = true;
+            lastMotionTime = millis();
+        }
+    }
+}
 
 void onSent(uint8_t *mac,
             uint8_t sendStatus)
@@ -95,48 +96,54 @@ void onSent(uint8_t *mac,
 
 void setup()
 {
-  Serial.begin(115200);
+    Serial.begin(115200);
 
-  pinMode(IR_POWER_PIN, OUTPUT);
+    delay(1000);
 
-  pinMode(PHONE_SENSOR, INPUT_PULLUP);
-  pinMode(KEYS_SENSOR, INPUT_PULLUP);
-  pinMode(WALLET_SENSOR, INPUT_PULLUP);
+    Serial.println();
+    Serial.println("TABLE STARTED");
 
-  pinMode(PHONE_LED, OUTPUT);
-  pinMode(KEYS_LED, OUTPUT);
-  pinMode(WALLET_LED, OUTPUT);
+    pinMode(IR_POWER_PIN, OUTPUT);
 
-  pinMode(GREEN_LED, OUTPUT);
-  pinMode(RED_LED, OUTPUT);
+    pinMode(PHONE_SENSOR, INPUT_PULLUP);
+    pinMode(KEYS_SENSOR, INPUT_PULLUP);
+    pinMode(WALLET_SENSOR, INPUT_PULLUP);
 
-  pinMode(RADAR_PIN, INPUT);
+    pinMode(RADAR_PIN, INPUT);
 
-  WiFi.mode(WIFI_STA);
+    pinMode(GREEN_LED, OUTPUT);
+    pinMode(RED_LED, OUTPUT);
 
-  if(esp_now_init() != 0)
-  {
-    Serial.println("ESPNow Failed");
-    return;
-  }
+    pinMode(PHONE_LED, OUTPUT);
+    pinMode(KEYS_LED, OUTPUT);
 
-  esp_now_set_self_role(
-      ESP_NOW_ROLE_COMBO);
+    WiFi.mode(WIFI_STA);
 
-  esp_now_register_send_cb(
-      onSent);
+    if(esp_now_init() != 0)
+    {
+        Serial.println("ESP-NOW FAILED");
+        return;
+    }
 
-  esp_now_register_recv_cb(
-      onReceive);
+    Serial.println("ESP-NOW READY");
 
-  esp_now_add_peer(
-      doorAddress,
-      ESP_NOW_ROLE_COMBO,
-      1,
-      NULL,
-      0);
+    esp_now_set_self_role(
+        ESP_NOW_ROLE_COMBO);
 
-  lastMotionTime = millis();
+    esp_now_register_recv_cb(
+        onReceive);
+
+    esp_now_register_send_cb(
+        onSent);
+
+    esp_now_add_peer(
+        doorAddress,
+        ESP_NOW_ROLE_COMBO,
+        1,
+        NULL,
+        0);
+
+    lastMotionTime = millis();
 }
 
 // =========================
@@ -145,168 +152,184 @@ void setup()
 
 void loop()
 {
-  bool motionDetected =
-      digitalRead(RADAR_PIN);
+    bool motionDetected =
+        digitalRead(RADAR_PIN);
 
-  if(motionDetected)
-  {
-    displayActive = true;
-    lastMotionTime = millis();
-  }
-
-  digitalWrite(IR_POWER_PIN, HIGH);
-
-  delay(2);
-
-  bool phoneHome =
-      digitalRead(PHONE_SENSOR) == LOW;
-
-  bool keysHome =
-      digitalRead(KEYS_SENSOR) == LOW;
-
-  bool walletHome =
-      digitalRead(WALLET_SENSOR) == LOW;
-
-  digitalWrite(IR_POWER_PIN, LOW);
-
-  bool allHome =
-      phoneHome &&
-      keysHome &&
-      walletHome;
-
-  bool allGone =
-      !phoneHome &&
-      !keysHome &&
-      !walletHome;
-
-  bool complete =
-      allHome ||
-      allGone;
-
-  bool phoneTaken = !phoneHome;
-  bool keysTaken  = !keysHome;
-  bool walletTaken = !walletHome;
-
-  if(displayActive &&
-     millis() - lastMotionTime >
-     DISPLAY_TIMEOUT)
-  {
-    displayActive = false;
-  }
-
-  // =========================
-  // COMPLETE STATE
-  // =========================
-
-  if(displayActive)
-  {
-    digitalWrite(
-      GREEN_LED,
-      complete);
-
-    digitalWrite(
-      RED_LED,
-      !complete);
-  }
-  else
-  {
-    digitalWrite(
-      GREEN_LED,
-      LOW);
-
-    digitalWrite(
-      RED_LED,
-      LOW);
-  }
-
-  // =========================
-  // ALERT MODE
-  // =========================
-
-  if(alertMode)
-  {
-    if(millis() - lastBlink > 300)
+    if(motionDetected)
     {
-      blinkState = !blinkState;
-      lastBlink = millis();
+        displayActive = true;
+        lastMotionTime = millis();
     }
 
-    if(displayActive)
-    {
-      digitalWrite(
-        PHONE_LED,
-        phoneHome ?
-        blinkState :
-        HIGH);
+    digitalWrite(IR_POWER_PIN, HIGH);
 
-      digitalWrite(
-        KEYS_LED,
-        keysHome ?
-        blinkState :
-        HIGH);
+    delay(2);
 
-      digitalWrite(
-        WALLET_LED,
-        walletHome ?
-        blinkState :
-        HIGH);
-    }
-    else
-    {
-      digitalWrite(PHONE_LED, LOW);
-      digitalWrite(KEYS_LED, LOW);
-      digitalWrite(WALLET_LED, LOW);
-    }
-  }
-  else
-  {
-    if(displayActive)
-    {
-      digitalWrite(
-        PHONE_LED,
-        phoneTaken);
+    bool phoneHome =
+        digitalRead(PHONE_SENSOR) == LOW;
 
-      digitalWrite(
-        KEYS_LED,
-        keysTaken);
+    bool keysHome =
+        digitalRead(KEYS_SENSOR) == LOW;
 
-      digitalWrite(
-        WALLET_LED,
-        walletTaken);
-    }
-    else
-    {
-      digitalWrite(PHONE_LED, LOW);
-      digitalWrite(KEYS_LED, LOW);
-      digitalWrite(WALLET_LED, LOW);
-    }
-  }
+    bool walletHome =
+        digitalRead(WALLET_SENSOR) == LOW;
 
-  // =========================
-  // SEND STATUS
-  // =========================
+    digitalWrite(IR_POWER_PIN, LOW);
 
-  if(millis() - lastSend > 500)
-  {
-    DepartureData outgoing;
-
-    outgoing.phoneHome =
-        phoneHome;
-
-    outgoing.keysHome =
-        keysHome;
-
-    outgoing.walletHome =
+    bool allHome =
+        phoneHome &&
+        keysHome &&
         walletHome;
 
-    outgoing.alertMode =
-        false;
+    bool allGone =
+        !phoneHome &&
+        !keysHome &&
+        !walletHome;
 
-    esp_now_send(
-      doorAddress,
-      (uint8_t *)&outgoing,
-      sizeof(outgoing));
+    bool complete =
+        allHome ||
+        allGone;
 
-    lastSend = millis();
-  }
+    bool phoneTaken =
+        !phoneHome;
+
+    bool keysTaken =
+        !keysHome;
+
+    bool walletTaken =
+        !walletHome;
+
+    if(displayActive &&
+       millis() - lastMotionTime >
+       DISPLAY_TIMEOUT)
+    {
+        displayActive = false;
+    }
+
+    // =========================
+    // GREEN / RED
+    // =========================
+
+    if(displayActive)
+    {
+        digitalWrite(
+            GREEN_LED,
+            complete);
+
+        digitalWrite(
+            RED_LED,
+            !complete);
+    }
+    else
+    {
+        digitalWrite(
+            GREEN_LED,
+            LOW);
+
+        digitalWrite(
+            RED_LED,
+            LOW);
+    }
+
+    // =========================
+    // ALERT FLASH MODE
+    // =========================
+
+    if(alertMode)
+    {
+        if(millis() - lastBlink > 300)
+        {
+            blinkState = !blinkState;
+            lastBlink = millis();
+        }
+
+        if(displayActive)
+        {
+            digitalWrite(
+                PHONE_LED,
+                phoneHome ?
+                blinkState :
+                HIGH);
+
+            digitalWrite(
+                KEYS_LED,
+                keysHome ?
+                blinkState :
+                HIGH);
+        }
+    }
+    else
+    {
+        if(displayActive)
+        {
+            digitalWrite(
+                PHONE_LED,
+                phoneTaken);
+
+            digitalWrite(
+                KEYS_LED,
+                keysTaken);
+        }
+        else
+        {
+            digitalWrite(
+                PHONE_LED,
+                LOW);
+
+            digitalWrite(
+                KEYS_LED,
+                LOW);
+        }
+    }
+
+    // =========================
+    // DEBUG
+    // =========================
+
+    static unsigned long lastDebug = 0;
+
+    if(millis() - lastDebug > 1000)
+    {
+        Serial.print("PHONE=");
+        Serial.print(phoneHome);
+
+        Serial.print(" KEYS=");
+        Serial.print(keysHome);
+
+        Serial.print(" WALLET=");
+        Serial.print(walletHome);
+
+        Serial.print(" COMPLETE=");
+        Serial.println(complete);
+
+        lastDebug = millis();
+    }
+
+    // =========================
+    // SEND TO DOOR UNIT
+    // =========================
+
+    if(millis() - lastSend > 500)
+    {
+        DepartureData outgoing;
+
+        outgoing.phoneHome =
+            phoneHome;
+
+        outgoing.keysHome =
+            keysHome;
+
+        outgoing.walletHome =
+            walletHome;
+
+        outgoing.alertMode =
+            false;
+
+        esp_now_send(
+            doorAddress,
+            (uint8_t *)&outgoing,
+            sizeof(outgoing));
+
+        lastSend = millis();
+    }
 }
