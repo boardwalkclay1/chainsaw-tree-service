@@ -10,14 +10,12 @@ name="viewport"
 content="width=device-width, initial-scale=1.0">
 
 <title>
-
 Chainsaw Clay's Tree Service
-
 </title>
 
 <meta
 name="description"
-content="Professional tree service, storm cleanup, tree removal, climbing, woodworking, lumber milling, technology solutions and arborist training.">
+content="Professional Tree Service, Storm Cleanup, Tree Removal, Climbing Academy, Boardwalk Woodwork, Equipment Services, and Technology Solutions.">
 
 <meta
 property="og:title"
@@ -29,7 +27,7 @@ content="Tree Service • Woodworking • Technology • Climbing Academy">
 
 <meta
 property="og:image"
-content="/img/tree-service-logo.png">
+content="https://chainsawclay.com/img/tree-service-logo.png">
 
 <meta
 property="og:type"
@@ -134,9 +132,7 @@ id="main-menu-close">
 </button>
 
 <h2>
-
 Chainsaw Clay
-
 </h2>
 
 <ul>
@@ -150,6 +146,18 @@ Home
 <li>
 <a href="/pages/services.html">
 Services
+</a>
+</li>
+
+<li>
+<a href="/woodworks/index.html">
+Boardwalk Woodwork
+</a>
+</li>
+
+<li>
+<a href="/climbing-class/public/index.html">
+Climbing Academy
 </a>
 </li>
 
@@ -177,24 +185,6 @@ Terms & Conditions
 </a>
 </li>
 
-<li>
-<a href="/climbing-class/public/index.html">
-Climbing Academy
-</a>
-</li>
-
-<li>
-<a href="/staff/index.html">
-Staff Portal
-</a>
-</li>
-
-<li>
-<a href="/sales/index.html">
-Sales Portal
-</a>
-</li>
-
 </ul>
 
 </div>
@@ -212,7 +202,8 @@ id="heroVideo"
 autoplay
 muted
 loop
-playsinline>
+playsinline
+preload="auto">
 
 <source
 src="/video/hero.mp4"
@@ -230,17 +221,17 @@ Chainsaw Clay's Tree Service
 
 <p class="hero-tagline">
 
-Tree Service • Woodworking • Technology • Education
+Tree Service • Equipment • Climbing Academy • Boardwalk Woodwork
 
 </p>
 
 <div class="section-links">
 
 <a
-href="#estimate-section"
+href="#forms-section"
 class="link-btn">
 
-Get A Free Estimate
+Get Started
 
 </a>
 
@@ -256,167 +247,77 @@ View Services
 
 </section>
 
-<section id="estimate-section">
-
-<div class="section-header">
-
-<img
-src="/img/tree-service-logo.png"
-class="section-logo"
-alt="Tree Service">
-
-<div>
+<section id="forms-section">
 
 <h2>
-
-Request A Free Estimate
-
+Requests & Forms
 </h2>
 
-<p>
+<details>
 
-Fast Response • Professional Service
-
-</p>
-
-</div>
-
-</div>
+<summary>
+🌳 Tree Service Estimate
+</summary>
 
 <form id="estimate-form">
-
-<div class="field-row">
-
-<label>
-
-Full Name
-
-</label>
 
 <input
 type="text"
 name="name"
+placeholder="Full Name"
 required>
-
-</div>
-
-<div class="field-row">
-
-<label>
-
-Phone
-
-</label>
 
 <input
 type="tel"
 name="phone"
+placeholder="Phone Number"
 required>
-
-</div>
-
-<div class="field-row">
-
-<label>
-
-Email
-
-</label>
 
 <input
 type="email"
 name="email"
+placeholder="Email"
 required>
-
-</div>
-
-<div class="field-row">
-
-<label>
-
-Address
-
-</label>
 
 <input
 type="text"
 name="address"
+placeholder="Property Address"
 required>
-
-</div>
-
-<div class="field-row">
-
-<label>
-
-Service
-
-</label>
 
 <select
 name="service">
 
 <option>
-
 Tree Removal
-
 </option>
 
 <option>
-
 Tree Pruning
-
 </option>
 
 <option>
-
 Storm Cleanup
-
 </option>
 
 <option>
-
-Dingo Service
-
-</option>
-
-<option>
-
 Grapple Truck Service
-
 </option>
 
 <option>
+Dingo Service
+</option>
 
+<option>
 Wood Milling
-
-</option>
-
-<option>
-
-Custom Woodworking
-
 </option>
 
 </select>
 
-</div>
-
-<div class="field-row">
-
-<label>
-
-Description
-
-</label>
-
 <textarea
 name="description"
-rows="6">
-
-</textarea>
-
-</div>
+rows="6"
+placeholder="Describe your project"></textarea>
 
 <button
 type="submit"
@@ -428,33 +329,187 @@ Request Estimate
 
 </form>
 
+</details>
+
+<details>
+
+<summary>
+🧗 Climbing Academy Information Request
+</summary>
+
+<form id="academy-form">
+
+<input
+type="text"
+placeholder="Full Name">
+
+<input
+type="email"
+placeholder="Email">
+
+<input
+type="tel"
+placeholder="Phone Number">
+
+<select>
+
+<option>
+Beginner Climbing
+</option>
+
+<option>
+Intermediate Training
+</option>
+
+<option>
+Production Climbing
+</option>
+
+<option>
+Rigging Training
+</option>
+
+</select>
+
+<textarea
+rows="6"
+placeholder="Tell us about your experience"></textarea>
+
+<button
+type="submit"
+class="primary-btn">
+
+Request Information
+
+</button>
+
+</form>
+
+</details>
+
+<details>
+
+<summary>
+🪵 Woodworking Commission Request
+</summary>
+
+<form id="woodwork-form">
+
+<input
+type="text"
+placeholder="Full Name">
+
+<input
+type="email"
+placeholder="Email">
+
+<input
+type="tel"
+placeholder="Phone Number">
+
+<select>
+
+<option>
+Dining Table
+</option>
+
+<option>
+Coffee Table
+</option>
+
+<option>
+Bench
+</option>
+
+<option>
+Desk
+</option>
+
+<option>
+Departure Station™
+</option>
+
+<option>
+Custom Project
+</option>
+
+</select>
+
+<textarea
+rows="8"
+placeholder="Describe your project"></textarea>
+
+<button
+type="submit"
+class="primary-btn">
+
+Request Consultation
+
+</button>
+
+</form>
+
+</details>
+
+<details>
+
+<summary>
+⭐ Leave A Review
+</summary>
+
+<form id="review-form">
+
+<input
+type="text"
+placeholder="Name">
+
+<select>
+
+<option>
+★★★★★
+</option>
+
+<option>
+★★★★☆
+</option>
+
+<option>
+★★★☆☆
+</option>
+
+<option>
+★★☆☆☆
+</option>
+
+<option>
+★☆☆☆☆
+</option>
+
+</select>
+
+<textarea
+rows="6"
+placeholder="Tell us about your experience"></textarea>
+
+<button
+type="submit"
+class="primary-btn">
+
+Submit Review
+
+</button>
+
+</form>
+
+</details>
+
 </section>
 
 <section id="tree-service-section">
 
-<div class="section-header">
-
-<img
-src="/img/tree-service-logo.png"
-class="section-logo">
-
-<div>
-
 <h2>
-
 Professional Tree Service
-
 </h2>
-
-<p>
-
-Climbing • Rigging • Removal • Storm Cleanup
-
-</p>
-
-</div>
-
-</div>
 
 <img
 src="/img/done-climb.jpg"
@@ -463,128 +518,93 @@ alt="Tree Service">
 
 <p class="section-body">
 
-Professional climbing, modern rigging, efficient equipment support and safe work practices.
+Tree removal, pruning, storm cleanup, climbing,
+advanced rigging, grapple truck operations,
+dingo services, and professional arborist work.
 
 </p>
-
-</section>
-
-<section id="equipment-section">
-
-<div class="section-header">
-
-<h2>
-
-Equipment Division
-
-</h2>
-
-</div>
-
-<div class="equipment-grid">
-
-<article class="equipment-card">
-
-<img
-src="/img/white-dingo.jpeg"
-class="equipment-photo">
-
-<h3>
-
-Dingo Skid-Steer
-
-</h3>
-
-<p>
-
-Brush removal, grading and material handling.
-
-</p>
-
-</article>
-
-<article class="equipment-card">
-
-<img
-src="/img/grapple-clay.jpg.jpeg"
-class="equipment-photo">
-
-<h3>
-
-Grapple Truck
-
-</h3>
-
-<p>
-
-Large debris removal and storm cleanup.
-
-</p>
-
-</article>
-
-</div>
 
 </section>
 
 <section id="woodworking-section">
 
-<div class="section-header">
-
-<h2>
-
-Woodworking & Lumber
-
-</h2>
-
-</div>
-
 <img
-src="/img/done-climb.jpg"
-class="section-photo">
-
-<p class="section-body">
-
-Trees don't always become firewood. Many become slabs, mantels, furniture and custom projects.
-
-</p>
-
-</section>
-
-<section id="technology-section">
-
-<div class="section-header">
+src="/woodworks/img/woodwork-logo.jpg"
+class="section-logo"
+alt="Boardwalk Woodwork">
 
 <h2>
 
-Technology & Innovation
+Boardwalk Woodwork
 
 </h2>
 
-</div>
-
 <p class="section-body">
 
-Software development, automation tools, educational systems and digital solutions built by Chainsaw Clay.
+Boardwalk Woodwork creates handcrafted furniture,
+heirloom pieces, one-of-one commissions, custom
+projects, and smart woodworking products including
+the Departure Station™.
+
+Every registered piece includes:
+
+• Permanent Serial Number
+
+• Certificate Of Authenticity
+
+• Ownership Record
+
+• Transferable Ownership Title
+
+• QR Verification
+
+• Build Documentation
+
+• Registry Verification
 
 </p>
+
+<div class="section-links">
+
+<a
+href="/woodworks/index.html"
+class="link-btn">
+
+Visit Boardwalk Woodwork
+
+</a>
+
+<a
+href="/woodworks/pages/gallery.html"
+class="link-btn">
+
+Woodworking Gallery
+
+</a>
+
+<a
+href="/woodworks/pages/commissions.html"
+class="link-btn">
+
+Commission A Piece
+
+</a>
+
+</div>
 
 </section>
 
 <section id="academy-section">
-
-<div class="section-header">
 
 <a
 href="/climbing-class/public/index.html">
 
 <img
 src="/img/climb-logo.jpg"
-class="section-logo">
+class="section-logo"
+alt="Chainsaw Clay Climbing Academy">
 
 </a>
-
-<div>
 
 <h2>
 
@@ -592,19 +612,23 @@ Chainsaw Clay Climbing Academy
 
 </h2>
 
-<p>
-
-Throwline • Rope Systems • Climbing • Safety
-
-</p>
-
-</div>
-
-</div>
-
 <img
 src="/img/climbing-photo-red.jpg"
 class="section-photo">
+
+<p class="section-body">
+
+The Chainsaw Clay Climbing Academy provides
+training in arborist climbing, rope systems,
+throwline work, canopy access, production
+climbing, rigging, safety practices,
+equipment usage, and job-site efficiency.
+
+Training is designed for both beginners and
+experienced climbers looking to improve their
+skills and confidence in the tree industry.
+
+</p>
 
 <div class="section-links">
 
@@ -634,7 +658,7 @@ Customer Reviews
 
 ★★★★★
 
-<br>
+<br><br>
 
 Reviews Load Here
 
@@ -649,21 +673,15 @@ Reviews Load Here
 <footer>
 
 <p>
-
 📞 (470) 469-2358
-
 </p>
 
 <p>
-
 ✉️ support@chainsawclay.com
-
 </p>
 
 <p>
-
 © Chainsaw Clay
-
 </p>
 
 </footer>
@@ -719,6 +737,15 @@ Close
 </div>
 
 </div>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const video = document.getElementById("heroVideo");
+  if(video){
+    video.play().catch(() => {});
+  }
+});
+</script>
 
 <script src="/js/index.js"></script>
 
