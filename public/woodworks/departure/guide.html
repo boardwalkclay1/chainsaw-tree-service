@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Departure Station™ | Boardwalk Wood Works</title>
+
+<style>
+
+:root{
+    --wood:#6b4f35;
+    --dark:#1d2430;
+    --green:#2e9e4d;
+    --red:#d83434;
+    --blue:#2979ff;
+    --gold:#d4af7a;
+    --bg:#f5f2eb;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--bg);
+    color:#333;
+    line-height:1.7;
+}
+
+.hero{
+    background:linear-gradient(135deg,#1d2430,#324050);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero img{
+    width:350px;
+    max-width:90%;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:1.2rem;
+    opacity:.95;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:15px;
+    margin-bottom:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:var(--dark);
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-top:20px;
+    margin-bottom:10px;
+}
+
+ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+.status-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.status{
+    color:white;
+    padding:25px;
+    border-radius:12px;
+}
+
+.green{
+    background:var(--green);
+}
+
+.red{
+    background:var(--red);
+}
+
+.blue{
+    background:var(--blue);
+}
+
+.quick-guide{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:20px;
+}
+
+.quick-box{
+    background:#fafafa;
+    border-left:5px solid var(--wood);
+    padding:20px;
+    border-radius:8px;
+}
+
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    margin-top:50px;
+}
+
+footer img{
+    width:300px;
+    max-width:90%;
+    margin-bottom:25px;
+}
+
+.divider{
+    width:120px;
+    height:3px;
+    background:var(--gold);
+    margin:25px auto;
+}
+
+.signature{
+    font-size:1.5rem;
+    font-style:italic;
+    color:var(--gold);
+    margin-top:30px;
+}
+
+.maker{
+    letter-spacing:2px;
+    opacity:.8;
+    font-size:.9rem;
+}
+
+.tagline{
+    margin-top:20px;
+    color:#9bc2ff;
+    font-size:1.1rem;
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+    <img src="/woodworks/img/woodwork-logo.jpg"
+         alt="Boardwalk Wood Works Logo">
+
+    <h1>Departure Station™</h1>
+
+    <p>
+        Never leave home without the essentials.
+        Handcrafted smart furniture that keeps track of
+        your phone, keys, and wallet so you can leave
+        with confidence every day.
+    </p>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Welcome To Departure Station™</h2>
+
+<p>
+Departure Station™ combines handcrafted woodworking and smart technology.
+The station continuously monitors your designated phone, keys, and wallet locations.
+When leaving home, the system immediately verifies that your essentials have been collected.
+</p>
+
+<p>
+The system consists of two components:
+</p>
+
+<ul>
+<li><strong>The Station:</strong> The handcrafted furniture piece.</li>
+<li><strong>The Door Unit:</strong> The companion unit mounted near your exit.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>How The System Works</h2>
+
+<p>
+Each item location contains an invisible sensor.
+The station continually checks whether your phone, keys, and wallet are present.
+Both the station and door unit stay synchronized using wireless communication.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Light Guide</h2>
+
+<div class="status-grid">
+
+<div class="status green">
+<h3>🟢 Green Light</h3>
+
+<p>
+Everything is accounted for.
+</p>
+
+<ul>
+<li>All items are home</li>
+<li>All items have been collected</li>
+</ul>
+
+</div>
+
+<div class="status red">
+<h3>🔴 Red Light</h3>
+
+<p>
+Your set is incomplete.
+</p>
+
+<ul>
+<li>An item is missing</li>
+<li>Not all items are collected</li>
+</ul>
+
+</div>
+
+<div class="status blue">
+<h3>🔵 Blue Lights</h3>
+
+<p>
+Blue indicators show which items have already been collected.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Quick Reference</h2>
+
+<div class="quick-guide">
+
+<div class="quick-box">
+<h3>Home</h3>
+<p>
+Phone ✅<br>
+Keys ✅<br>
+Wallet ✅<br><br>
+
+Green ON
+</p>
+</div>
+
+<div class="quick-box">
+<h3>Partial Collection</h3>
+<p>
+Some items collected.<br>
+Some remain.<br><br>
+
+Red ON
+</p>
+</div>
+
+<div class="quick-box">
+<h3>Ready To Leave</h3>
+<p>
+Phone ✅<br>
+Keys ✅<br>
+Wallet ✅<br><br>
+
+Green ON
+</p>
+</div>
+
+<div class="quick-box">
+<h3>Forgot Something</h3>
+<p>
+Red warning activated.<br>
+Missing item flashes.
+</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Forgotten Item Protection</h2>
+
+<p>
+As you approach the door, the Departure Station™ automatically verifies that all required items have been collected.
+</p>
+
+<p>
+If an item remains behind:
+</p>
+
+<ul>
+<li>The door unit sounds an alert.</li>
+<li>The red warning indicator activates.</li>
+<li>The forgotten item's location flashes on the station.</li>
+<li>The matching blue indicator helps identify the missing item.</li>
+</ul>
+
+<p>
+This allows you to immediately locate what was forgotten before leaving your home.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Wireless Features</h2>
+
+<p>
+The station utilizes wireless communication between the furniture piece and door unit.
+Advanced models may include mobile notifications, battery monitoring, and future smart-home integrations.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Care & Maintenance</h2>
+
+<ul>
+<li>Use a soft cloth to clean all wood surfaces.</li>
+<li>Avoid excessive moisture.</li>
+<li>Do not cover sensor locations.</li>
+<li>Charge batteries as needed if equipped.</li>
+<li>Handle all electronics with care.</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>Thank You</h2>
+
+<p>
+Thank you for supporting handcrafted American woodworking.
+Every Departure Station™ is individually built by Boardwalk Wood Works with attention to craftsmanship, quality, and functionality.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+    <img src="/woodworks/img/woodwork-logo.jpg"
+         alt="Boardwalk Wood Works">
+
+    <h2>Boardwalk Wood Works</h2>
+
+    <div class="divider"></div>
+
+    <p>
+        Handcrafted Furniture • Smart Woodworking • Purpose Built Design
+    </p>
+
+    <div class="tagline">
+        Departure Station™<br>
+        Know Before You Go.
+    </div>
+
+    <div class="signature">
+        Boardwalk Clay
+    </div>
+
+    <div class="maker">
+        FOUNDER & CRAFTSMAN
+    </div>
+
+    <br><br>
+
+    <small>
+        © 2026 Boardwalk Wood Works<br>
+        All Rights Reserved
+    </small>
+
+</footer>
+
+</body>
+</html>
