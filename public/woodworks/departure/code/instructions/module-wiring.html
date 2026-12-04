@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Departure Station™ Wiring & Module Guide
+</title>
+
+<style>
+
+:root{
+    --bg:#0f1117;
+    --card:#171b24;
+    --gold:#d4a354;
+    --text:#f5f5f5;
+    --line:#2a3040;
+}
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:Arial,sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+    border-bottom:2px solid var(--gold);
+}
+
+header img{
+    max-width:350px;
+    width:100%;
+    margin-bottom:20px;
+}
+
+header h1{
+    color:var(--gold);
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+details{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:12px;
+    margin-bottom:15px;
+    overflow:hidden;
+}
+
+summary{
+    padding:20px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:bold;
+    color:var(--gold);
+}
+
+.content{
+    padding:25px;
+    border-top:1px solid var(--line);
+}
+
+pre{
+    background:#11151d;
+    padding:15px;
+    border-radius:10px;
+    overflow:auto;
+}
+
+.note{
+    margin-top:15px;
+    padding:15px;
+    border:1px solid var(--gold);
+    border-radius:10px;
+}
+
+ul{
+    margin-left:25px;
+    margin-top:10px;
+}
+
+li{
+    margin-bottom:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img
+src="/woodworks/img/woodwork-logo.jpg"
+alt="Boardwalk Woodwork">
+
+<h1>
+Departure Station™
+</h1>
+
+<p>
+Sensor & Module Wiring Documentation
+</p>
+
+</header>
+
+<div class="container">
+
+<!-- BUZZER -->
+
+<details>
+
+<summary>
+B - Buzzer Module
+</summary>
+
+<div class="content">
+
+<pre>
+Buzzer +
+   |
+  D3
+
+Buzzer -
+   |
+  GND
+</pre>
+
+<ul>
+<li>No transistor required for a small active buzzer.</li>
+<li>For larger buzzers use a transistor.</li>
+</ul>
+
+</div>
+
+</details>
+
+<!-- ESP8266 -->
+
+<details>
+
+<summary>
+E - ESP8266 NodeMCU
+</summary>
+
+<div class="content">
+
+<pre>
+D0 - IR Power Transistor
+
+D1 - Phone Receiver
+
+D2 - Keys Receiver
+
+D4 - Radar Sensor
+
+D5 - Wallet Receiver
+
+D6 - Green LED
+
+D7 - Red LED
+
+D8 - Phone Blue LED
+</pre>
+
+<div class="note">
+
+Main controller for the table unit.
+
+</div>
+
+</div>
+
+</details>
+
+<!-- GREEN LED -->
+
+<details>
+
+<summary>
+G - Green LED
+</summary>
+
+<div class="content">
+
+<pre>
+D6
+ |
+220Ω
+ |
+LED +
+ |
+LED -
+ |
+GND
+</pre>
+
+<ul>
+
+<li>220Ω resistor required.</li>
+
+<li>No transistor needed.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- IR LED ARRAY -->
+
+<details>
+
+<summary>
+I - IR Emitter Array
+</summary>
+
+<div class="content">
+
+<pre>
+D0
+ |
+1KΩ
+ |
+Base
+
+2N2222
+
+Emitter
+ |
+GND
+
+Collector
+ |
+ +-- IR LED 1
+ |
+ +-- IR LED 2
+ |
+ +-- IR LED 3
+</pre>
+
+<ul>
+
+<li>Transistor required.</li>
+
+<li>One transistor powers all emitters.</li>
+
+<li>Recommended 2N2222.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- IR RECEIVER -->
+
+<details>
+
+<summary>
+I - IR Receiver Modules
+</summary>
+
+<div class="content">
+
+<pre>
+Phone Receiver
+OUT --> D1
+
+Keys Receiver
+OUT --> D2
+
+Wallet Receiver
+OUT --> D5
+
+All VCC --> 3.3V
+
+All GND --> GND
+</pre>
+
+<ul>
+
+<li>No transistor required.</li>
+
+<li>Receiver output goes directly to ESP input.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- KEYS LED -->
+
+<details>
+
+<summary>
+K - Keys Blue LED
+</summary>
+
+<div class="content">
+
+<pre>
+D7
+ |
+220Ω
+ |
+LED +
+ |
+LED -
+ |
+GND
+</pre>
+
+<ul>
+
+<li>220Ω resistor required.</li>
+
+<li>No transistor needed.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- PHONE LED -->
+
+<details>
+
+<summary>
+P - Phone Blue LED
+</summary>
+
+<div class="content">
+
+<pre>
+D8
+ |
+220Ω
+ |
+LED +
+ |
+LED -
+ |
+GND
+</pre>
+
+<ul>
+
+<li>220Ω resistor required.</li>
+
+<li>No transistor needed.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- PIR -->
+
+<details>
+
+<summary>
+P - PIR Motion Sensor (Door Unit)
+</summary>
+
+<div class="content">
+
+<pre>
+VCC --> 5V
+
+GND --> GND
+
+OUT --> D1
+</pre>
+
+<ul>
+
+<li>No transistor needed.</li>
+
+<li>Used by the door unit.</li>
+
+<li>Triggers departure checks.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- RADAR -->
+
+<details>
+
+<summary>
+R - RCWL-0516 Radar Sensor
+</summary>
+
+<div class="content">
+
+<pre>
+VIN --> 5V
+
+GND --> GND
+
+OUT --> D4
+</pre>
+
+<ul>
+
+<li>No transistor required.</li>
+
+<li>Wakes display for 20 seconds.</li>
+
+<li>Table unit only.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- RED LED -->
+
+<details>
+
+<summary>
+R - Red LED
+</summary>
+
+<div class="content">
+
+<pre>
+D7
+ |
+220Ω
+ |
+LED +
+ |
+LED -
+ |
+GND
+</pre>
+
+<ul>
+
+<li>220Ω resistor required.</li>
+
+<li>No transistor needed.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- WALLET -->
+
+<details>
+
+<summary>
+W - Wallet Blue LED
+</summary>
+
+<div class="content">
+
+<pre>
+D6
+ |
+220Ω
+ |
+LED +
+ |
+LED -
+ |
+GND
+</pre>
+
+<ul>
+
+<li>220Ω resistor required.</li>
+
+<li>No transistor needed.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+<!-- SYSTEM -->
+
+<details>
+
+<summary>
+System Logic
+</summary>
+
+<div class="content">
+
+<ul>
+
+<li>Radar detects motion.</li>
+
+<li>Display wakes for 20 seconds.</li>
+
+<li>Phone removed = Phone Blue LED ON.</li>
+
+<li>Keys removed = Keys Blue LED ON.</li>
+
+<li>Wallet removed = Wallet Blue LED ON.</li>
+
+<li>All Home = Green LED ON.</li>
+
+<li>All Taken = Green LED ON.</li>
+
+<li>Incomplete Set = Red LED ON.</li>
+
+<li>PIR detects approach to door.</li>
+
+<li>Door unit checks all items.</li>
+
+<li>If item missing, forgotten item flashes.</li>
+
+<li>Double beep alert sounds.</li>
+
+</ul>
+
+</div>
+
+</details>
+
+</div>
+
+<script>
+
+document.querySelectorAll("details")
+.forEach(detail=>{
+
+detail.addEventListener("toggle",()=>{
+
+if(detail.open){
+
+document.querySelectorAll("details")
+.forEach(other=>{
+
+if(other!==detail){
+
+other.open=false;
+
+}
+
+});
+
+}
+
+});
+
+});
+
+</script>
+
+</body>
+
+</html>
