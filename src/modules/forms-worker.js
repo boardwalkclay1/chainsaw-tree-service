@@ -1,22 +1,20 @@
-/*
-=================================================
-FORMS WORKER MODULE
+/*************************************************
+FORMS WORKER
 src/modules/forms-worker.js
-=================================================
-*/
+*************************************************/
 
 export async function processForm(
     payload,
     env
-) {
+){
 
     validatePayload(
         payload
     );
 
-    switch (
+    switch(
         payload.formType
-    ) {
+    ){
 
         case "estimate":
             return handleEstimate(
@@ -55,6 +53,7 @@ export async function processForm(
             );
 
         default:
+
             throw new Error(
                 "Invalid Form Type"
             );
@@ -63,21 +62,132 @@ export async function processForm(
 
 }
 
-/*
-=================================================
-ESTIMATE
-=================================================
-*/
+/*************************************************
+GETTERS
+*************************************************/
+
+export async function getEstimates(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM estimate_requests
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+export async function getAcademyApplications(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM academy_applications
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+export async function getWoodworkCommissions(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM woodwork_commissions
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+export async function getStaffApplications(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM staff_applications
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+export async function getSalesApplications(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM sales_applications
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+export async function getNewHirePackets(
+    env
+){
+
+    const { results } =
+
+    await env.DB_chainsaw
+    .prepare(`
+        SELECT *
+        FROM new_hire_packets
+        ORDER BY submitted_at DESC
+    `)
+    .all();
+
+    return results || [];
+
+}
+
+/*************************************************
+ESTIMATES
+*************************************************/
 
 async function handleEstimate(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO estimate_requests (
 
@@ -95,13 +205,7 @@ async function handleEstimate(
 
         VALUES (
 
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
+            ?,?,?,?,?,?,?,
             'new',
             CURRENT_TIMESTAMP
 
@@ -111,18 +215,12 @@ async function handleEstimate(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.address,
-
         payload.service,
-
         payload.description
 
     )
@@ -132,11 +230,8 @@ async function handleEstimate(
     await createActivity(
 
         env,
-
         "estimate",
-
-        recordId,
-
+        id,
         `${payload.fullName} submitted estimate request`
 
     );
@@ -147,32 +242,37 @@ async function handleEstimate(
 
         "New Estimate Request",
 
-        payload.fullName
+        `${payload.fullName} submitted an estimate request.`,
+
+        id,
+
+        "estimate",
+
+        "estimate_request"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
+/*************************************************
 ACADEMY
-=================================================
-*/
+*************************************************/
 
 async function handleAcademy(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO academy_applications (
 
@@ -192,15 +292,7 @@ async function handleAcademy(
 
         VALUES (
 
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
+            ?,?,?,?,?,?,?,?,?,
             'new',
             CURRENT_TIMESTAMP
 
@@ -210,39 +302,19 @@ async function handleAcademy(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.city,
-
         payload.state,
-
         payload.experienceLevel,
-
         payload.trainingInterest,
-
         payload.goals
 
     )
 
     .run();
-
-    await createActivity(
-
-        env,
-
-        "academy",
-
-        recordId,
-
-        `${payload.fullName} submitted academy application`
-
-    );
 
     await createNotification(
 
@@ -250,32 +322,37 @@ async function handleAcademy(
 
         "New Academy Application",
 
-        payload.fullName
+        `${payload.fullName} submitted an academy application.`,
+
+        id,
+
+        "academy",
+
+        "academy_application"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
+/*************************************************
 WOODWORK
-=================================================
-*/
+*************************************************/
 
 async function handleWoodwork(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO woodwork_commissions (
 
@@ -293,13 +370,7 @@ async function handleWoodwork(
 
         VALUES (
 
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
-            ?,
+            ?,?,?,?,?,?,?,
             'new',
             CURRENT_TIMESTAMP
 
@@ -309,35 +380,17 @@ async function handleWoodwork(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.projectType,
-
         payload.budget,
-
         payload.projectDescription
 
     )
 
     .run();
-
-    await createActivity(
-
-        env,
-
-        "woodwork",
-
-        recordId,
-
-        `${payload.fullName} submitted commission request`
-
-    );
 
     await createNotification(
 
@@ -345,32 +398,37 @@ async function handleWoodwork(
 
         "New Woodwork Commission",
 
-        payload.fullName
+        `${payload.fullName} submitted a woodworking request.`,
+
+        id,
+
+        "woodwork",
+
+        "woodwork_commission"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
-STAFF APPLICATION
-=================================================
-*/
+/*************************************************
+STAFF APPLICATIONS
+*************************************************/
 
 async function handleStaffApplication(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO staff_applications (
 
@@ -409,38 +467,22 @@ async function handleStaffApplication(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.address,
-
         payload.birthDate,
-
         payload.driversLicense,
-
         payload.cdl,
-
         payload.yearsExperience,
-
         payload.climbingExperience,
-
         payload.riggingExperience,
-
         payload.craneExperience,
-
         payload.chainsawExperience,
-
         payload.desiredPay,
-
         payload.availableStartDate,
-
         payload.workHistory,
-
         payload.whyHire
 
     )
@@ -453,32 +495,37 @@ async function handleStaffApplication(
 
         "New Staff Application",
 
-        payload.fullName
+        `${payload.fullName} submitted a staff application.`,
+
+        id,
+
+        "staff",
+
+        "staff_application"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
-SALES APPLICATION
-=================================================
-*/
+/*************************************************
+SALES APPLICATIONS
+*************************************************/
 
 async function handleSalesApplication(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO sales_applications (
 
@@ -513,32 +560,19 @@ async function handleSalesApplication(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.address,
-
         payload.city,
-
         payload.state,
-
         payload.experienceYears,
-
         payload.industryExperience,
-
         payload.salesHistory,
-
         payload.largestSale,
-
         payload.desiredPay,
-
         payload.availableStartDate,
-
         payload.whyHire
 
     )
@@ -551,32 +585,37 @@ async function handleSalesApplication(
 
         "New Sales Application",
 
-        payload.fullName
+        `${payload.fullName} submitted a sales application.`,
+
+        id,
+
+        "sales",
+
+        "sales_application"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
-NEW HIRE PACKET
-=================================================
-*/
+/*************************************************
+NEW HIRE PACKETS
+*************************************************/
 
 async function handleNewHirePacket(
     payload,
     env
 ){
 
-    const recordId =
+    const id =
     crypto.randomUUID();
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO new_hire_packets (
 
@@ -609,32 +648,19 @@ async function handleNewHirePacket(
 
     .bind(
 
-        recordId,
-
+        id,
         payload.fullName,
-
         payload.email,
-
         payload.phone,
-
         payload.address,
-
         payload.emergencyContact,
-
         payload.emergencyPhone,
-
         payload.hireDate,
-
         payload.paymentMethod,
-
         payload.zelleEmail,
-
         payload.cashApp,
-
         payload.venmo,
-
         payload.shirtSize,
-
         payload.bootSize
 
     )
@@ -645,24 +671,28 @@ async function handleNewHirePacket(
 
         env,
 
-        "New Hire Packet Submitted",
+        "New Hire Packet",
 
-        payload.fullName
+        `${payload.fullName} submitted onboarding information.`,
+
+        id,
+
+        "employee",
+
+        "new_hire_packet"
 
     );
 
     return {
         success:true,
-        id:recordId
+        id
     };
 
 }
 
-/*
-=================================================
+/*************************************************
 ACTIVITY
-=================================================
-*/
+*************************************************/
 
 async function createActivity(
     env,
@@ -671,7 +701,8 @@ async function createActivity(
     message
 ){
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO activities (
 
@@ -684,8 +715,7 @@ async function createActivity(
 
         VALUES (
 
-            ?,
-            ?,
+            ?,?,
             ?,
             CURRENT_TIMESTAMP
 
@@ -703,25 +733,40 @@ async function createActivity(
 
 }
 
-/*
-=================================================
+/*************************************************
 NOTIFICATIONS
-=================================================
-*/
+*************************************************/
 
 async function createNotification(
+
     env,
+
     title,
-    customerName
+
+    message,
+
+    relatedId,
+
+    relatedType,
+
+    notificationType
+
 ){
 
-    await env.DB.prepare(`
+    await env.DB_chainsaw
+    .prepare(`
 
         INSERT INTO notifications (
 
+            id,
+            user_id,
             title,
-            customer_name,
-            status,
+            message,
+            notification_type,
+            related_id,
+            related_type,
+            is_read,
+            action_url,
             created_at
 
         )
@@ -730,7 +775,13 @@ async function createNotification(
 
             ?,
             ?,
-            'unread',
+            ?,
+            ?,
+            ?,
+            ?,
+            ?,
+            0,
+            ?,
             CURRENT_TIMESTAMP
 
         )
@@ -738,19 +789,32 @@ async function createNotification(
     `)
 
     .bind(
+
+        crypto.randomUUID(),
+
+        "admin",
+
         title,
-        customerName
+
+        message,
+
+        notificationType,
+
+        relatedId,
+
+        relatedType,
+
+        `/admin/${relatedType}/${relatedId}`
+
     )
 
     .run();
 
 }
 
-/*
-=================================================
+/*************************************************
 VALIDATION
-=================================================
-*/
+*************************************************/
 
 function validatePayload(
     payload
