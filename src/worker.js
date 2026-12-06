@@ -1,55 +1,119 @@
-import * as calendar
-from "./modules/calendar.js";
-
-import * as notifications
-from "./modules/notifications.js";
-
-import * as employees
-from "./modules/employees.js";
-
-import * as sales
-from "./modules/sales.js";
-
-import * as payroll
-from "./modules/payroll.js";
-
-import * as progress
-from "./modules/progress.js";
-
-import * as certificates
-from "./modules/certificates.js";
-
-import * as equipment
-from "./modules/equipment.js";
+import * as calendar from "./modules/calendar.js";
+import * as notifications from "./modules/notifications.js";
+import * as employees from "./modules/employees.js";
+import * as sales from "./modules/sales.js";
+import * as payroll from "./modules/payroll.js";
+import * as progress from "./modules/progress.js";
+import * as certificates from "./modules/certificates.js";
+import * as equipment from "./modules/equipment.js";
+import * as forms from "./modules/forms-worker.js";
 
 export default {
 
   async fetch(request, env) {
 
-    const url =
-      new URL(request.url);
+    const url = new URL(request.url);
 
     const json = (
       data,
       status = 200
-    ) =>
-      new Response(
-        JSON.stringify(data),
-        {
-          status,
-          headers: {
-            "Content-Type":
-              "application/json"
-          }
+    ) => new Response(
+      JSON.stringify(data),
+      {
+        status,
+        headers: {
+          "Content-Type":
+          "application/json"
         }
-      );
+      }
+    );
 
     try {
 
       /*
-      =====================================================
+      =========================================
+      FORMS
+      =========================================
+      */
+
+      if (
+        url.pathname === "/api/forms" &&
+        request.method === "POST"
+      ) {
+
+        const payload =
+        await request.json();
+
+        return json(
+          await forms.processForm(
+            payload,
+            env
+          )
+        );
+
+      }
+
+      /*
+      =========================================
+      ESTIMATES
+      =========================================
+      */
+
+      if (
+        url.pathname === "/api/estimates" &&
+        request.method === "GET"
+      ) {
+
+        return json(
+          await forms.getEstimates(
+            env
+          )
+        );
+
+      }
+
+      /*
+      =========================================
+      ACADEMY APPLICATIONS
+      =========================================
+      */
+
+      if (
+        url.pathname === "/api/academy" &&
+        request.method === "GET"
+      ) {
+
+        return json(
+          await forms.getAcademyApplications(
+            env
+          )
+        );
+
+      }
+
+      /*
+      =========================================
+      WOODWORK COMMISSIONS
+      =========================================
+      */
+
+      if (
+        url.pathname === "/api/commissions" &&
+        request.method === "GET"
+      ) {
+
+        return json(
+          await forms.getWoodworkCommissions(
+            env
+          )
+        );
+
+      }
+
+      /*
+      =========================================
       EVENTS
-      =====================================================
+      =========================================
       */
 
       if (
@@ -69,7 +133,7 @@ export default {
       ) {
 
         const data =
-          await request.json();
+        await request.json();
 
         return json(
           await calendar.createEvent(
@@ -81,9 +145,9 @@ export default {
       }
 
       /*
-      =====================================================
+      =========================================
       NOTIFICATIONS
-      =====================================================
+      =========================================
       */
 
       if (
@@ -91,24 +155,21 @@ export default {
         request.method === "GET"
       ) {
 
-        const userId =
-          url.searchParams.get(
-            "userId"
-          );
-
         return json(
           await notifications.getNotifications(
             env,
-            userId
+            url.searchParams.get(
+              "userId"
+            )
           )
         );
 
       }
 
       /*
-      =====================================================
-      EMPLOYEE JOBS
-      =====================================================
+      =========================================
+      JOBS
+      =========================================
       */
 
       if (
@@ -116,15 +177,12 @@ export default {
         request.method === "GET"
       ) {
 
-        const userId =
-          url.searchParams.get(
-            "userId"
-          );
-
         return json(
           await employees.getAssignedJobs(
             env,
-            userId
+            url.searchParams.get(
+              "userId"
+            )
           )
         );
 
@@ -135,13 +193,10 @@ export default {
         request.method === "POST"
       ) {
 
-        const data =
-          await request.json();
-
         return json(
           await employees.clockIn(
             env,
-            data
+            await request.json()
           )
         );
 
@@ -153,7 +208,7 @@ export default {
       ) {
 
         const data =
-          await request.json();
+        await request.json();
 
         return json(
           await employees.clockOut(
@@ -165,9 +220,9 @@ export default {
       }
 
       /*
-      =====================================================
-      LEADS
-      =====================================================
+      =========================================
+      SALES LEADS
+      =========================================
       */
 
       if (
@@ -176,9 +231,7 @@ export default {
       ) {
 
         return json(
-          await sales.getLeads(
-            env
-          )
+          await sales.getLeads(env)
         );
 
       }
@@ -188,22 +241,19 @@ export default {
         request.method === "POST"
       ) {
 
-        const data =
-          await request.json();
-
         return json(
           await sales.createLead(
             env,
-            data
+            await request.json()
           )
         );
 
       }
 
       /*
-      =====================================================
+      =========================================
       PAYROLL
-      =====================================================
+      =========================================
       */
 
       if (
@@ -212,17 +262,15 @@ export default {
       ) {
 
         return json(
-          await payroll.getPayroll(
-            env
-          )
+          await payroll.getPayroll(env)
         );
 
       }
 
       /*
-      =====================================================
+      =========================================
       PROGRESS
-      =====================================================
+      =========================================
       */
 
       if (
@@ -230,24 +278,21 @@ export default {
         request.method === "GET"
       ) {
 
-        const userId =
-          url.searchParams.get(
-            "userId"
-          );
-
         return json(
           await progress.getProgress(
             env,
-            userId
+            url.searchParams.get(
+              "userId"
+            )
           )
         );
 
       }
 
       /*
-      =====================================================
+      =========================================
       CERTIFICATES
-      =====================================================
+      =========================================
       */
 
       if (
@@ -255,24 +300,21 @@ export default {
         request.method === "GET"
       ) {
 
-        const userId =
-          url.searchParams.get(
-            "userId"
-          );
-
         return json(
           await certificates.getUserCertificates(
             env,
-            userId
+            url.searchParams.get(
+              "userId"
+            )
           )
         );
 
       }
 
       /*
-      =====================================================
+      =========================================
       EQUIPMENT
-      =====================================================
+      =========================================
       */
 
       if (
@@ -289,9 +331,9 @@ export default {
       }
 
       /*
-      =====================================================
-      GET REVIEWS
-      =====================================================
+      =========================================
+      REVIEWS GET
+      =========================================
       */
 
       if (
@@ -300,20 +342,23 @@ export default {
       ) {
 
         const { results } =
-          await env.DB_chainsaw
-            .prepare(
-              "SELECT * FROM reviews ORDER BY id DESC"
-            )
-            .all();
+
+        await env.DB_chainsaw
+        .prepare(`
+          SELECT *
+          FROM reviews
+          ORDER BY id DESC
+        `)
+        .all();
 
         return json(results);
 
       }
 
       /*
-      =====================================================
-      POST REVIEW
-      =====================================================
+      =========================================
+      REVIEWS POST
+      =========================================
       */
 
       if (
@@ -322,230 +367,50 @@ export default {
       ) {
 
         const form =
-          await request.formData();
+        await request.formData();
 
         const name =
-          form.get("name");
+        form.get("name");
 
         const email =
-          form.get("email");
+        form.get("email");
 
         const stars =
-          parseInt(
-            form.get("stars")
-          );
+        parseInt(
+          form.get("stars")
+        );
 
         const text =
-          form.get("text");
-
-        const photoFile =
-          form.get("photo");
-
-        let photoUrl =
-          null;
-
-        if (
-          photoFile &&
-          typeof photoFile === "object" &&
-          photoFile.name
-        ) {
-
-          const fileName =
-            `review-${Date.now()}-${photoFile.name}`;
-
-          await env.REVIEWS_BUCKET.put(
-            fileName,
-            photoFile.stream()
-          );
-
-          photoUrl =
-            `${env.REVIEWS_PUBLIC_URL}/${fileName}`;
-
-        }
+        form.get("text");
 
         await env.DB_chainsaw
-          .prepare(`
-            INSERT INTO reviews
-            (
-              name,
-              email,
-              stars,
-              text,
-              photo
-            )
-            VALUES
-            (?, ?, ?, ?, ?)
-          `)
-          .bind(
+        .prepare(`
+          INSERT INTO reviews (
             name,
             email,
             stars,
-            text,
-            photoUrl
+            text
           )
-          .run();
+          VALUES (?, ?, ?, ?)
+        `)
+        .bind(
+          name,
+          email,
+          stars,
+          text
+        )
+        .run();
 
         return json({
-          success: true
+          success:true
         });
 
       }
 
       /*
-      =====================================================
-      ESTIMATE FORM
-      =====================================================
-      */
-
-      if (
-        url.pathname === "/api/estimate" &&
-        request.method === "POST"
-      ) {
-
-        const form =
-          await request.formData();
-
-        const name =
-          form.get("name");
-
-        const phone =
-          form.get("phone");
-
-        const email =
-          form.get("email");
-
-        const address =
-          form.get("address");
-
-        const description =
-          form.get("description");
-
-        await env.DB_chainsaw
-          .prepare(`
-            INSERT INTO estimates
-            (
-              name,
-              phone,
-              email,
-              address,
-              description
-            )
-            VALUES
-            (?, ?, ?, ?, ?)
-          `)
-          .bind(
-            name,
-            phone,
-            email,
-            address,
-            description
-          )
-          .run();
-
-        return json({
-          success: true
-        });
-
-      }
-
-      /*
-      =====================================================
-      GET ESTIMATES
-      =====================================================
-      */
-
-      if (
-        url.pathname === "/api/estimates" &&
-        request.method === "GET"
-      ) {
-
-        const { results } =
-          await env.DB_chainsaw
-            .prepare(`
-              SELECT *
-              FROM estimates
-              ORDER BY id DESC
-            `)
-            .all();
-
-        return json(results);
-
-      }
-
-      /*
-      =====================================================
-      ENROLLMENT
-      =====================================================
-      */
-
-      if (
-        url.pathname === "/api/enroll" &&
-        request.method === "POST"
-      ) {
-
-        const data =
-          await request.json();
-
-        await env.DB_chainsaw
-          .prepare(`
-            INSERT INTO enrollments
-            (
-              name,
-              email,
-              phone,
-              course,
-              date,
-              experience,
-              notes
-            )
-            VALUES
-            (?, ?, ?, ?, ?, ?, ?)
-          `)
-          .bind(
-            data.name,
-            data.email,
-            data.phone,
-            data.course,
-            data.date,
-            data.experience,
-            data.notes
-          )
-          .run();
-
-        return json({
-          success: true
-        });
-
-      }
-
-      /*
-      =====================================================
-      GET ENROLLMENTS
-      =====================================================
-      */
-
-      if (
-        url.pathname === "/api/enrollments" &&
-        request.method === "GET"
-      ) {
-
-        const { results } =
-          await env.DB_chainsaw
-            .prepare(`
-              SELECT *
-              FROM enrollments
-              ORDER BY id DESC
-            `)
-            .all();
-
-        return json(results);
-
-      }
-
-      /*
-      =====================================================
+      =========================================
       DASHBOARD
-      =====================================================
+      =========================================
       */
 
       if (
@@ -553,50 +418,70 @@ export default {
       ) {
 
         const estimates =
-          await env.DB_chainsaw
-            .prepare(
-              "SELECT COUNT(*) AS total FROM estimates"
-            )
-            .first();
+        await env.DB_chainsaw
+        .prepare(`
+          SELECT COUNT(*) total
+          FROM estimate_requests
+        `)
+        .first();
 
-        const enrollments =
-          await env.DB_chainsaw
-            .prepare(
-              "SELECT COUNT(*) AS total FROM enrollments"
-            )
-            .first();
+        const academy =
+        await env.DB_chainsaw
+        .prepare(`
+          SELECT COUNT(*) total
+          FROM academy_applications
+        `)
+        .first();
+
+        const commissions =
+        await env.DB_chainsaw
+        .prepare(`
+          SELECT COUNT(*) total
+          FROM woodwork_commissions
+        `)
+        .first();
+
+        const reviews =
+        await env.DB_chainsaw
+        .prepare(`
+          SELECT COUNT(*) total
+          FROM reviews
+        `)
+        .first();
 
         return json({
 
           estimates:
-            estimates?.total || 0,
+          estimates?.total || 0,
 
-          enrollments:
-            enrollments?.total || 0
+          academy:
+          academy?.total || 0,
+
+          commissions:
+          commissions?.total || 0,
+
+          reviews:
+          reviews?.total || 0
 
         });
 
       }
 
-      /*
-      =====================================================
-      NOT FOUND
-      =====================================================
-      */
-
       return json(
         {
-          error: "Not Found"
+          error:"Not Found"
         },
         404
       );
 
-    } catch (error) {
+    }
+
+    catch(error) {
 
       return json(
         {
-          success: false,
-          error: error.message
+          success:false,
+          error:error.message
         },
         500
       );
