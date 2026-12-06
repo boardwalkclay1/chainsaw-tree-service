@@ -1,8 +1,10 @@
 const API = "/api";
 
-// =====================================================
-// HELPERS
-// =====================================================
+/*
+=====================================================
+HELPERS
+=====================================================
+*/
 
 async function getJson(url){
 
@@ -14,7 +16,7 @@ async function getJson(url){
     if(!response.ok){
 
       throw new Error(
-        url
+        response.status
       );
 
     }
@@ -22,6 +24,7 @@ async function getJson(url){
     return await response.json();
 
   }
+
   catch(error){
 
     console.error(error);
@@ -37,21 +40,65 @@ function setText(
   value
 ){
 
-  const el =
+  const element =
   document.getElementById(id);
 
-  if(el){
+  if(element){
 
-    el.textContent =
+    element.textContent =
     value;
 
   }
 
 }
 
-// =====================================================
-// DASHBOARD
-// =====================================================
+function renderCards(
+  containerId,
+  items,
+  renderer
+){
+
+  const container =
+  document.getElementById(
+    containerId
+  );
+
+  if(!container){
+
+    return;
+
+  }
+
+  if(
+    !items ||
+    !items.length
+  ){
+
+    container.innerHTML =
+
+    `
+      <div class="admin-card">
+        No Records Found
+      </div>
+    `;
+
+    return;
+
+  }
+
+  container.innerHTML =
+
+  items
+  .map(renderer)
+  .join("");
+
+}
+
+/*
+=====================================================
+DASHBOARD
+=====================================================
+*/
 
 async function loadDashboard(){
 
@@ -66,130 +113,27 @@ async function loadDashboard(){
   );
 
   setText(
-    "studentCount",
-    stats.enrollments || 0
+    "academyCount",
+    stats.academy || 0
   );
 
   setText(
-    "messageCount",
-    stats.messages || 0
+    "commissionCount",
+    stats.commissions || 0
+  );
+
+  setText(
+    "reviewCount",
+    stats.reviews || 0
   );
 
 }
 
-// =====================================================
-// CLIENTS
-// =====================================================
-
-async function loadClients(){
-
-  const clients =
-  await getJson(
-    `${API}/estimates`
-  );
-
-  const container =
-  document.getElementById(
-    "clientList"
-  );
-
-  if(!container) return;
-
-  container.innerHTML =
-
-  clients.map(client => `
-
-    <div class="admin-card">
-
-      <h3>
-        ${client.name || ""}
-      </h3>
-
-      <p>
-        ${client.phone || ""}
-      </p>
-
-      <p>
-        ${client.email || ""}
-      </p>
-
-      <p>
-        ${client.address || ""}
-      </p>
-
-      <p>
-        ${client.description || ""}
-      </p>
-
-    </div>
-
-  `).join("");
-
-}
-
-// =====================================================
-// STUDENTS
-// =====================================================
-
-async function loadStudents(){
-
-  const students =
-  await getJson(
-    `${API}/enrollments`
-  );
-
-  const container =
-  document.getElementById(
-    "studentList"
-  );
-
-  if(!container) return;
-
-  container.innerHTML =
-
-  students.map(student => `
-
-    <div class="admin-card">
-
-      <h3>
-
-        ${student.name}
-
-      </h3>
-
-      <p>
-
-        ${student.email}
-
-      </p>
-
-      <p>
-
-        ${student.phone}
-
-      </p>
-
-      <p>
-
-        ${student.course}
-
-      </p>
-
-      <p>
-
-        ${student.date}
-
-      </p>
-
-    </div>
-
-  `).join("");
-
-}
-
-// =====================================================
-// ESTIMATES
-// =====================================================
+/*
+=====================================================
+ESTIMATES
+=====================================================
+*/
 
 async function loadEstimates(){
 
@@ -198,264 +142,483 @@ async function loadEstimates(){
     `${API}/estimates`
   );
 
-  const container =
-  document.getElementById(
-    "estimateList"
+  renderCards(
+
+    "estimateList",
+
+    estimates,
+
+    estimate => `
+
+      <div class="admin-card">
+
+        <h3>
+          ${estimate.full_name || ""}
+        </h3>
+
+        <p>
+          ${estimate.phone || ""}
+        </p>
+
+        <p>
+          ${estimate.email || ""}
+        </p>
+
+        <p>
+          ${estimate.address || ""}
+        </p>
+
+        <p>
+          ${estimate.service || ""}
+        </p>
+
+        <p>
+          ${estimate.status || "new"}
+        </p>
+
+      </div>
+
+    `
+
   );
-
-  if(!container) return;
-
-  container.innerHTML =
-
-  estimates.map(item => `
-
-    <div class="admin-card">
-
-      <h3>
-
-        ${item.name}
-
-      </h3>
-
-      <p>
-
-        ${item.phone}
-
-      </p>
-
-      <p>
-
-        ${item.email}
-
-      </p>
-
-      <p>
-
-        ${item.address}
-
-      </p>
-
-    </div>
-
-  `).join("");
 
 }
 
-// =====================================================
-// ENROLLMENTS
-// =====================================================
+/*
+=====================================================
+ACADEMY APPLICATIONS
+=====================================================
+*/
 
-async function loadEnrollments(){
+async function loadAcademyApplications(){
 
-  const enrollments =
+  const applications =
   await getJson(
-    `${API}/enrollments`
+    `${API}/academy`
   );
 
-  const container =
-  document.getElementById(
-    "enrollmentList"
+  renderCards(
+
+    "academyList",
+
+    applications,
+
+    application => `
+
+      <div class="admin-card">
+
+        <h3>
+          ${application.full_name || ""}
+        </h3>
+
+        <p>
+          ${application.phone || ""}
+        </p>
+
+        <p>
+          ${application.email || ""}
+        </p>
+
+        <p>
+          ${application.training_interest || ""}
+        </p>
+
+        <p>
+          ${application.experience_level || ""}
+        </p>
+
+        <p>
+          ${application.status || "new"}
+        </p>
+
+      </div>
+
+    `
+
   );
-
-  if(!container) return;
-
-  container.innerHTML =
-
-  enrollments.map(item => `
-
-    <div class="admin-card">
-
-      <h3>
-
-        ${item.name}
-
-      </h3>
-
-      <p>
-
-        ${item.course}
-
-      </p>
-
-      <p>
-
-        ${item.date}
-
-      </p>
-
-    </div>
-
-  `).join("");
 
 }
 
-// =====================================================
-// MESSAGES
-// =====================================================
+/*
+=====================================================
+WOODWORK COMMISSIONS
+=====================================================
+*/
 
-async function loadMessages(){
+async function loadWoodworkCommissions(){
 
-  const container =
-  document.getElementById(
-    "messageList"
+  const commissions =
+  await getJson(
+    `${API}/commissions`
   );
 
-  if(!container) return;
+  renderCards(
 
-  container.innerHTML =
+    "commissionList",
 
-  `
-  <div class="admin-card">
+    commissions,
 
-    Messaging API
-    Coming Soon
+    commission => `
 
-  </div>
-  `;
+      <div class="admin-card">
+
+        <h3>
+          ${commission.full_name || ""}
+        </h3>
+
+        <p>
+          ${commission.project_type || ""}
+        </p>
+
+        <p>
+          ${commission.budget || ""}
+        </p>
+
+        <p>
+          ${commission.phone || ""}
+        </p>
+
+        <p>
+          ${commission.email || ""}
+        </p>
+
+        <p>
+          ${commission.status || "new"}
+        </p>
+
+      </div>
+
+    `
+
+  );
 
 }
 
-// =====================================================
-// PAYMENTS
-// =====================================================
+/*
+=====================================================
+REVIEWS
+=====================================================
+*/
 
-async function loadPayments(){
+async function loadReviews(){
 
-  const container =
-  document.getElementById(
-    "transactionList"
+  const reviews =
+  await getJson(
+    `${API}/reviews`
   );
 
-  if(!container) return;
+  renderCards(
 
-  container.innerHTML =
+    "reviewList",
 
-  `
-  <div class="admin-card">
+    reviews,
 
-    Payments Module
-    Coming Soon
+    review => `
 
-  </div>
-  `;
+      <div class="admin-card">
+
+        <h3>
+          ${review.name || ""}
+        </h3>
+
+        <p>
+          ${"⭐".repeat(
+            review.stars || 5
+          )}
+        </p>
+
+        <p>
+          ${review.text || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
 
 }
 
-// =====================================================
-// COURSES
-// =====================================================
+/*
+=====================================================
+CLIENTS
+=====================================================
+*/
 
-async function loadCourses(){
+async function loadClients(){
 
-  const container =
-  document.getElementById(
-    "courseList"
+  const clients =
+  await getJson(
+    `${API}/estimates`
   );
 
-  if(!container) return;
+  renderCards(
 
-  container.innerHTML =
+    "clientList",
 
-  `
-  <div class="admin-card">
-    Gear & Safety Fundamentals
-  </div>
+    clients,
 
-  <div class="admin-card">
-    Throwline Mastery
-  </div>
+    client => `
 
-  <div class="admin-card">
-    Knots & Hitches
-  </div>
+      <div class="admin-card">
 
-  <div class="admin-card">
-    Rigging
-  </div>
-  `;
+        <h3>
+          ${client.full_name || ""}
+        </h3>
+
+        <p>
+          ${client.phone || ""}
+        </p>
+
+        <p>
+          ${client.email || ""}
+        </p>
+
+        <p>
+          ${client.address || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
 
 }
 
-// =====================================================
-// CALENDAR
-// =====================================================
+/*
+=====================================================
+EVENTS
+=====================================================
+*/
 
-async function loadCalendar(){
+async function loadEvents(){
 
-  const container =
-  document.getElementById(
-    "calendarContainer"
+  const events =
+  await getJson(
+    `${API}/events`
   );
 
-  if(!container) return;
+  renderCards(
 
-  container.innerHTML =
+    "eventList",
 
-  `
-  <div class="admin-card">
+    events,
 
-    Academy Calendar
+    event => `
 
-    Connect Classes API
-    Next
+      <div class="admin-card">
 
-  </div>
-  `;
+        <h3>
+          ${event.title || ""}
+        </h3>
+
+        <p>
+          ${event.date || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
 
 }
 
-// =====================================================
-// NOTIFICATIONS
-// =====================================================
+/*
+=====================================================
+LEADS
+=====================================================
+*/
+
+async function loadLeads(){
+
+  const leads =
+  await getJson(
+    `${API}/leads`
+  );
+
+  renderCards(
+
+    "leadList",
+
+    leads,
+
+    lead => `
+
+      <div class="admin-card">
+
+        <h3>
+          ${lead.name || ""}
+        </h3>
+
+        <p>
+          ${lead.phone || ""}
+        </p>
+
+        <p>
+          ${lead.email || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
+
+}
+
+/*
+=====================================================
+NOTIFICATIONS
+=====================================================
+*/
 
 async function loadNotifications(){
 
-  const container =
-  document.getElementById(
-    "notificationList"
+  const notices =
+  await getJson(
+    `${API}/notifications`
   );
 
-  if(!container) return;
+  renderCards(
 
-  container.innerHTML =
+    "notificationList",
 
-  `
-  <div class="admin-card">
+    notices,
 
-    Notifications
+    notice => `
 
-  </div>
-  `;
+      <div class="admin-card">
+
+        <h3>
+          ${notice.title || ""}
+        </h3>
+
+        <p>
+          ${notice.customer_name || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
 
 }
 
-// =====================================================
-// AUTO LOAD
-// =====================================================
+/*
+=====================================================
+PAYROLL
+=====================================================
+*/
+
+async function loadPayroll(){
+
+  const payroll =
+  await getJson(
+    `${API}/payroll`
+  );
+
+  renderCards(
+
+    "payrollList",
+
+    payroll,
+
+    item => `
+
+      <div class="admin-card">
+
+        <h3>
+          ${item.employee_name || ""}
+        </h3>
+
+        <p>
+          ${item.amount || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
+
+}
+
+/*
+=====================================================
+EQUIPMENT
+=====================================================
+*/
+
+async function loadEquipment(){
+
+  const inventory =
+  await getJson(
+    `${API}/equipment`
+  );
+
+  renderCards(
+
+    "equipmentList",
+
+    inventory,
+
+    item => `
+
+      <div class="admin-card">
+
+        <h3>
+          ${item.name || ""}
+        </h3>
+
+        <p>
+          ${item.status || ""}
+        </p>
+
+      </div>
+
+    `
+
+  );
+
+}
+
+/*
+=====================================================
+AUTO LOAD
+=====================================================
+*/
 
 document.addEventListener(
+
   "DOMContentLoaded",
+
   () => {
 
     loadDashboard();
 
     loadClients();
 
-    loadStudents();
-
     loadEstimates();
 
-    loadEnrollments();
+    loadAcademyApplications();
 
-    loadMessages();
+    loadWoodworkCommissions();
 
-    loadPayments();
+    loadReviews();
 
-    loadCourses();
+    loadEvents();
 
-    loadCalendar();
+    loadLeads();
 
     loadNotifications();
 
+    loadPayroll();
+
+    loadEquipment();
+
   }
+
 );
