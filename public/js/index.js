@@ -1,554 +1,560 @@
 const API = "/api";
 
-/* ==========================================
-   VIDEO
-========================================== */
+/* ==================================================
+   HERO VIDEO
+================================================== */
 
-function initVideo() {
+function initVideo(){
 
-  const video =
-  document.getElementById("heroVideo");
-
-  const videoHero =
-  document.getElementById("video-hero");
-
-  if (!video || !videoHero) return;
-
-  const playPauseBtn =
-  document.getElementById("playPauseBtn");
-
-  const backBtn =
-  document.getElementById("backBtn");
-
-  const forwardBtn =
-  document.getElementById("forwardBtn");
-
-  const muteBtn =
-  document.getElementById("muteBtn");
-
-  let controlsTimer;
-
-  function updateButtons() {
-
-    if (playPauseBtn) {
-
-      playPauseBtn.textContent =
-      video.paused
-      ? "Play"
-      : "Pause";
-
-    }
-
-    if (muteBtn) {
-
-      muteBtn.textContent =
-      video.muted
-      ? "Sound: Off"
-      : "Sound: On";
-
-    }
-
-  }
-
-  function showControls() {
-
-    videoHero.classList.add(
-      "show-controls"
+    const video =
+    document.getElementById(
+        "heroVideo"
     );
 
-    clearTimeout(
-      controlsTimer
-    );
+    if(
+        !video
+    ) return;
 
-    controlsTimer =
-    setTimeout(() => {
+    video.muted = true;
 
-      videoHero.classList.remove(
-        "show-controls"
-      );
+    const attemptPlay =
+    async () => {
 
-    },2500);
-
-  }
-
-  videoHero.addEventListener(
-    "mousemove",
-    showControls
-  );
-
-  videoHero.addEventListener(
-    "click",
-    showControls
-  );
-
-  if (playPauseBtn) {
-
-    playPauseBtn.addEventListener(
-      "click",
-      async () => {
-
-        try {
-
-          if (video.paused) {
+        try{
 
             await video.play();
 
-          } else {
+        }catch(error){
 
-            video.pause();
-
-          }
-
-          updateButtons();
-
-        } catch(error) {
-
-          console.error(error);
+            console.error(
+                error
+            );
 
         }
 
-      }
-    );
+    };
 
-  }
-
-  if (backBtn) {
-
-    backBtn.addEventListener(
-      "click",
-      () => {
-
-        video.currentTime =
-        Math.max(
-          0,
-          video.currentTime - 5
-        );
-
-      }
-    );
-
-  }
-
-  if (forwardBtn) {
-
-    forwardBtn.addEventListener(
-      "click",
-      () => {
-
-        video.currentTime =
-        Math.min(
-          video.duration || 999999,
-          video.currentTime + 5
-        );
-
-      }
-    );
-
-  }
-
-  if (muteBtn) {
-
-    muteBtn.addEventListener(
-      "click",
-      () => {
-
-        video.muted =
-        !video.muted;
-
-        updateButtons();
-
-      }
-    );
-
-  }
-
-  video.muted = true;
-
-  updateButtons();
+    attemptPlay();
 
 }
 
-/* ==========================================
-   SMOOTH SCROLL
-========================================== */
-
-function initScroll() {
-
-  document
-  .querySelectorAll("[data-scroll]")
-  .forEach(link => {
-
-    link.addEventListener(
-      "click",
-      e => {
-
-        const target =
-        document.querySelector(
-          link.dataset.scroll
-        );
-
-        if (!target) return;
-
-        e.preventDefault();
-
-        target.scrollIntoView({
-          behavior:"smooth"
-        });
-
-      }
-    );
-
-  });
-
-}
-
-/* ==========================================
-   ESTIMATE FORM
-========================================== */
-
-function initEstimateForm() {
-
-  const form =
-  document.getElementById(
-    "estimate-form"
-  );
-
-  const submitBtn =
-  document.getElementById(
-    "estimate-submit"
-  );
-
-  if (!form) return;
-
-  form.addEventListener(
-    "submit",
-    async e => {
-
-      e.preventDefault();
-
-      if (submitBtn) {
-
-        submitBtn.disabled = true;
-
-      }
-
-      try {
-
-        const response =
-        await fetch(
-          `${API}/estimate`,
-          {
-            method:"POST",
-            body:new FormData(form)
-          }
-        );
-
-        const result =
-        await response.text();
-
-        console.log(
-          "Estimate Response:",
-          result
-        );
-
-        if (!response.ok) {
-
-          throw new Error(
-            result ||
-            `HTTP ${response.status}`
-          );
-
-        }
-
-        alert(
-          "Estimate request submitted successfully."
-        );
-
-        form.reset();
-
-      } catch(error) {
-
-        console.error(
-          "Estimate Error:",
-          error
-        );
-
-        alert(
-          `Estimate Error: ${error.message}`
-        );
-
-      } finally {
-
-        if (submitBtn) {
-
-          submitBtn.disabled = false;
-
-        }
-
-      }
-
-    }
-  );
-
-}
-
-/* ==========================================
-   REVIEW FORM
-========================================== */
-
-function initReviewForm() {
-
-  const form =
-  document.getElementById(
-    "review-form"
-  );
-
-  const submitBtn =
-  document.getElementById(
-    "review-submit"
-  );
-
-  if (!form) return;
-
-  form.addEventListener(
-    "submit",
-    async e => {
-
-      e.preventDefault();
-
-      if (submitBtn) {
-
-        submitBtn.disabled = true;
-
-      }
-
-      try {
-
-        const response =
-        await fetch(
-          `${API}/reviews`,
-          {
-            method:"POST",
-            body:new FormData(form)
-          }
-        );
-
-        const result =
-        await response.text();
-
-        console.log(
-          "Review Response:",
-          result
-        );
-
-        if (!response.ok) {
-
-          throw new Error(
-            result ||
-            `HTTP ${response.status}`
-          );
-
-        }
-
-        alert(
-          "Review submitted successfully."
-        );
-
-        form.reset();
-
-      } catch(error) {
-
-        console.error(
-          "Review Error:",
-          error
-        );
-
-        alert(
-          `Review Error: ${error.message}`
-        );
-
-      } finally {
-
-        if (submitBtn) {
-
-          submitBtn.disabled = false;
-
-        }
-
-      }
-
-    }
-  );
-
-}
-
-/* ==========================================
-   CONTACT POPUP
-========================================== */
-
-function initContactPopup() {
-
-  const contactBtn =
-  document.getElementById(
-    "contact-now-btn"
-  );
-
-  const popup =
-  document.getElementById(
-    "contact-popup"
-  );
-
-  const closeBtn =
-  document.getElementById(
-    "close-contact"
-  );
-
-  if (
-    !contactBtn ||
-    !popup ||
-    !closeBtn
-  ) return;
-
-  popup.style.display =
-  "none";
-
-  contactBtn.addEventListener(
-    "click",
-    () => {
-
-      popup.style.display =
-      "flex";
-
-    }
-  );
-
-  closeBtn.addEventListener(
-    "click",
-    () => {
-
-      popup.style.display =
-      "none";
-
-    }
-  );
-
-  popup.addEventListener(
-    "click",
-    e => {
-
-      if (
-        e.target === popup
-      ) {
-
-        popup.style.display =
-        "none";
-
-      }
-
-    }
-  );
-
-}
-
-/* ==========================================
+/* ==================================================
    MENU
-========================================== */
+================================================== */
 
-function initMenu() {
+function initMenu(){
 
-  const logo =
-  document.getElementById(
-    "main-logo"
-  );
+    const trigger =
 
-  const menu =
-  document.getElementById(
-    "main-menu"
-  );
-
-  const closeBtn =
-  document.getElementById(
-    "main-menu-close"
-  );
-
-  if (
-    !logo ||
-    !menu ||
-    !closeBtn
-  ) return;
-
-  logo.addEventListener(
-    "click",
-    () => {
-
-      menu.classList.add(
-        "open"
-      );
-
-    }
-  );
-
-  closeBtn.addEventListener(
-    "click",
-    () => {
-
-      menu.classList.remove(
-        "open"
-      );
-
-    }
-  );
-
-}
-
-/* ==========================================
-   LOAD PRICING
-========================================== */
-
-async function loadPricing() {
-
-  const container =
-  document.getElementById(
-    "climb-pricing-content"
-  );
-
-  if (!container) return;
-
-  try {
-
-    const response =
-    await fetch(
-      "/climbing-class/public/pages/pricing.html"
+    document.getElementById(
+        "menu-trigger"
     );
 
-    if (!response.ok) return;
+    const menu =
 
-    container.innerHTML =
-    await response.text();
+    document.getElementById(
+        "main-menu"
+    );
 
-  } catch(error) {
+    const close =
 
-    console.error(error);
+    document.getElementById(
+        "main-menu-close"
+    );
 
-  }
+    const bgLock =
+
+    document.getElementById(
+        "bg-lock"
+    );
+
+    if(
+        !trigger ||
+        !menu ||
+        !close
+    ){
+        return;
+    }
+
+    trigger
+    .addEventListener(
+
+        "click",
+
+        () => {
+
+            menu.classList.add(
+                "open"
+            );
+
+        }
+
+    );
+
+    close
+    .addEventListener(
+
+        "click",
+
+        () => {
+
+            menu.classList.remove(
+                "open"
+            );
+
+        }
+
+    );
+
+    if(
+        bgLock
+    ){
+
+        bgLock
+        .addEventListener(
+
+            "click",
+
+            () => {
+
+                menu.classList.remove(
+                    "open"
+                );
+
+            }
+
+        );
+
+    }
 
 }
 
-/* ==========================================
-   START
-========================================== */
+/* ==================================================
+   CONTACT POPUP
+================================================== */
+
+function initContactPopup(){
+
+    const button =
+
+    document.getElementById(
+        "contact-now-btn"
+    );
+
+    const popup =
+
+    document.getElementById(
+        "contact-popup"
+    );
+
+    const close =
+
+    document.getElementById(
+        "close-contact"
+    );
+
+    if(
+        !button ||
+        !popup ||
+        !close
+    ){
+        return;
+    }
+
+    button
+    .addEventListener(
+
+        "click",
+
+        () => {
+
+            popup.classList.add(
+                "open"
+            );
+
+        }
+
+    );
+
+    close
+    .addEventListener(
+
+        "click",
+
+        () => {
+
+            popup.classList.remove(
+                "open"
+            );
+
+        }
+
+    );
+
+    popup
+    .addEventListener(
+
+        "click",
+
+        event => {
+
+            if(
+                event.target === popup
+            ){
+
+                popup.classList.remove(
+                    "open"
+                );
+
+            }
+
+        }
+
+    );
+
+}
+
+/* ==================================================
+   SMOOTH SCROLLING
+================================================== */
+
+function initSmoothScroll(){
+
+    document
+    .querySelectorAll(
+        '[href^="#"]'
+    )
+    .forEach(
+
+        link => {
+
+            link
+            .addEventListener(
+
+                "click",
+
+                event => {
+
+                    const targetId =
+
+                    link.getAttribute(
+                        "href"
+                    );
+
+                    if(
+                        !targetId ||
+                        targetId === "#"
+                    ){
+                        return;
+                    }
+
+                    const target =
+
+                    document.querySelector(
+                        targetId
+                    );
+
+                    if(
+                        !target
+                    ){
+                        return;
+                    }
+
+                    event.preventDefault();
+
+                    target.scrollIntoView({
+
+                        behavior:"smooth",
+                        block:"start"
+
+                    });
+
+                }
+
+            );
+
+        }
+
+    );
+
+}
+
+/* ==================================================
+   ESTIMATE FORM
+================================================== */
+
+function initEstimateForm(){
+
+    const form =
+
+    document.getElementById(
+        "estimate-form"
+    );
+
+    if(
+        !form
+    ){
+        return;
+    }
+
+    form
+    .addEventListener(
+
+        "submit",
+
+        async event => {
+
+            event.preventDefault();
+
+            try{
+
+                const data =
+
+                Object.fromEntries(
+
+                    new FormData(
+                        form
+                    )
+
+                );
+
+                data.formType =
+                "estimate";
+
+                const response =
+
+                await fetch(
+
+                    `${API}/forms`,
+
+                    {
+
+                        method:"POST",
+
+                        headers:{
+
+                            "Content-Type":
+                            "application/json"
+
+                        },
+
+                        body:
+
+                        JSON.stringify(
+                            data
+                        )
+
+                    }
+
+                );
+
+                const result =
+
+                await response.json();
+
+                if(
+                    !response.ok
+                ){
+
+                    throw new Error(
+
+                        result.error ||
+
+                        "Submission failed"
+
+                    );
+
+                }
+
+                alert(
+                    "Estimate request submitted."
+                );
+
+                form.reset();
+
+            }catch(error){
+
+                console.error(
+                    error
+                );
+
+                alert(
+                    error.message
+                );
+
+            }
+
+        }
+
+    );
+
+}
+
+/* ==================================================
+   REVIEWS
+================================================== */
+
+async function loadReviews(){
+
+    const container =
+
+    document.getElementById(
+        "reviews-list"
+    );
+
+    if(
+        !container
+    ){
+        return;
+    }
+
+    try{
+
+        const response =
+
+        await fetch(
+            `${API}/reviews`
+        );
+
+        if(
+            !response.ok
+        ){
+            return;
+        }
+
+        const reviews =
+        await response.json();
+
+        if(
+            !Array.isArray(
+                reviews
+            )
+        ){
+            return;
+        }
+
+        container.innerHTML =
+
+        reviews.map(
+
+            review => `
+
+                <div class="review-card">
+
+                    <h3>
+                        ${review.name || "Customer"}
+                    </h3>
+
+                    <p>
+                        ${review.stars || "★★★★★"}
+                    </p>
+
+                    <p>
+                        ${review.text || ""}
+                    </p>
+
+                </div>
+
+            `
+
+        ).join("");
+
+    }catch(error){
+
+        console.error(
+            error
+        );
+
+    }
+
+}
+
+/* ==================================================
+   INTERSECTION ANIMATION
+================================================== */
+
+function initRevealAnimations(){
+
+    const items =
+
+    document.querySelectorAll(
+
+        "section"
+
+    );
+
+    const observer =
+
+    new IntersectionObserver(
+
+        entries => {
+
+            entries.forEach(
+
+                entry => {
+
+                    if(
+                        entry.isIntersecting
+                    ){
+
+                        entry.target.classList.add(
+                            "visible"
+                        );
+
+                    }
+
+                }
+
+            );
+
+        },
+
+        {
+
+            threshold:0.15
+
+        }
+
+    );
+
+    items.forEach(
+
+        item => {
+
+            observer.observe(
+                item
+            );
+
+        }
+
+    );
+
+}
+
+/* ==================================================
+   STARTUP
+================================================== */
 
 document.addEventListener(
-  "DOMContentLoaded",
-  () => {
 
-    initVideo();
-    initScroll();
-    initEstimateForm();
-    initReviewForm();
-    initContactPopup();
-    initMenu();
-    loadPricing();
+    "DOMContentLoaded",
 
-  }
+    () => {
+
+        initVideo();
+
+        initMenu();
+
+        initContactPopup();
+
+        initSmoothScroll();
+
+        initEstimateForm();
+
+        loadReviews();
+
+        initRevealAnimations();
+
+    }
+
 );
