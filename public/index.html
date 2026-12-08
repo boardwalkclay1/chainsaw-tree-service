@@ -32,32 +32,36 @@ href="/css/index.css">
 
 <header id="top-bar">
 
-    <button
-    id="menu-trigger"
-    type="button">
+    <div id="top-left">
 
-        <img
-        src="/img/tree-service-logo.png"
-        id="main-logo"
-        alt="Chainsaw Clay">
+        <button
+        id="menu-trigger"
+        type="button">
 
-    </button>
+            <img
+            src="/img/tree-service-logo.png"
+            id="main-logo"
+            alt="Chainsaw Clay Tree Service">
 
-    <div id="top-contact-stack">
+        </button>
 
-        <a
-        href="tel:+14704692358">
+        <div id="top-contact-stack">
 
-            📞 (470) 469-2358
+            <a
+            href="tel:+14704692358">
 
-        </a>
+                📞 (470) 469-2358
 
-        <a
-        href="mailto:support@chainsawclay.com">
+            </a>
 
-            ✉️ support@chainsawclay.com
+            <a
+            href="mailto:support@chainsawclay.com">
 
-        </a>
+                ✉️ support@chainsawclay.com
+
+            </a>
+
+        </div>
 
     </div>
 
@@ -67,7 +71,7 @@ href="/css/index.css">
         <img
         src="/img/climb-logo.jpg"
         id="climb-logo-top"
-        alt="Climbing Academy">
+        alt="Chainsaw Clay Climbing Academy">
 
     </a>
 
@@ -78,7 +82,8 @@ href="/css/index.css">
     <div id="main-menu-inner">
 
         <button
-        id="main-menu-close">
+        id="main-menu-close"
+        type="button">
 
             ✕
 
@@ -99,6 +104,12 @@ href="/css/index.css">
             </li>
 
             <li>
+                <a href="/pages/gallery.html">
+                    Gallery
+                </a>
+            </li>
+
+            <li>
                 <a href="/woodworks/index.html">
                     Boardwalk Woodwork
                 </a>
@@ -107,12 +118,6 @@ href="/css/index.css">
             <li>
                 <a href="/climbing-class/public/index.html">
                     Climbing Academy
-                </a>
-            </li>
-
-            <li>
-                <a href="/pages/gallery.html">
-                    Gallery
                 </a>
             </li>
 
@@ -167,13 +172,25 @@ href="/css/index.css">
 
         </p>
 
-        <a
-        href="#estimate-section"
-        class="link-btn">
+        <div class="hero-buttons">
 
-            Get A Free Estimate
+            <a
+            href="#estimate-section"
+            class="link-btn">
 
-        </a>
+                Get A Free Estimate
+
+            </a>
+
+            <a
+            href="/pages/services.html"
+            class="link-btn">
+
+                View Services
+
+            </a>
+
+        </div>
 
     </div>
 
@@ -181,24 +198,15 @@ href="/css/index.css">
 
 <section id="estimate-section">
 
-    <h2>
+    <details>
 
-        Request An Estimate
+        <summary>
 
-    </h2>
+            🌳 Request A Free Estimate
 
-    <button
-    id="estimate-toggle"
-    class="primary-btn">
+        </summary>
 
-        Open Estimate Form
-
-    </button>
-
-    <div id="estimate-container">
-
-        <form
-        id="estimate-form">
+        <form id="estimate-form">
 
             <input
             type="text"
@@ -209,7 +217,7 @@ href="/css/index.css">
             <input
             type="email"
             name="email"
-            placeholder="Email"
+            placeholder="Email Address"
             required>
 
             <input
@@ -221,8 +229,7 @@ href="/css/index.css">
             <input
             type="text"
             name="address"
-            placeholder="Project Address"
-            required>
+            placeholder="Job Address">
 
             <select
             name="service">
@@ -236,11 +243,15 @@ href="/css/index.css">
                 </option>
 
                 <option>
-                    Grapple Truck
+                    Grapple Truck Service
                 </option>
 
                 <option>
                     Dingo Service
+                </option>
+
+                <option>
+                    Tree Pruning
                 </option>
 
             </select>
@@ -248,7 +259,7 @@ href="/css/index.css">
             <textarea
             name="description"
             rows="6"
-            placeholder="Describe the work needed"></textarea>
+            placeholder="Describe your project"></textarea>
 
             <button
             type="submit"
@@ -260,106 +271,116 @@ href="/css/index.css">
 
         </form>
 
-    </div>
+    </details>
 
 </section>
 
-<section id="equipment-section">
+<section id="tree-service-section">
 
     <h2>
 
-        Equipment Services
+        Professional Tree Service
 
     </h2>
 
-    <div class="two-card-grid">
+    <img
+    src="/img/done-climb.jpg"
+    class="section-photo"
+    alt="Tree Service">
 
-        <div class="service-card">
+    <p class="section-body">
 
-            <img
-            src="/img/grapple-truck.jpg"
-            class="service-photo"
-            alt="Grapple Truck">
+        Professional tree removal,
+        storm cleanup,
+        pruning,
+        climbing,
+        rigging,
+        hazardous removals,
+        lot cleanup,
+        and arborist services.
 
-            <h3>
-
-                Grapple Truck Service
-
-            </h3>
-
-            <p>
-
-                Log hauling, debris hauling,
-                storm cleanup, tree removal
-                support and lot cleanup.
-
-            </p>
-
-        </div>
-
-        <div class="service-card">
-
-            <img
-            src="/img/dingo.jpg"
-            class="service-photo"
-            alt="Dingo">
-
-            <h3>
-
-                Dingo Service
-
-            </h3>
-
-            <p>
-
-                Material moving,
-                grading,
-                cleanup,
-                access work and
-                heavy lifting jobs.
-
-            </p>
-
-        </div>
-
-    </div>
+    </p>
 
 </section>
 
-<section id="businesses">
+<section id="grapple-section">
 
     <h2>
 
-        Explore More
+        Grapple Truck Service
 
     </h2>
 
+    <img
+    src="/img/grapple-truck.jpg"
+    class="section-photo"
+    alt="Grapple Truck">
+
+    <p class="section-body">
+
+        Fast hauling of logs,
+        brush,
+        storm debris,
+        and large cleanup projects.
+
+    </p>
+
+</section>
+
+<section id="dingo-section">
+
+    <h2>
+
+        Dingo Service
+
+    </h2>
+
+    <img
+    src="/img/dingo.jpg"
+    class="section-photo"
+    alt="Dingo Service">
+
+    <p class="section-body">
+
+        Material moving,
+        grading,
+        cleanup,
+        tight access work,
+        and labor-saving support for jobsites.
+
+    </p>
+
+</section>
+
+<section id="explore-section">
+
     <div class="two-card-grid">
 
-        <div class="expand-card">
+        <details class="business-card">
+
+            <summary>
+
+                🧗 Chainsaw Clay Climbing Academy
+
+            </summary>
 
             <img
             src="/img/climbing-photo-red.jpg"
-            class="service-photo"
+            class="section-photo"
             alt="Climbing Academy">
 
-            <button
-            class="expand-btn">
+            <p class="section-body">
 
-                Chainsaw Clay Climbing Academy
+                Arborist climbing,
+                rope systems,
+                throwline work,
+                canopy access,
+                rigging,
+                and production climbing.
 
-            </button>
+            </p>
 
-            <div class="expand-content">
-
-                <p>
-
-                    Arborist climbing,
-                    rope systems,
-                    production climbing,
-                    rigging and safety training.
-
-                </p>
+            <div class="section-links">
 
                 <a
                 href="/climbing-class/public/index.html"
@@ -371,44 +392,58 @@ href="/css/index.css">
 
             </div>
 
-        </div>
+        </details>
 
-        <div class="expand-card">
+        <details class="business-card">
+
+            <summary>
+
+                🪵 Boardwalk Woodwork
+
+            </summary>
 
             <img
             src="/woodworks/img/woodwork-logo.jpg"
-            class="service-photo"
+            class="section-photo"
             alt="Boardwalk Woodwork">
 
-            <button
-            class="expand-btn">
+            <p class="section-body">
 
-                Boardwalk Woodwork
+                Custom furniture,
+                heirloom pieces,
+                commissions,
+                live edge projects,
+                and smart woodworking products.
 
-            </button>
+            </p>
 
-            <div class="expand-content">
-
-                <p>
-
-                    Furniture,
-                    custom builds,
-                    heirloom woodworking,
-                    commissions and smart products.
-
-                </p>
+            <div class="section-links">
 
                 <a
                 href="/woodworks/index.html"
                 class="link-btn">
 
-                    Visit Woodwork
+                    Visit Boardwalk Woodwork
 
                 </a>
 
             </div>
 
-        </div>
+        </details>
+
+    </div>
+
+</section>
+
+<section id="reviews">
+
+    <h2>
+
+        Customer Reviews
+
+    </h2>
+
+    <div id="reviews-list">
 
     </div>
 
@@ -438,17 +473,31 @@ href="/css/index.css">
 
     <div class="footer-links">
 
-        <a href="/pages/privacy.html">
+        <a
+        href="/pages/privacy.html">
+
             Privacy Policy
+
         </a>
 
-        <a href="/pages/terms.html">
+        <a
+        href="/pages/terms.html">
+
             Terms & Conditions
+
         </a>
 
     </div>
 
 </footer>
+
+<button
+id="contact-now-btn"
+type="button">
+
+    Contact Clay
+
+</button>
 
 <div id="contact-popup">
 
@@ -480,6 +529,14 @@ href="/css/index.css">
             ✉️ Email
 
         </a>
+
+        <button
+        id="close-contact"
+        type="button">
+
+            Close
+
+        </button>
 
     </div>
 
