@@ -15,7 +15,7 @@ Chainsaw Clay's Tree Service
 
 <meta
 name="description"
-content="Tree Removal, Storm Cleanup, Climbing Academy, Boardwalk Woodwork, Equipment Services, and Technology Solutions.">
+content="Tree Removal, Storm Cleanup, Grapple Truck Service, Dingo Service, Climbing Academy, and Boardwalk Woodwork.">
 
 <link
 rel="icon"
@@ -30,58 +30,46 @@ href="/css/index.css">
 
 <body>
 
-<div id="bg-lock"></div>
-
 <header id="top-bar">
 
-    <div id="top-left">
+    <button
+    id="menu-trigger"
+    type="button">
 
-        <button
-        id="menu-trigger"
-        type="button">
+        <img
+        src="/img/tree-service-logo.png"
+        id="main-logo"
+        alt="Chainsaw Clay">
 
-            <img
-            src="/img/tree-service-logo.png"
-            id="main-logo"
-            alt="Chainsaw Clay Tree Service">
+    </button>
 
-        </button>
-
-        <div id="top-contact-stack">
-
-            <a
-            href="tel:+14704692358"
-            class="stack-item">
-
-                📞 (470) 469-2358
-
-            </a>
-
-            <a
-            href="mailto:support@chainsawclay.com"
-            class="stack-item">
-
-                ✉️ support@chainsawclay.com
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div id="top-right">
+    <div id="top-contact-stack">
 
         <a
-        href="/climbing-class/public/index.html">
+        href="tel:+14704692358">
 
-            <img
-            src="/img/climb-logo.jpg"
-            id="climb-logo-top"
-            alt="Chainsaw Clay Climbing Academy">
+            📞 (470) 469-2358
+
+        </a>
+
+        <a
+        href="mailto:support@chainsawclay.com">
+
+            ✉️ support@chainsawclay.com
 
         </a>
 
     </div>
+
+    <a
+    href="/climbing-class/public/index.html">
+
+        <img
+        src="/img/climb-logo.jpg"
+        id="climb-logo-top"
+        alt="Climbing Academy">
+
+    </a>
 
 </header>
 
@@ -90,18 +78,11 @@ href="/css/index.css">
     <div id="main-menu-inner">
 
         <button
-        id="main-menu-close"
-        type="button">
+        id="main-menu-close">
 
             ✕
 
         </button>
-
-        <h2>
-
-            Chainsaw Clay
-
-        </h2>
 
         <ul>
 
@@ -130,6 +111,12 @@ href="/css/index.css">
             </li>
 
             <li>
+                <a href="/pages/gallery.html">
+                    Gallery
+                </a>
+            </li>
+
+            <li>
                 <a href="/staff/index.html">
                     Staff Login
                 </a>
@@ -138,30 +125,6 @@ href="/css/index.css">
             <li>
                 <a href="/sales/index.html">
                     Sales Login
-                </a>
-            </li>
-
-            <li>
-                <a href="/pages/gallery.html">
-                    Gallery
-                </a>
-            </li>
-
-            <li>
-                <a href="/pages/faq.html">
-                    FAQ
-                </a>
-            </li>
-
-            <li>
-                <a href="/pages/privacy.html">
-                    Privacy Policy
-                </a>
-            </li>
-
-            <li>
-                <a href="/pages/terms.html">
-                    Terms & Conditions
                 </a>
             </li>
 
@@ -200,27 +163,162 @@ href="/css/index.css">
 
         <p>
 
-            Tree Service • Equipment • Climbing Academy • Boardwalk Woodwork
+            Tree Removal • Storm Cleanup • Grapple Truck • Dingo Service
 
         </p>
 
-        <div class="hero-buttons">
+        <a
+        href="#estimate-section"
+        class="link-btn">
 
-            <a
-            href="#forms-section"
-            class="link-btn">
+            Get A Free Estimate
 
-                Get Started
+        </a>
 
-            </a>
+    </div>
 
-            <a
-            href="/pages/services.html"
-            class="link-btn">
+</section>
 
-                View Services
+<section id="estimate-section">
 
-            </a>
+    <h2>
+
+        Request An Estimate
+
+    </h2>
+
+    <button
+    id="estimate-toggle"
+    class="primary-btn">
+
+        Open Estimate Form
+
+    </button>
+
+    <div id="estimate-container">
+
+        <form
+        id="estimate-form">
+
+            <input
+            type="text"
+            name="fullName"
+            placeholder="Full Name"
+            required>
+
+            <input
+            type="email"
+            name="email"
+            placeholder="Email"
+            required>
+
+            <input
+            type="tel"
+            name="phone"
+            placeholder="Phone Number"
+            required>
+
+            <input
+            type="text"
+            name="address"
+            placeholder="Project Address"
+            required>
+
+            <select
+            name="service">
+
+                <option>
+                    Tree Removal
+                </option>
+
+                <option>
+                    Storm Cleanup
+                </option>
+
+                <option>
+                    Grapple Truck
+                </option>
+
+                <option>
+                    Dingo Service
+                </option>
+
+            </select>
+
+            <textarea
+            name="description"
+            rows="6"
+            placeholder="Describe the work needed"></textarea>
+
+            <button
+            type="submit"
+            class="primary-btn">
+
+                Submit Estimate
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<section id="equipment-section">
+
+    <h2>
+
+        Equipment Services
+
+    </h2>
+
+    <div class="two-card-grid">
+
+        <div class="service-card">
+
+            <img
+            src="/img/grapple-truck.jpg"
+            class="service-photo"
+            alt="Grapple Truck">
+
+            <h3>
+
+                Grapple Truck Service
+
+            </h3>
+
+            <p>
+
+                Log hauling, debris hauling,
+                storm cleanup, tree removal
+                support and lot cleanup.
+
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img
+            src="/img/dingo.jpg"
+            class="service-photo"
+            alt="Dingo">
+
+            <h3>
+
+                Dingo Service
+
+            </h3>
+
+            <p>
+
+                Material moving,
+                grading,
+                cleanup,
+                access work and
+                heavy lifting jobs.
+
+            </p>
 
         </div>
 
@@ -228,186 +326,89 @@ href="/css/index.css">
 
 </section>
 
-<section id="forms-section">
+<section id="businesses">
 
     <h2>
 
-        Requests & Forms
+        Explore More
 
     </h2>
 
-    <div class="forms-grid">
+    <div class="two-card-grid">
 
-        <a
-        href="/pages/estimate.html"
-        class="form-card">
+        <div class="expand-card">
 
-            🌳 Tree Service Estimate
+            <img
+            src="/img/climbing-photo-red.jpg"
+            class="service-photo"
+            alt="Climbing Academy">
 
-        </a>
+            <button
+            class="expand-btn">
 
-        <a
-        href="/pages/academy.html"
-        class="form-card">
+                Chainsaw Clay Climbing Academy
 
-            🧗 Climbing Academy Request
+            </button>
 
-        </a>
+            <div class="expand-content">
 
-        <a
-        href="/pages/woodwork.html"
-        class="form-card">
+                <p>
 
-            🪵 Woodwork Commission
+                    Arborist climbing,
+                    rope systems,
+                    production climbing,
+                    rigging and safety training.
 
-        </a>
+                </p>
 
-        <a
-        href="/pages/review.html"
-        class="form-card">
+                <a
+                href="/climbing-class/public/index.html"
+                class="link-btn">
 
-            ⭐ Leave A Review
+                    Visit Academy
 
-        </a>
+                </a>
 
-    </div>
+            </div>
 
-</section>
+        </div>
 
-<section id="tree-service-section">
+        <div class="expand-card">
 
-    <img
-    src="/img/done-climb.jpg"
-    class="section-photo"
-    alt="Tree Service">
+            <img
+            src="/woodworks/img/woodwork-logo.jpg"
+            class="service-photo"
+            alt="Boardwalk Woodwork">
 
-    <div class="section-content">
+            <button
+            class="expand-btn">
 
-        <h2>
+                Boardwalk Woodwork
 
-            Professional Tree Service
+            </button>
 
-        </h2>
+            <div class="expand-content">
 
-        <p>
+                <p>
 
-            Tree removals, pruning, storm cleanup,
-            crane work, grapple truck hauling,
-            dingo work, climbing, rigging,
-            hazard removals and arborist services.
+                    Furniture,
+                    custom builds,
+                    heirloom woodworking,
+                    commissions and smart products.
 
-        </p>
+                </p>
 
-        <a
-        href="/pages/services.html"
-        class="link-btn">
+                <a
+                href="/woodworks/index.html"
+                class="link-btn">
 
-            View Services
+                    Visit Woodwork
 
-        </a>
+                </a>
 
-    </div>
+            </div>
 
-</section>
-
-<section id="woodworking-section">
-
-    <img
-    src="/woodworks/img/woodwork-logo.jpg"
-    class="section-logo"
-    alt="Boardwalk Woodwork">
-
-    <h2>
-
-        Boardwalk Woodwork
-
-    </h2>
-
-    <p>
-
-        Handcrafted furniture, heirloom pieces,
-        one-of-a-kind commissions and smart
-        woodworking products including the
-        Departure Station™.
-
-    </p>
-
-    <div class="section-links">
-
-        <a
-        href="/woodworks/index.html"
-        class="link-btn">
-
-            Woodwork Home
-
-        </a>
-
-        <a
-        href="/woodworks/pages/gallery.html"
-        class="link-btn">
-
-            Gallery
-
-        </a>
-
-        <a
-        href="/woodworks/pages/commissions.html"
-        class="link-btn">
-
-            Commissions
-
-        </a>
-
-    </div>
-
-</section>
-
-<section id="academy-section">
-
-    <img
-    src="/img/climb-logo.jpg"
-    class="section-logo"
-    alt="Climbing Academy">
-
-    <h2>
-
-        Chainsaw Clay Climbing Academy
-
-    </h2>
-
-    <img
-    src="/img/climbing-photo-red.jpg"
-    class="section-photo"
-    alt="Academy">
-
-    <p>
-
-        Learn climbing systems, rope access,
-        canopy movement, rigging, throwline work,
-        production climbing and professional
-        tree industry techniques.
-
-    </p>
-
-    <a
-    href="/climbing-class/public/index.html"
-    class="link-btn">
-
-        Visit Academy
-
-    </a>
-
-</section>
-
-<section id="reviews">
-
-    <h2>
-
-        Customer Reviews
-
-    </h2>
-
-    <div id="reviews-list">
+        </div>
 
     </div>
 
@@ -431,18 +432,23 @@ href="/css/index.css">
 
     <p>
 
-        © Chainsaw Clay
+        © Chainsaw Clay's Tree Service
 
     </p>
 
+    <div class="footer-links">
+
+        <a href="/pages/privacy.html">
+            Privacy Policy
+        </a>
+
+        <a href="/pages/terms.html">
+            Terms & Conditions
+        </a>
+
+    </div>
+
 </footer>
-
-<button
-id="contact-now-btn">
-
-    Contact Now
-
-</button>
 
 <div id="contact-popup">
 
@@ -455,42 +461,31 @@ id="contact-now-btn">
         </h3>
 
         <a
-        href="tel:+14704692358"
-        class="contact-link">
+        href="tel:+14704692358">
 
             📞 Call
 
         </a>
 
         <a
-        href="sms:+14704692358"
-        class="contact-link">
+        href="sms:+14704692358">
 
             💬 Text
 
         </a>
 
         <a
-        href="mailto:support@chainsawclay.com"
-        class="contact-link">
+        href="mailto:support@chainsawclay.com">
 
             ✉️ Email
 
         </a>
 
-        <button
-        id="close-contact">
-
-            Close
-
-        </button>
-
     </div>
 
 </div>
 
-<script
-src="/js/index.js"></script>
+<script src="/js/index.js"></script>
 
 </body>
 
