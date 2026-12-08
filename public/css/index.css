@@ -1,28 +1,16 @@
-/* ==================================================
+/* ==========================================
    CHAINSAW CLAY
-   INDEX.CSS
-================================================== */
+   SIMPLE INDEX.CSS
+========================================== */
 
 :root{
 
     --green:#00c853;
-    --green-glow:#00ff6a;
-
     --orange:#ff7b00;
-    --orange-glow:#ffb347;
-
-    --black:#000000;
-    --dark:#0f0f0f;
-
-    --card:rgba(10,10,10,.88);
-
-    --radius:24px;
+    --black:#000;
+    --card:#111;
 
 }
-
-/* ==================================================
-   RESET
-================================================== */
 
 *{
 
@@ -46,64 +34,49 @@ body{
 
     font-family:
 
-    "Anton",
+    Arial,
     sans-serif;
 
     overflow-x:hidden;
 
-    min-height:100vh;
-
 }
 
-/* ==================================================
-   BACKGROUND
-================================================== */
-
-#bg-lock{
-
-    position:fixed;
-
-    inset:0;
-
-    z-index:-10;
-
-    background-image:
-
-    url("/img/tree-service-logo.png");
-
-    background-repeat:no-repeat;
-
-    background-position:center;
-
-    background-size:45%;
-
-    opacity:.03;
-
-}
-
-/* ==================================================
-   LINKS
-================================================== */
+/* ==========================================
+   GLOBAL
+========================================== */
 
 a{
 
     text-decoration:none;
 
-    color:var(--green);
-
-    transition:.25s ease;
+    color:inherit;
 
 }
 
-a:hover{
+section{
 
-    color:var(--orange);
+    padding:60px 20px;
 
 }
 
-/* ==================================================
+h1,
+h2{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+img{
+
+    max-width:100%;
+
+}
+
+/* ==========================================
    HEADER
-================================================== */
+========================================== */
 
 #top-bar{
 
@@ -111,7 +84,7 @@ a:hover{
 
     top:0;
 
-    z-index:9999;
+    z-index:1000;
 
     display:flex;
 
@@ -119,13 +92,9 @@ a:hover{
 
     align-items:center;
 
-    padding:12px 24px;
+    padding:15px 20px;
 
-    background:
-
-    rgba(0,0,0,.95);
-
-    backdrop-filter:blur(10px);
+    background:#000;
 
     border-bottom:
 
@@ -143,13 +112,19 @@ a:hover{
 
 }
 
-#top-right{
+#top-contact-stack{
 
     display:flex;
 
-    align-items:center;
+    flex-direction:column;
 
-    justify-content:flex-end;
+    gap:8px;
+
+}
+
+.stack-item{
+
+    color:var(--orange);
 
 }
 
@@ -165,78 +140,21 @@ a:hover{
 
 #main-logo{
 
-    width:105px;
-
-    height:105px;
-
-    object-fit:contain;
-
-    filter:
-
-    drop-shadow(
-        0 0 18px
-        var(--green)
-    );
+    width:90px;
 
 }
 
 #climb-logo-top{
 
-    width:85px;
+    width:70px;
 
-    height:85px;
-
-    object-fit:cover;
-
-    border-radius:18px;
-
-    border:
-
-    2px solid var(--orange);
-
-    box-shadow:
-
-    0 0 18px
-    var(--orange);
+    border-radius:12px;
 
 }
 
-/* ==================================================
-   CONTACT STACK
-================================================== */
-
-#top-contact-stack{
-
-    display:flex;
-
-    flex-direction:column;
-
-    gap:10px;
-
-}
-
-.stack-item{
-
-    padding:10px 18px;
-
-    border-radius:999px;
-
-    border:
-
-    2px solid
-    var(--orange);
-
-    color:var(--orange);
-
-    background:
-
-    rgba(255,123,0,.1);
-
-}
-
-/* ==================================================
+/* ==========================================
    MENU
-================================================== */
+========================================== */
 
 #main-menu{
 
@@ -244,13 +162,13 @@ a:hover{
 
     inset:0;
 
-    display:none;
-
     background:
 
-    rgba(0,0,0,.97);
+    rgba(0,0,0,.95);
 
-    z-index:99999;
+    display:none;
+
+    z-index:5000;
 
 }
 
@@ -264,19 +182,19 @@ a:hover{
 
     width:100%;
 
-    max-width:500px;
+    max-width:450px;
 
     margin:auto;
 
-    padding:40px;
+    padding:30px;
 
 }
 
 #main-menu-close{
 
-    background:none;
-
     border:none;
+
+    background:none;
 
     color:var(--orange);
 
@@ -284,29 +202,19 @@ a:hover{
 
     cursor:pointer;
 
-    float:right;
-
-}
-
-#main-menu h2{
-
-    text-align:center;
-
-    font-size:2rem;
-
-    margin-bottom:30px;
-
 }
 
 #main-menu ul{
 
     list-style:none;
 
-    display:flex;
+    margin-top:30px;
 
-    flex-direction:column;
+}
 
-    gap:15px;
+#main-menu li{
+
+    margin-bottom:12px;
 
 }
 
@@ -316,43 +224,27 @@ a:hover{
 
     text-align:center;
 
-    padding:15px;
-
-    border-radius:16px;
+    padding:14px;
 
     border:
 
-    2px solid var(--green);
+    1px solid var(--green);
 
-    background:
-
-    rgba(0,0,0,.8);
+    border-radius:12px;
 
 }
 
-#main-menu a:hover{
-
-    background:var(--orange);
-
-    color:#000;
-
-}
-
-/* ==================================================
+/* ==========================================
    HERO
-================================================== */
+========================================== */
 
 #hero{
 
     position:relative;
 
-    height:70vh;
+    text-align:center;
 
     min-height:500px;
-
-    max-height:900px;
-
-    overflow:hidden;
 
     display:flex;
 
@@ -360,7 +252,7 @@ a:hover{
 
     align-items:center;
 
-    text-align:center;
+    overflow:hidden;
 
 }
 
@@ -386,13 +278,7 @@ a:hover{
 
     background:
 
-    linear-gradient(
-
-        rgba(0,0,0,.2),
-
-        rgba(0,0,0,.75)
-
-    );
+    rgba(0,0,0,.55);
 
 }
 
@@ -401,10 +287,6 @@ a:hover{
     position:relative;
 
     z-index:2;
-
-    width:100%;
-
-    max-width:1200px;
 
     padding:20px;
 
@@ -415,37 +297,18 @@ a:hover{
     font-size:
 
     clamp(
-
-        3rem,
-
+        2.5rem,
         8vw,
-
-        6rem
-
+        5rem
     );
-
-    text-shadow:
-
-    0 0 25px
-    var(--green);
-
-    margin-bottom:15px;
 
 }
 
 .hero-tagline{
 
-    font-size:
-
-    clamp(
-        1rem,
-        2vw,
-        1.5rem
-    );
+    margin:15px 0 25px;
 
     color:#fff;
-
-    margin-bottom:30px;
 
 }
 
@@ -457,28 +320,26 @@ a:hover{
 
     flex-wrap:wrap;
 
-    gap:15px;
+    gap:12px;
 
 }
 
-/* ==================================================
+/* ==========================================
    BUTTONS
-================================================== */
+========================================== */
 
 .link-btn,
 .primary-btn{
 
-    padding:14px 24px;
+    display:inline-block;
+
+    padding:12px 20px;
 
     border-radius:999px;
 
     border:
 
     2px solid var(--green);
-
-    background:
-
-    rgba(0,0,0,.8);
 
     color:var(--green);
 
@@ -495,123 +356,56 @@ a:hover{
 
 }
 
-/* ==================================================
+/* ==========================================
    FORMS
-================================================== */
-
-#forms-section{
-
-    padding:80px 20px;
-
-}
-
-#forms-section h2{
-
-    text-align:center;
-
-    font-size:3rem;
-
-    margin-bottom:40px;
-
-}
+========================================== */
 
 .forms-grid{
 
-    max-width:1200px;
+    max-width:1000px;
 
     margin:auto;
 
     display:grid;
 
-    gap:25px;
+    gap:20px;
 
     grid-template-columns:
 
     repeat(
         auto-fit,
-        minmax(260px,1fr)
+        minmax(220px,1fr)
     );
 
 }
 
 .form-card{
 
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    min-height:180px;
-
-    padding:30px;
-
-    text-align:center;
-
-    border-radius:24px;
+    background:var(--card);
 
     border:
 
-    2px solid var(--green);
+    1px solid var(--green);
 
-    background:var(--card);
+    border-radius:15px;
 
-    font-size:1.15rem;
-
-    transition:.25s ease;
-
-}
-
-.form-card:hover{
-
-    transform:
-
-    translateY(-5px);
-
-    border-color:var(--orange);
-
-    box-shadow:
-
-    0 0 22px
-    var(--orange);
-
-}
-
-/* ==================================================
-   SECTIONS
-================================================== */
-
-section{
-
-    padding:90px 20px;
-
-}
-
-h2{
+    padding:25px;
 
     text-align:center;
 
-    font-size:
-
-    clamp(
-        2rem,
-        5vw,
-        4rem
-    );
-
 }
+
+/* ==========================================
+   CONTENT
+========================================== */
 
 .section-logo{
 
-    width:140px;
-
-    height:140px;
+    width:120px;
 
     display:block;
 
-    margin:auto auto 25px;
-
-    object-fit:contain;
+    margin:0 auto 20px;
 
 }
 
@@ -619,26 +413,17 @@ h2{
 
     width:100%;
 
-    max-width:1100px;
+    max-width:1000px;
 
-    height:550px;
-
-    display:block;
-
-    margin:35px auto;
+    height:450px;
 
     object-fit:cover;
 
-    border-radius:24px;
+    display:block;
 
-    border:
+    margin:25px auto;
 
-    3px solid var(--orange);
-
-    box-shadow:
-
-    0 0 30px
-    var(--orange);
+    border-radius:20px;
 
 }
 
@@ -650,9 +435,7 @@ h2{
 
     text-align:center;
 
-    line-height:1.9;
-
-    font-size:1.05rem;
+    line-height:1.8;
 
 }
 
@@ -664,59 +447,53 @@ h2{
 
     flex-wrap:wrap;
 
-    gap:15px;
+    gap:12px;
 
-    margin-top:30px;
+    margin-top:20px;
 
 }
 
-/* ==================================================
+/* ==========================================
    REVIEWS
-================================================== */
-
-#reviews-list{
-
-    max-width:1000px;
-
-    margin:auto;
-
-}
+========================================== */
 
 .review-card{
 
-    padding:35px;
+    max-width:800px;
 
-    border-radius:24px;
+    margin:auto;
 
-    border:
-
-    2px solid var(--green);
+    padding:25px;
 
     background:var(--card);
 
-    text-align:center;
+    border-radius:15px;
+
+    border:
+
+    1px solid var(--green);
 
 }
 
-/* ==================================================
+/* ==========================================
    FOOTER
-================================================== */
+========================================== */
 
 footer{
 
     text-align:center;
 
-    padding:50px 20px;
+    padding:40px 20px;
 
     border-top:
 
-    2px solid var(--green);
+    1px solid var(--green);
 
 }
 
-/* ==================================================
-   CONTACT BUTTON
-================================================== */
+/* ==========================================
+   CONTACT
+========================================== */
 
 #contact-now-btn{
 
@@ -726,32 +503,19 @@ footer{
 
     bottom:20px;
 
-    z-index:50000;
-
     border:none;
-
-    border-radius:999px;
-
-    padding:16px 24px;
 
     background:var(--orange);
 
     color:#000;
 
-    font-weight:bold;
+    padding:14px 22px;
+
+    border-radius:999px;
 
     cursor:pointer;
 
-    box-shadow:
-
-    0 0 22px
-    var(--orange);
-
 }
-
-/* ==================================================
-   CONTACT POPUP
-================================================== */
 
 #contact-popup{
 
@@ -767,9 +531,7 @@ footer{
 
     background:
 
-    rgba(0,0,0,.92);
-
-    z-index:999999;
+    rgba(0,0,0,.85);
 
 }
 
@@ -783,17 +545,13 @@ footer{
 
     width:90%;
 
-    max-width:500px;
+    max-width:450px;
 
-    border-radius:24px;
-
-    border:
-
-    2px solid var(--green);
+    padding:25px;
 
     background:#111;
 
-    padding:30px;
+    border-radius:15px;
 
     text-align:center;
 
@@ -803,78 +561,41 @@ footer{
 
     display:block;
 
-    margin-top:15px;
+    margin-top:10px;
 
-    padding:14px;
-
-    border-radius:14px;
-
-    background:var(--green);
-
-    color:#000;
+    padding:12px;
 
 }
 
-/* ==================================================
+/* ==========================================
    MOBILE
-================================================== */
+========================================== */
 
-@media(max-width:900px){
+@media(max-width:768px){
 
     #top-bar{
 
         flex-direction:column;
 
-        text-align:center;
-
         gap:15px;
 
     }
 
-    #top-left,
-    #top-right{
+    #top-left{
 
         flex-direction:column;
 
     }
 
-    #main-logo{
+    #top-contact-stack{
 
-        width:90px;
-        height:90px;
-
-    }
-
-    #climb-logo-top{
-
-        width:70px;
-        height:70px;
-
-    }
-
-    #hero{
-
-        height:60vh;
-
-        min-height:420px;
-
-    }
-
-    .hero-title{
-
-        font-size:2.5rem;
+        align-items:center;
 
     }
 
     .section-photo{
 
-        height:280px;
-
-    }
-
-    .forms-grid{
-
-        grid-template-columns:1fr;
+        height:250px;
 
     }
 
