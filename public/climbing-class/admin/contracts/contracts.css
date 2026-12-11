@@ -1,87 +1,374 @@
-body{
-    margin:0;
-    padding:40px;
-    font-family:Arial,sans-serif;
-    background:#f5f5f5;
-    color:#222;
+:root{
+
+    --green:#00c853;
+    --green-dark:#0d5f2f;
+    --green-light:#63ff98;
+
+    --orange:#ff7b00;
+
+    --black:#050505;
+    --dark:#111;
+    --wood:#4e342e;
+    --paper:#f7f3ea;
+
 }
+
+/* ======================================
+   BASE
+====================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    background:
+
+    linear-gradient(
+        rgba(0,0,0,.92),
+        rgba(0,0,0,.95)
+    ),
+
+    url("/img/tree-service-logo.png")
+    center center
+    no-repeat
+    fixed;
+
+    background-size:35vmin;
+
+    color:#222;
+
+    font-family:
+
+    Arial,
+    sans-serif;
+
+    padding:40px;
+
+}
+
+/* ======================================
+   CONTRACT
+====================================== */
 
 .contract-container{
-    max-width:1000px;
+
+    max-width:1100px;
+
     margin:auto;
-    background:#fff;
-    padding:40px;
-    border-radius:20px;
-    box-shadow:0 0 20px rgba(0,0,0,.15);
+
+    background:var(--paper);
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:
+
+    0 0 40px rgba(0,0,0,.35);
+
 }
 
-h1{
+/* ======================================
+   HEADER
+====================================== */
+
+header{
+
+    padding:40px;
+
     text-align:center;
-    margin-bottom:10px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #123f1c,
+        #00c853
+    );
+
+    color:#fff;
+
+}
+
+header h1{
+
+    font-size:clamp(
+        2rem,
+        4vw,
+        3.5rem
+    );
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    margin-bottom:12px;
+
+}
+
+header p{
+
+    font-size:1.1rem;
+
+    color:#e9ffe9;
+
+}
+
+/* ======================================
+   SECTIONS
+====================================== */
+
+section{
+
+    padding:30px 40px;
+
+    border-bottom:
+
+    1px solid rgba(0,0,0,.08);
+
+}
+
+section:last-child{
+
+    border-bottom:none;
+
 }
 
 h2{
-    margin-top:30px;
-    border-bottom:2px solid #ddd;
+
+    color:var(--green-dark);
+
+    margin-bottom:15px;
+
     padding-bottom:10px;
+
+    border-bottom:
+
+    3px solid var(--green);
+
 }
 
-section{
-    margin-bottom:30px;
+h3{
+
+    margin-top:15px;
+    margin-bottom:12px;
+
+    color:var(--wood);
+
+}
+
+p{
+
+    line-height:1.8;
+
+    margin-bottom:12px;
+
 }
 
 ul{
-    padding-left:25px;
+
+    margin-left:25px;
+
+    line-height:1.8;
+
 }
 
 li{
+
     margin-bottom:8px;
+
 }
 
+/* ======================================
+   TREE SERVICE STYLE LISTS
+====================================== */
+
+li::marker{
+
+    color:var(--green);
+
+}
+
+/* ======================================
+   MONEY HIGHLIGHTS
+====================================== */
+
+strong{
+
+    color:var(--green-dark);
+
+    font-size:1.05rem;
+
+}
+
+/* ======================================
+   SIGNATURE AREA
+====================================== */
+
 .signature-block{
-    margin-bottom:25px;
+
+    background:#fff;
+
+    border:
+
+    2px solid rgba(0,200,83,.15);
+
+    border-radius:16px;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
 }
 
 .signature-block label{
+
     display:block;
-    font-weight:bold;
-    margin-bottom:6px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+    color:var(--green-dark);
+
 }
 
 .signature-block input{
+
     width:100%;
-    padding:12px;
+
+    padding:14px;
+
     margin-bottom:15px;
+
+    border-radius:12px;
+
+    border:
+
+    2px solid #ddd;
+
+    font-size:1rem;
+
 }
 
+.signature-block input:focus{
+
+    outline:none;
+
+    border-color:var(--green);
+
+}
+
+/* ======================================
+   ACTION BUTTONS
+====================================== */
+
 .actions{
+
     display:flex;
-    gap:15px;
+
     justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    padding:30px;
+
+    background:#f0ece2;
+
 }
 
 .actions button{
-    padding:14px 24px;
+
     border:none;
-    background:#0b7c38;
-    color:#fff;
-    border-radius:10px;
+
+    border-radius:999px;
+
+    padding:15px 28px;
+
+    font-size:1rem;
+
+    font-weight:700;
+
     cursor:pointer;
+
+    transition:.25s;
+
+    background:var(--green);
+
+    color:#fff;
+
+    box-shadow:
+
+    0 5px 15px rgba(0,0,0,.15);
+
 }
 
 .actions button:hover{
-    background:#095f2b;
+
+    transform:translateY(-2px);
+
+    background:var(--orange);
+
 }
+
+/* ======================================
+   CONTRACT STAMP LOOK
+====================================== */
+
+.contract-container::before{
+
+    content:"CHAINSAW CLAY'S TREE SERVICE";
+
+    display:block;
+
+    text-align:center;
+
+    background:#111;
+
+    color:var(--green);
+
+    padding:12px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+}
+
+/* ======================================
+   PRINT
+====================================== */
 
 @media print{
 
-    .actions{
-        display:none;
+    body{
+
+        background:#fff;
+
+        padding:0;
+
     }
 
-    body{
-        background:#fff;
-        padding:0;
+    .actions{
+
+        display:none;
+
+    }
+
+    .contract-container{
+
+        box-shadow:none;
+
+        border-radius:0;
+
     }
 
 }
