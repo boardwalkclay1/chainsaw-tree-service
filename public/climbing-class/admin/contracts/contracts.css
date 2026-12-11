@@ -1,0 +1,87 @@
+body{
+    margin:0;
+    padding:40px;
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+    color:#222;
+}
+
+.contract-container{
+    max-width:1000px;
+    margin:auto;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+h2{
+    margin-top:30px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:10px;
+}
+
+section{
+    margin-bottom:30px;
+}
+
+ul{
+    padding-left:25px;
+}
+
+li{
+    margin-bottom:8px;
+}
+
+.signature-block{
+    margin-bottom:25px;
+}
+
+.signature-block label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+.signature-block input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+}
+
+.actions{
+    display:flex;
+    gap:15px;
+    justify-content:center;
+}
+
+.actions button{
+    padding:14px 24px;
+    border:none;
+    background:#0b7c38;
+    color:#fff;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.actions button:hover{
+    background:#095f2b;
+}
+
+@media print{
+
+    .actions{
+        display:none;
+    }
+
+    body{
+        background:#fff;
+        padding:0;
+    }
+
+}
