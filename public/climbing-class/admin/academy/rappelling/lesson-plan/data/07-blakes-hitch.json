@@ -1,0 +1,104 @@
+{
+  "id": "07",
+  "course": "Rappelling Fundamentals",
+  "title": "Blake's Hitch",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Knots and Rope Systems",
+  "order": 7,
+  "description": "Understanding Blake's hitch, friction, knot construction, dressing, and its role in controlled rope descent.",
+  "objectives": [
+    "Understand the purpose of Blake's hitch",
+    "Identify the components of a friction hitch",
+    "Understand how rope-on-rope friction works",
+    "Recognize different Blake's hitch configurations",
+    "Understand knot dressing and setting",
+    "Recognize hitch deterioration and unsafe conditions",
+    "Understand why rope compatibility matters"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Blake's Hitch?",
+      "content": "Blake's hitch is a friction hitch used in arborist climbing systems. It creates resistance between rope surfaces and is used to help control movement along a climbing line."
+    },
+    {
+      "heading": "Why Tree Climbers Use Blake's Hitch",
+      "content": "Blake's hitch can be incorporated into appropriate arborist climbing systems without requiring a separate mechanical friction device. Its suitability depends on the complete system and the equipment being used."
+    },
+    {
+      "heading": "Understanding the Hitch",
+      "content": "Students identify the standing part, working end, wraps, tail, and other important parts of a friction hitch."
+    },
+    {
+      "heading": "How Friction Works",
+      "content": "When compatible rope surfaces contact one another under load, friction resists movement. The amount and consistency of resistance depend on several factors, including rope construction, condition, loading, and hitch configuration."
+    },
+    {
+      "heading": "Blake's Hitch Configurations",
+      "content": "Students compare documented Blake's hitch configurations and discuss how changes in construction can affect performance. Any configuration used for life support must be verified for the specific rope and climbing system."
+    },
+    {
+      "heading": "Clay's Preferred Configuration",
+      "content": "Clayvonte Broach introduces his preferred three-up, two-down Blake's hitch arrangement and explains his experience with friction management. The exact configuration, terminology, rope compatibility, and suitability for life-support use must be documented and verified before students use it in practical training."
+    },
+    {
+      "heading": "Knot Dressing",
+      "content": "Students learn that dressing involves arranging rope segments correctly so the hitch matches its intended configuration. Poor dressing can affect the hitch's behavior."
+    },
+    {
+      "heading": "Knot Setting",
+      "content": "Students learn why a properly formed and dressed hitch must also be checked according to the approved climbing system before use."
+    },
+    {
+      "heading": "Hitch Movement and Wear",
+      "content": "Repeated movement can change rope condition and hitch appearance. Students examine how abrasion, glazing, contamination, and changes in rope texture may affect performance."
+    },
+    {
+      "heading": "Recognizing Unsafe Conditions",
+      "content": "Students identify incorrect knot structure, poor dressing, damaged rope, unsuitable combinations, and other conditions requiring the system to be removed from use pending inspection."
+    },
+    {
+      "heading": "Inspection Before and During Use",
+      "content": "Students learn the importance of inspecting the hitch and climbing line before use and whenever conditions change."
+    }
+  ],
+  "equipment": [
+    "Approved arborist climbing rope",
+    "Practice rope",
+    "Instructor-prepared Blake's hitch examples",
+    "Manufacturer rope documentation",
+    "Examples of incorrectly dressed knots",
+    "Retired rope samples",
+    "Knot inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Identify the parts of Blake's hitch",
+    "Explain friction using unloaded rope examples",
+    "Compare documented hitch configurations",
+    "Discuss Clay's preferred three-up, two-down arrangement",
+    "Demonstrate dressing and inspection using practice rope",
+    "Show examples of rope wear and hitch deterioration"
+  ],
+  "student_activities": [
+    "Identify hitch components",
+    "Explain friction",
+    "Compare hitch configurations",
+    "Recognize poorly dressed knots",
+    "Inspect practice rope for wear",
+    "Identify conditions requiring instructor review"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Identifies Blake's hitch components",
+      "Explains friction",
+      "Recognizes correct and incorrect dressing",
+      "Identifies damaged rope",
+      "Understands compatibility requirements",
+      "Demonstrates inspection knowledge"
+    ]
+  },
+  "safety_note": "Ground-level practice does not establish life-support competency. Instructor verification, suitable equipment, and system-specific procedures are required before any elevated application.",
+  "previous_lesson": "06-bowline",
+  "next_lesson": "08-friction"
+}
