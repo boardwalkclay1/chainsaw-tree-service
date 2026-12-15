@@ -1,0 +1,100 @@
+{
+  "id": "03",
+  "course": "Rappelling Fundamentals",
+  "title": "Climbing Harnesses",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Personal Protective Equipment",
+  "order": 3,
+  "description": "Understanding arborist harnesses, fit, attachment points, weight ratings, and inspection.",
+  "objectives": [
+    "Identify different harness types",
+    "Understand the purpose of arborist climbing saddles",
+    "Recognize appropriate attachment points",
+    "Understand manufacturer weight limitations",
+    "Identify damaged or unsuitable harnesses",
+    "Understand proper fit and adjustment"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Climbing Harness?",
+      "content": "A climbing harness supports and connects a climber to an appropriate rope system. Harnesses are designed for specific applications and must be used according to their manufacturer's instructions."
+    },
+    {
+      "heading": "Arborist Climbing Saddles",
+      "content": "Arborist saddles are designed for tree climbing and work positioning. Students learn about waist belts, leg loops, bridges, and designated attachment points."
+    },
+    {
+      "heading": "Other Harness Types",
+      "content": "Students compare arborist saddles, full-body fall-arrest harnesses, and recreational climbing harnesses. Different harness designs have different approved uses and limitations."
+    },
+    {
+      "heading": "Weight Ratings",
+      "content": "Harness capacity depends on the specific manufacturer and model. Students learn to identify the rated maximum load, including the climber and applicable equipment, from the manufacturer's documentation."
+    },
+    {
+      "heading": "Attachment Points",
+      "content": "Students identify designated life-support attachment points and distinguish them from equipment storage loops and other non-life-support components."
+    },
+    {
+      "heading": "Proper Harness Fit",
+      "content": "Students learn how harness fit affects comfort, stability, positioning, and safety. Adjustment procedures must follow the instructions for the specific harness."
+    },
+    {
+      "heading": "Harness Inspection",
+      "content": "Students examine webbing, stitching, buckles, attachment bridges, connectors, and manufacturer labels for signs of wear, damage, or deterioration."
+    },
+    {
+      "heading": "Harness Retirement",
+      "content": "Students learn when equipment must be removed from service, including damage, failed inspections, unknown history, or conditions specified by the manufacturer."
+    }
+  ],
+  "equipment": [
+    "Arborist climbing saddle",
+    "Full-body harness for comparison",
+    "Manufacturer instruction manuals",
+    "Harness inspection checklist",
+    "Example harness components"
+  ],
+  "harness_comparison": {
+    "fields": [
+      "manufacturer",
+      "model",
+      "harness_type",
+      "approved_use",
+      "maximum_load",
+      "attachment_points",
+      "inspection_requirements"
+    ],
+    "models": []
+  },
+  "instructor_demonstration": [
+    "Identify harness components",
+    "Compare harness types",
+    "Explain approved attachment points",
+    "Demonstrate manufacturer-approved inspection",
+    "Review weight ratings from actual equipment labels",
+    "Demonstrate fitting procedures according to the equipment manual"
+  ],
+  "student_activities": [
+    "Identify harness components",
+    "Locate manufacturer labels",
+    "Read weight limitations",
+    "Identify life-support attachment points",
+    "Inspect a harness for visible damage",
+    "Explain when equipment should be removed from service"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies harness types",
+      "Understands approved uses",
+      "Locates manufacturer weight ratings",
+      "Identifies designated attachment points",
+      "Recognizes damaged equipment",
+      "Demonstrates inspection knowledge"
+    ]
+  },
+  "previous_lesson": "02-throwball",
+  "next_lesson": "04-lifeline"
+}
