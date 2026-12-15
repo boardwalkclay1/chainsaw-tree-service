@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Assignments | Chainsaw Clay</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101510;
+  --panel: #1b241b;
+  --green: #91cf65;
+  --border: #354535;
+  --text: #f2f5f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header, main, footer {
+  max-width: 1100px;
+  margin: auto;
+  padding: 22px;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+}
+
+h1, h2, h3 {
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+a, button {
+  display: inline-block;
+  background: #243024;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+a:hover, button:hover {
+  border-color: var(--green);
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.panel, .admin-card {
+  background: var(--panel);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.admin-card {
+  background: #101510;
+  padding: 15px;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  background: #101510;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+button.primary {
+  background: #416a31;
+}
+
+#status {
+  color: #b8c5b5;
+}
+
+footer {
+  color: #b8c5b5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p>Staff Job Assignments</p>
+
+  <nav>
+    <a href="/admin/">Admin Home</a>
+    <a href="/admin/pages/staff/">Staff Overview</a>
+    <a href="/admin/pages/staff/directory.html">Directory</a>
+    <a href="/admin/pages/staff/jobs.html">Jobs</a>
+    <a href="/admin/pages/staff/profile.html">Profiles</a>
+    <a href="/admin/pages/staff/timeclock.html">Time Clock</a>
+  </nav>
+</header>
+
+<main>
+
+<h2>Assign Employees to Jobs</h2>
+
+<section class="panel">
+
+  <h3>New Job Assignment</h3>
+
+  <form id="assignmentForm">
+
+    <label for="employeeSelect">
+      Select Employee
+    </label>
+
+    <select id="employeeSelect" required>
+      <option value="">Select Employee</option>
+    </select>
+
+    <label for="jobSelect">
+      Select Job
+    </label>
+
+    <select id="jobSelect" required>
+      <option value="">Select Job</option>
+    </select>
+
+    <button class="primary" type="submit" id="assignButton">
+      Assign Employee
+    </button>
+
+  </form>
+
+</section>
+
+<section class="panel">
+
+  <h3>Current Job Assignments</h3>
+
+  <div id="staffJobList">
+    Loading assignments...
+  </div>
+
+  <button type="button" id="refreshAssignments">
+    Refresh Assignments
+  </button>
+
+</section>
+
+<p id="status" role="status" aria-live="polite"></p>
+
+</main>
+
+<footer>
+  Chainsaw Clay Staff Administration
+</footer>
+
+<script type="module">
+
+import {
+  loadStaff,
+  loadStaffJobs,
+  assignStaffJob
+} from "/js/admin-staff.js";
+
+const employeeSelect =
+  document.getElementById("employeeSelect");
+
+const jobSelect =
+  document.getElementById("jobSelect");
+
+const status =
+  document.getElementById("status");
+
+const form =
+  document.getElementById("assignmentForm");
+
+const assignButton =
+  document.getElementById("assignButton");
+
+async function loadAssignments() {
+
+  status.textContent = "Loading assignments...";
+
+  try {
+
+    const [staff, jobs, response] =
+      await Promise.all([
+        loadStaff(),
+        loadStaffJobs(),
+        fetch("/api/events", {
+          credentials: "same-origin"
+        })
+      ]);
+
+    if (!response.ok) {
+      throw new Error("Could not load events");
+    }
+
+    const events = await response.json();
+
+    if (
+      !Array.isArray(staff) ||
+      !Array.isArray(jobs) ||
+      !Array.isArray(events)
+    ) {
+      throw new Error("Invalid API response");
+    }
+
+    employeeSelect.replaceChildren(
+      new Option("Select Employee", "")
+    );
+
+    staff.forEach(employee => {
+
+      employeeSelect.add(
+        new Option(
+          employee.name || employee.id,
+          employee.id
+        )
+      );
+
+    });
+
+    jobSelect.replaceChildren(
+      new Option("Select Job", "")
+    );
+
+    events
+      .filter(event => event.type === "job")
+      .forEach(job => {
+
+        jobSelect.add(
+          new Option(
+            `${job.title} | ${job.start_date || ""}`,
+            job.id
+          )
+        );
+
+      });
+
+    status.textContent =
+      `${jobs.length} existing job assignments loaded.`;
+
+  } catch (error) {
+
+    console.error(error);
+
+    status.textContent =
+      "Unable to load assignments: " + error.message;
+
+  }
+}
+
+form.addEventListener("submit", async event => {
+
+  event.preventDefault();
+
+  const userId = employeeSelect.value;
+  const eventId = jobSelect.value;
+
+  if (!userId || !eventId) {
+    status.textContent =
+      "Select an employee and a job.";
+    return;
+  }
+
+  assignButton.disabled = true;
+
+  status.textContent =
+    "Submitting assignment...";
+
+  try {
+
+    const result = await assignStaffJob(
+      eventId,
+      userId
+    );
+
+    if (result?.success === false) {
+      throw new Error(
+        result.error || "Assignment rejected"
+      );
+    }
+
+    status.textContent =
+      "Employee assigned successfully.";
+
+    form.reset();
+
+    await loadStaffJobs();
+
+  } catch (error) {
+
+    console.error(error);
+
+    status.textContent =
+      "Assignment failed: " + error.message;
+
+  } finally {
+
+    assignButton.disabled = false;
+
+  }
+
+});
+
+document.getElementById(
+  "refreshAssignments"
+).addEventListener(
+  "click",
+  loadAssignments
+);
+
+loadAssignments();
+
+</script>
+
+</body>
+</html>
