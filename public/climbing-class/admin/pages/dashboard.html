@@ -2,50 +2,70 @@
 <html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
+    <title>🌲 Chainsaw Clay Command Center</title>
 
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/img/tree-service-logo.png">
+    <link rel="stylesheet" href="/climbing-class/admin/admin.css">
 
-<title>
-🌲 Chainsaw Clay Command Center
-</title>
+    <style>
+        .dashboard-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
 
-<link
-rel="stylesheet"
-href="/climbing-class/admin/admin.css">
+        .dashboard-link:hover {
+            text-decoration: none;
+        }
 
-<style>
+        .dashboard-link .stat-card {
+            height: 100%;
+            cursor: pointer;
+            transition: transform .25s, box-shadow .25s;
+        }
 
-.dashboard-link{
-    text-decoration:none;
-    color:inherit;
-    display:block;
-}
+        .dashboard-link:hover .stat-card {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px #00c853, 0 0 30px #ff7b00;
+        }
 
-.dashboard-link:hover{
-    text-decoration:none;
-}
+        .academy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
 
-.dashboard-link .stat-card{
-    cursor:pointer;
-    transition:.25s;
-}
+        .academy-grid .stat-card {
+            padding: 25px 15px;
+            text-align: center;
+        }
 
-.dashboard-link:hover .stat-card{
-    transform:
-    scale(1.04)
-    translateY(-5px);
+        .academy-grid h3 {
+            margin-bottom: 10px;
+        }
 
-    box-shadow:
-    0 0 20px #00c853,
-    0 0 30px #ff7b00;
-}
+        .academy-grid p {
+            margin: 12px 0;
+            line-height: 1.5;
+        }
 
-</style>
+        .academy-grid strong {
+            color: #00c853;
+        }
 
+        #menuLogo {
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            .academy-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -58,462 +78,433 @@ href="/climbing-class/admin/admin.css">
 
 <header class="admin-header">
 
-<img
-src="/img/tree-service-logo.png"
-class="admin-logo"
-id="menuLogo"
-alt="Chainsaw Clay">
+    <button
+        type="button"
+        id="menuLogo"
+        aria-label="Open navigation menu"
+        aria-controls="sideMenu"
+        aria-expanded="false"
+        style="background:none;border:0;padding:0;cursor:pointer;"
+    >
+        <img
+            src="/img/tree-service-logo.png"
+            class="admin-logo"
+            alt="Chainsaw Clay"
+        >
+    </button>
 
-<h1>
+    <h1>🌲 CHAINSAW CLAY COMMAND CENTER</h1>
 
-🌲 CHAINSAW CLAY
-COMMAND CENTER
-
-</h1>
-
-<p>
-
-Tree Service CRM • Academy • Operations • Woodworking
-
-</p>
+    <p>
+        Tree Service CRM • Academy • Operations • Woodworking
+    </p>
 
 </header>
 
 <div id="sideMenu">
 
-<button id="closeMenu">
+    <button id="closeMenu" type="button">
+        ✕ Close Menu
+    </button>
 
-✕ Close Menu
+    <nav aria-label="Admin Navigation">
 
-</button>
+        <a href="dashboard.html">🏠 Dashboard</a>
+        <a href="lead-board.html">📋 Lead Board</a>
+        <a href="clients.html">🤝 Clients</a>
+        <a href="estimates.html">🧾 Estimates</a>
+        <a href="jobs.html">🌳 Jobs</a>
 
-<nav>
+        <a href="students.html">🎓 Students</a>
+        <a href="class-enrollments.html">📚 Enrollments</a>
 
-<a href="dashboard.html">🏠 Dashboard</a>
+        <a href="/climbing-class/admin/academy/rappelling/lesson-plan/index.html">
+            🧗 Rappelling Lessons
+        </a>
 
-<a href="lead-board.html">📋 Lead Board</a>
+        <a href="/climbing-class/admin/academy/gear-and-safety/lesson-plan/index.html">
+            ⛑️ Gear & Safety Lessons
+        </a>
 
-<a href="clients.html">🤝 Clients</a>
+        <a href="calendar.html">📅 Calendar</a>
+        <a href="messages.html">💬 Messages</a>
+        <a href="payments.html">💰 Payments</a>
+        <a href="certificates.html">🏆 Certificates</a>
+        <a href="analytics.html">📈 Analytics</a>
+        <a href="notifications.html">🔔 Notifications</a>
+        <a href="settings.html">⚙️ Settings</a>
 
-<a href="estimates.html">🧾 Estimates</a>
+        <a href="/climbing-class/admin/pages/wood.html">
+            🪵 Woodworking
+        </a>
 
-<a href="jobs.html">🌳 Jobs</a>
+        <a href="site-manager.html">🛠 Site Manager</a>
 
-<a href="students.html">🎓 Students</a>
-
-<a href="class-enrollments.html">📚 Enrollments</a>
-
-<a href="calendar.html">📅 Calendar</a>
-
-<a href="messages.html">💬 Messages</a>
-
-<a href="payments.html">💰 Payments</a>
-
-<a href="certificates.html">🏆 Certificates</a>
-
-<a href="analytics.html">📈 Analytics</a>
-
-<a href="notifications.html">🔔 Notifications</a>
-
-<a href="settings.html">⚙️ Settings</a>
-
-<a href="/climbing-class/admin/pages/wood.html">🪵 Woodworking</a>
-
-<a href="site-manager.html">🛠 Site Manager</a>
-
-</nav>
+    </nav>
 
 </div>
 
 <main>
 
-<section class="card">
+    <!-- BUSINESS OVERVIEW -->
 
-<h2>
+    <section class="card">
 
-🍃 Business Overview
+        <h2>🍃 Business Overview</h2>
 
-</h2>
+        <div id="dashboard-stats">
 
-<div id="dashboard-stats">
+            <a href="estimates.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>🌳 Estimates</h3>
+                    <span id="estimateCount">0</span>
+                </div>
+            </a>
 
-<a
-href="estimates.html"
-class="dashboard-link">
+            <a href="clients.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>🤝 Clients</h3>
+                    <span id="clientCount">0</span>
+                </div>
+            </a>
 
-<div class="stat-card">
+            <a href="students.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>🎓 Students</h3>
+                    <span id="studentCount">0</span>
+                </div>
+            </a>
 
-<h3>
-🌳 Estimates
-</h3>
+            <a href="messages.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>💬 Messages</h3>
+                    <span id="messageCount">0</span>
+                </div>
+            </a>
 
-<span id="estimateCount">
-0
-</span>
+        </div>
 
-</div>
+    </section>
 
-</a>
+    <!-- CLIMBING ACADEMY -->
 
-<a
-href="clients.html"
-class="dashboard-link">
+    <section class="card" id="academy">
 
-<div class="stat-card">
+        <h2>🎓 Chainsaw Clay Climbing Academy</h2>
 
-<h3>
-🤝 Clients
-</h3>
+        <p>
+            Instructor lesson plans, training materials,
+            student management, and academy resources.
+        </p>
 
-<span id="clientCount">
-0
-</span>
+        <div class="academy-grid">
 
-</div>
+            <a
+                href="/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+                class="dashboard-link"
+            >
+                <div class="stat-card">
 
-</a>
+                    <h3>🧗 Rappelling Fundamentals</h3>
 
-<a
-href="students.html"
-class="dashboard-link">
+                    <p>11 Lessons</p>
 
-<div class="stat-card">
+                    <p>
+                        Throwball, harnesses, lifelines,
+                        carabiners, bowline, Blake's hitch,
+                        friction, body positioning,
+                        and controlled descent.
+                    </p>
 
-<h3>
-🎓 Students
-</h3>
+                    <strong>Open Lesson Plan →</strong>
 
-<span id="studentCount">
-0
-</span>
+                </div>
+            </a>
 
-</div>
+            <a
+                href="/climbing-class/admin/academy/gear-and-safety/lesson-plan/index.html"
+                class="dashboard-link"
+            >
+                <div class="stat-card">
 
-</a>
+                    <h3>⛑️ Gear & Safety</h3>
 
-<a
-href="messages.html"
-class="dashboard-link">
+                    <p>15 Lessons</p>
 
-<div class="stat-card">
+                    <p>
+                        Fall prevention, chainsaw anatomy,
+                        bars and chains, maintenance,
+                        ropes, connectors, OSHA, PPE,
+                        and jobsite safety.
+                    </p>
 
-<h3>
-💬 Messages
-</h3>
+                    <strong>Open Lesson Plan →</strong>
 
-<span id="messageCount">
-0
-</span>
+                </div>
+            </a>
 
-</div>
+            <a href="students.html" class="dashboard-link">
+                <div class="stat-card">
 
-</a>
+                    <h3>👨‍🎓 Student Management</h3>
 
-</div>
+                    <p>
+                        View students and manage
+                        academy records.
+                    </p>
 
-</section>
+                    <strong>Manage Students →</strong>
 
-<section class="card">
+                </div>
+            </a>
 
-<h2>
+            <a href="class-enrollments.html" class="dashboard-link">
+                <div class="stat-card">
 
-🪵 Boardwalk Woodwork
+                    <h3>📚 Class Enrollments</h3>
 
-</h2>
+                    <p>
+                        Manage class registrations
+                        and enrollment records.
+                    </p>
 
-<div id="dashboard-stats">
+                    <strong>View Enrollments →</strong>
 
-<a
-href="/climbing-class/admin/pages/wood.html"
-class="dashboard-link">
+                </div>
+            </a>
 
-<div class="stat-card">
+            <a href="certificates.html" class="dashboard-link">
+                <div class="stat-card">
 
-🪵
+                    <h3>🏆 Certificates</h3>
 
-<br><br>
+                    <p>
+                        Manage student course
+                        completion records.
+                    </p>
 
-Woodworking Hub
+                    <strong>View Certificates →</strong>
 
-</div>
+                </div>
+            </a>
 
-</a>
+            <a href="calendar.html" class="dashboard-link">
+                <div class="stat-card">
 
-</div>
+                    <h3>📅 Class Schedule</h3>
 
-</section>
+                    <p>
+                        Schedule lessons, training
+                        sessions, and evaluations.
+                    </p>
 
-<section class="card">
+                    <strong>Open Calendar →</strong>
 
-<h2>
+                </div>
+            </a>
 
-⚡ Quick Actions
+        </div>
 
-</h2>
+    </section>
 
-<div id="dashboard-stats">
+    <!-- BOARDWALK WOODWORK -->
 
-<a
-href="clients.html"
-class="dashboard-link">
+    <section class="card">
 
-<div class="stat-card">
+        <h2>🪵 Boardwalk Woodwork</h2>
 
-👤
+        <div class="academy-grid">
 
-<br><br>
+            <a
+                href="/climbing-class/admin/pages/wood.html"
+                class="dashboard-link"
+            >
+                <div class="stat-card">
 
-Client Directory
+                    <h3>🪵 Woodworking Hub</h3>
 
-</div>
+                    <p>Manage Boardwalk Woodwork.</p>
 
-</a>
+                    <strong>Open Woodworking Hub →</strong>
 
-<a
-href="students.html"
-class="dashboard-link">
+                </div>
+            </a>
 
-<div class="stat-card">
+        </div>
 
-🎓
+    </section>
 
-<br><br>
+    <!-- QUICK ACTIONS -->
 
-Student Manager
+    <section class="card">
 
-</div>
+        <h2>⚡ Quick Actions</h2>
 
-</a>
+        <div class="academy-grid">
 
-<a
-href="messages.html"
-class="dashboard-link">
+            <a href="clients.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>👤 Client Directory</h3>
+                </div>
+            </a>
 
-<div class="stat-card">
+            <a href="students.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>🎓 Student Manager</h3>
+                </div>
+            </a>
 
-💬
+            <a href="messages.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>💬 Messaging Center</h3>
+                </div>
+            </a>
 
-<br><br>
+            <a href="calendar.html" class="dashboard-link">
+                <div class="stat-card">
+                    <h3>📅 Schedule Classes</h3>
+                </div>
+            </a>
 
-Messaging Center
+        </div>
 
-</div>
+    </section>
 
-</a>
+    <!-- RECENT CLIENT ACTIVITY -->
 
-<a
-href="calendar.html"
-class="dashboard-link">
+    <section class="card">
 
-<div class="stat-card">
+        <h2>🌲 Recent Client Activity</h2>
 
-📅
+        <a href="clients.html" class="dashboard-link">
+            <div id="recentLeads" class="admin-card">
+                Loading Client Activity...
+            </div>
+        </a>
 
-<br><br>
+    </section>
 
-Schedule Classes
+    <!-- STUDENT PROGRESS -->
 
-</div>
+    <section class="card">
 
-</a>
+        <h2>🎓 Student Progress</h2>
 
-</div>
+        <a href="students.html" class="dashboard-link">
+            <div id="recentStudents" class="admin-card">
+                Loading Student Progress...
+            </div>
+        </a>
 
-</section>
+    </section>
 
-<section class="card">
+    <!-- COMMUNICATION CENTER -->
 
-<h2>
+    <section class="card">
 
-🌲 Recent Client Activity
+        <h2>💬 Communication Center</h2>
 
-</h2>
+        <a href="messages.html" class="dashboard-link">
+            <div id="recentMessages" class="admin-card">
+                Loading Messages...
+            </div>
+        </a>
 
-<a
-href="clients.html"
-class="dashboard-link">
+    </section>
 
-<div
-id="recentLeads"
-class="admin-card">
+    <!-- OPERATIONS FEED -->
 
-Loading Client Activity...
+    <section class="card">
 
-</div>
+        <h2>📈 Operations Feed</h2>
 
-</a>
+        <a href="analytics.html" class="dashboard-link">
+            <div id="activityFeed" class="admin-card">
+                Loading Activity...
+            </div>
+        </a>
 
-</section>
+    </section>
 
-<section class="card">
+    <!-- SYSTEM STATUS -->
 
-<h2>
+    <section class="card">
 
-🎓 Student Progress
+        <h2>🌲 System Status</h2>
 
-</h2>
+        <a href="settings.html" class="dashboard-link">
 
-<a
-href="students.html"
-class="dashboard-link">
+            <div class="admin-card">
+                🌳 Tree Service CRM
+            </div>
 
-<div
-id="recentStudents"
-class="admin-card">
+            <div class="admin-card">
+                🧾 Estimate System
+            </div>
 
-Loading Student Progress...
+            <div class="admin-card">
+                🎓 Student Database
+            </div>
 
-</div>
+            <div class="admin-card">
+                🧗 Rappelling Lesson System
+            </div>
 
-</a>
+            <div class="admin-card">
+                ⛑️ Gear & Safety Lesson System
+            </div>
 
-</section>
+            <div class="admin-card">
+                🪵 Boardwalk Woodwork
+            </div>
 
-<section class="card">
+            <div class="admin-card">
+                🚧 Messaging System Expansion In Progress
+            </div>
 
-<h2>
+        </a>
 
-💬 Communication Center
-
-</h2>
-
-<a
-href="messages.html"
-class="dashboard-link">
-
-<div
-id="recentMessages"
-class="admin-card">
-
-Loading Messages...
-
-</div>
-
-</a>
-
-</section>
-
-<section class="card">
-
-<h2>
-
-📈 Operations Feed
-
-</h2>
-
-<a
-href="analytics.html"
-class="dashboard-link">
-
-<div
-id="activityFeed"
-class="admin-card">
-
-Loading Activity...
-
-</div>
-
-</a>
-
-</section>
-
-<section class="card">
-
-<h2>
-
-🌲 System Status
-
-</h2>
-
-<a
-href="settings.html"
-class="dashboard-link">
-
-<div class="admin-card">
-
-✅ Tree Service CRM Active
-
-</div>
-
-<div class="admin-card">
-
-✅ Estimate System Connected
-
-</div>
-
-<div class="admin-card">
-
-✅ Student Database Connected
-
-</div>
-
-<div class="admin-card">
-
-✅ Admin Dashboard Online
-
-</div>
-
-<div class="admin-card">
-
-✅ Boardwalk Woodwork Connected
-
-</div>
-
-<div class="admin-card">
-
-🚧 Messaging System Expansion In Progress
-
-</div>
-
-</a>
-
-</section>
+    </section>
 
 </main>
 
 <script>
+    const menuLogo = document.getElementById("menuLogo");
+    const sideMenu = document.getElementById("sideMenu");
+    const closeMenu = document.getElementById("closeMenu");
 
-document
-.getElementById(
-"menuLogo"
-)
-.addEventListener(
-"click",
-()=>{
-document
-.getElementById(
-"sideMenu"
-)
-.classList.add(
-"open"
-);
-}
-);
+    function openAdminMenu() {
+        sideMenu.classList.add("open");
+        menuLogo.setAttribute("aria-expanded", "true");
+    }
 
-document
-.getElementById(
-"closeMenu"
-)
-.addEventListener(
-"click",
-()=>{
-document
-.getElementById(
-"sideMenu"
-)
-.classList.remove(
-"open"
-);
-}
-);
+    function closeAdminMenu() {
+        sideMenu.classList.remove("open");
+        menuLogo.setAttribute("aria-expanded", "false");
+    }
 
+    menuLogo.addEventListener("click", openAdminMenu);
+
+    closeMenu.addEventListener("click", closeAdminMenu);
+
+    sideMenu.addEventListener("click", event => {
+        if (event.target === sideMenu) {
+            closeAdminMenu();
+        }
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            closeAdminMenu();
+        }
+    });
 </script>
 
 <script
-type="module"
-src="/climbing-class/admin/admin.js">
+    type="module"
+    src="/climbing-class/admin/admin.js">
 </script>
 
 </body>
-
 </html>
+```You have stopped this conversation.You have stopped this conversation.
