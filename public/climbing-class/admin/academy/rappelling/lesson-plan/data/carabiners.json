@@ -1,0 +1,108 @@
+{
+  "id": "05",
+  "course": "Rappelling Fundamentals",
+  "title": "Carabiners and Connections",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Equipment",
+  "order": 5,
+  "description": "Understanding carabiners, locking mechanisms, strength ratings, and safe connections in arborist climbing systems.",
+  "objectives": [
+    "Understand the purpose of carabiners",
+    "Identify major carabiner components",
+    "Understand locking mechanisms",
+    "Recognize major-axis and minor-axis loading",
+    "Understand kilonewton strength ratings",
+    "Identify connection hazards",
+    "Recognize damaged or unsuitable connectors"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Carabiner?",
+      "content": "A carabiner is a connector used to join compatible components of a climbing system. Life-support connectors must be approved for their intended application."
+    },
+    {
+      "heading": "Carabiner Components",
+      "content": "Students identify the frame, spine, gate, nose, locking sleeve, and other components found on different carabiner designs."
+    },
+    {
+      "heading": "Locking Carabiners",
+      "content": "Students examine locking carabiners designed to reduce the possibility of accidental gate opening."
+    },
+    {
+      "heading": "Screw-Lock Carabiners",
+      "content": "Screw-lock carabiners use a manually operated locking sleeve. Students learn the importance of checking the locking mechanism according to manufacturer instructions."
+    },
+    {
+      "heading": "Automatic-Locking Carabiners",
+      "content": "Automatic-locking carabiners use mechanisms designed to lock when the gate is released. Students learn that locking mechanisms must still be inspected and verified."
+    },
+    {
+      "heading": "Steel vs. Aluminum",
+      "content": "Students compare steel and aluminum connectors, including differences in weight, construction, durability, and intended applications."
+    },
+    {
+      "heading": "Understanding Kilonewtons",
+      "content": "Carabiner strength is commonly expressed in kilonewtons (kN). Students learn to identify the manufacturer's published ratings and understand that connector strength depends on loading conditions."
+    },
+    {
+      "heading": "Major-Axis Loading",
+      "content": "Students learn to identify the intended primary loading direction of a connector and understand why correct orientation matters."
+    },
+    {
+      "heading": "Cross-Loading",
+      "content": "Cross-loading occurs when forces are applied across a connector in an unintended direction. Students learn to recognize configurations that may compromise connector performance."
+    },
+    {
+      "heading": "Gate Loading",
+      "content": "Students learn why loading or pressing against the gate can create hazards and why connectors must remain correctly positioned."
+    },
+    {
+      "heading": "Carabiner Inspection",
+      "content": "Students inspect the frame, gate, nose, locking sleeve, and moving components for deformation, cracks, corrosion, wear, and malfunction."
+    },
+    {
+      "heading": "Connection Compatibility",
+      "content": "Students learn that a carabiner must be compatible with the harness attachment point and every other component it connects."
+    }
+  ],
+  "equipment": [
+    "Locking arborist carabiners",
+    "Screw-lock connector",
+    "Automatic-locking connector",
+    "Steel connector",
+    "Aluminum connector",
+    "Manufacturer specifications",
+    "Retired connector samples"
+  ],
+  "instructor_demonstration": [
+    "Identify connector components",
+    "Compare locking mechanisms",
+    "Explain manufacturer strength markings",
+    "Demonstrate major-axis and minor-axis orientation using unloaded equipment",
+    "Show examples of incorrect connector positioning",
+    "Demonstrate manufacturer-approved connector inspection"
+  ],
+  "student_activities": [
+    "Identify connector components",
+    "Compare locking mechanisms",
+    "Read connector strength markings",
+    "Recognize cross-loading",
+    "Inspect a connector",
+    "Identify unsuitable connections"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies connector components",
+      "Explains locking mechanisms",
+      "Understands strength markings",
+      "Recognizes improper loading",
+      "Identifies damaged connectors",
+      "Understands compatibility requirements"
+    ]
+  },
+  "safety_note": "Life-support connectors must be used within their manufacturer's approved applications and loading limitations.",
+  "previous_lesson": "04-lifeline",
+  "next_lesson": "06-bowline"
+}
