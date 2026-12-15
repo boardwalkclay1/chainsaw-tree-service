@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Equipment Assignments | Chainsaw Clay</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Arial, sans-serif;
+      background: #101510;
+      color: #f2f5f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    header, main, footer {
+      max-width: 1100px;
+      margin: auto;
+      padding: 22px;
+    }
+
+    header {
+      border-bottom: 1px solid #354535;
+    }
+
+    h1, h2 {
+      color: #91cf65;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 18px 0;
+    }
+
+    a, button {
+      background: #243024;
+      color: #f2f5f0;
+      border: 1px solid #465946;
+      border-radius: 8px;
+      padding: 10px 13px;
+      text-decoration: none;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    a:hover, button:hover {
+      border-color: #91cf65;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid #91cf65;
+      outline-offset: 2px;
+    }
+
+    .panel, .admin-card {
+      background: #1b241b;
+      border: 1px solid #354535;
+      border-radius: 10px;
+      padding: 16px;
+      margin: 12px 0;
+    }
+
+    .admin-card {
+      background: #121912;
+      overflow-wrap: anywhere;
+    }
+
+    .admin-card h3 {
+      color: #91cf65;
+    }
+
+    p {
+      color: #b8c5b5;
+    }
+
+    #status {
+      min-height: 24px;
+    }
+
+    footer {
+      color: #b8c5b5;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p>Staff Management / Equipment Assignments</p>
+
+  <nav>
+    <a href="/admin/">Admin Home</a>
+    <a href="/admin/pages/staff/">Staff Overview</a>
+    <a href="/admin/pages/staff/directory.html">Staff</a>
+    <a href="/admin/pages/staff/jobs.html">Jobs</a>
+    <a href="/admin/pages/staff/hours.html">Hours</a>
+    <a href="/admin/pages/staff/payroll.html">Payroll</a>
+    <a href="/admin/pages/staff/schedule.html">Schedule</a>
+    <a href="/admin/pages/staff/notifications.html">Notifications</a>
+  </nav>
+</header>
+
+<main>
+
+  <h2>Equipment Assignments</h2>
+
+  <p>
+    Review equipment inventory,
+    assigned employees, and equipment status.
+  </p>
+
+  <p id="status" role="status" aria-live="polite">
+    Loading...
+  </p>
+
+  <section class="panel">
+
+    <div id="staffEquipmentList">
+      Loading equipment...
+    </div>
+
+  </section>
+
+  <button type="button" id="refresh">
+    Refresh Equipment
+  </button>
+
+</main>
+
+<footer>
+  Chainsaw Clay Staff Administration
+</footer>
+
+<script type="module">
+  import {
+    loadStaffEquipment
+  } from "/js/admin-staff.js";
+
+  const status =
+    document.getElementById("status");
+
+  const button =
+    document.getElementById("refresh");
+
+  async function refresh() {
+    button.disabled = true;
+    status.textContent = "Loading...";
+
+    try {
+      await loadStaffEquipment();
+
+      status.textContent =
+        "Equipment records updated.";
+    } catch (error) {
+      console.error(error);
+
+      status.textContent =
+        "Could not load equipment: " + error.message;
+
+      document.getElementById(
+        "staffEquipmentList"
+      ).textContent = "Unable to load data.";
+    } finally {
+      button.disabled = false;
+    }
+  }
+
+  button.addEventListener("click", refresh);
+
+  refresh();
+</script>
+
+</body>
+</html>
