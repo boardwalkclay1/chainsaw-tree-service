@@ -1,0 +1,116 @@
+{
+  "id": "01",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Fall Prevention in Tree Work",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Fall Prevention",
+  "order": 1,
+  "description": "Understanding fall hazards, their causes, and the safety practices used to prevent falls during professional tree climbing and tree service operations.",
+  "objectives": [
+    "Understand why falls are a major hazard in tree work",
+    "Identify common causes of falls",
+    "Recognize unsafe climbing conditions",
+    "Understand the importance of proper climbing equipment",
+    "Recognize unsafe anchors and damaged equipment",
+    "Understand how poor knot dressing creates hazards",
+    "Recognize situations requiring work to stop",
+    "Understand the importance of pre-climb inspections"
+  ],
+  "sections": [
+    {
+      "heading": "Why Fall Prevention Comes First",
+      "content": "Falls from trees, aerial lifts, and other elevated work locations are among the serious hazards faced by tree care workers. Every climber must understand fall hazards before participating in elevated work."
+    },
+    {
+      "heading": "Common Causes of Falls",
+      "content": "Falls can result from unsuitable anchors, damaged equipment, incorrect connections, loss of balance, tree failure, improper work positioning, or failure to recognize changing conditions."
+    },
+    {
+      "heading": "Understanding the Tree",
+      "content": "A tree is a living structure that may contain decay, dead limbs, cracks, cavities, weak unions, or other defects. Students learn why a qualified assessment of the tree is necessary before climbing."
+    },
+    {
+      "heading": "Unsafe Anchor Points",
+      "content": "A climbing system depends on suitable anchorage. Students learn to recognize visible warning signs and understand that an apparently strong limb is not automatically a suitable anchor."
+    },
+    {
+      "heading": "Damaged Climbing Equipment",
+      "content": "Ropes, harnesses, connectors, and other life-support equipment must be inspected before use. Damaged or questionable equipment must be removed from service pending competent inspection."
+    },
+    {
+      "heading": "Incorrect Equipment Connections",
+      "content": "Improper connector positioning, incompatible equipment, unlocked connectors, or incorrect attachment points can compromise a climbing system."
+    },
+    {
+      "heading": "Poorly Dressed Knots",
+      "content": "A knot must be correctly formed, dressed, set, and inspected for its intended application. Students learn that a recognizable knot shape does not guarantee that it is correctly prepared."
+    },
+    {
+      "heading": "Maintaining Awareness",
+      "content": "Climbers must remain aware of their equipment, body position, the tree, ground personnel, weather, and changing jobsite conditions."
+    },
+    {
+      "heading": "Working Around Falling Objects",
+      "content": "Falling branches, tools, and other objects can create serious hazards. Students learn the importance of designated drop zones and communication between climbers and ground personnel."
+    },
+    {
+      "heading": "Electrical Hazards",
+      "content": "Students learn to identify potential electrical hazards and understand that work near energized electrical equipment requires appropriate qualifications, procedures, and controls."
+    },
+    {
+      "heading": "When Not to Climb",
+      "content": "Students learn to recognize conditions that require postponing or stopping climbing, including unsuitable equipment, unverified anchorage, dangerous weather, communication failures, and unresolved hazards."
+    },
+    {
+      "heading": "Pre-Climb Safety Review",
+      "content": "Before elevated work, the instructor reviews the tree assessment, equipment condition, climbing plan, communication procedures, environmental conditions, and emergency response arrangements."
+    }
+  ],
+  "equipment": [
+    "Approved climbing harness",
+    "Climbing lifeline",
+    "Approved locking connectors",
+    "Helmet",
+    "Appropriate footwear",
+    "Equipment inspection checklist",
+    "Tree hazard assessment checklist",
+    "Emergency communication equipment"
+  ],
+  "instructor_demonstration": [
+    "Explain common fall hazards",
+    "Identify visible tree defects",
+    "Show examples of damaged climbing equipment",
+    "Compare correct and incorrect equipment connections using unloaded demonstration equipment",
+    "Show examples of poorly dressed knots",
+    "Explain drop-zone awareness",
+    "Review pre-climb inspection requirements"
+  ],
+  "student_activities": [
+    "Identify fall hazards in example scenarios",
+    "Recognize damaged climbing equipment",
+    "Identify possible tree defects",
+    "Explain why anchor verification matters",
+    "Recognize improper connections",
+    "Identify conditions requiring work to stop",
+    "Complete a ground-level safety inspection exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and safety observation",
+    "passing_requirements": [
+      "Identifies major fall hazards",
+      "Recognizes unsafe climbing conditions",
+      "Understands equipment inspection",
+      "Recognizes improper connections",
+      "Explains stop-work procedures",
+      "Understands pre-climb safety requirements"
+    ]
+  },
+  "safety_note": "Elevated work must be conducted under qualified supervision using suitable life-support equipment, verified anchorage, appropriate protective systems, and a documented emergency response plan.",
+  "related_course": {
+    "title": "Rappelling Fundamentals",
+    "url": "/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+  },
+  "previous_lesson": null,
+  "next_lesson": "02-rappelling-equipment"
+}
