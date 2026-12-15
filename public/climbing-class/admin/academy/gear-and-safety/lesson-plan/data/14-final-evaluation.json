@@ -1,0 +1,251 @@
+{
+  "id": "14",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Final Safety and Equipment Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 14,
+  "description": "Comprehensive evaluation of student knowledge, equipment identification, hazard recognition, and safety awareness throughout the Tree Work Safety and Equipment course.",
+  "objectives": [
+    "Evaluate fall prevention knowledge",
+    "Assess rappelling equipment awareness",
+    "Verify chainsaw component identification",
+    "Evaluate bar and chain compatibility knowledge",
+    "Assess chainsaw maintenance awareness",
+    "Evaluate chainsaw safety knowledge",
+    "Assess chain sharpening fundamentals",
+    "Verify rope and connector inspection knowledge",
+    "Evaluate OSHA safety awareness",
+    "Assess PPE selection and inspection",
+    "Evaluate falling-object hazard recognition",
+    "Assess situational awareness",
+    "Document student competency"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students complete a comprehensive assessment covering the knowledge and safety principles taught throughout the course. Evaluation includes instructor questioning, equipment identification, hazard recognition, and supervised practical observation."
+    },
+    {
+      "heading": "Fall Prevention",
+      "content": "Students identify common fall hazards, unsafe climbing conditions, equipment defects, and situations requiring work to stop."
+    },
+    {
+      "heading": "Rappelling Equipment",
+      "content": "Students identify climbing harnesses, lifelines, carabiners, friction hitches, and other components of approved climbing systems."
+    },
+    {
+      "heading": "Chainsaw Anatomy",
+      "content": "Students identify the guide bar, saw chain, chain brake, throttle controls, drive sprocket, chain tensioner, bar fasteners, and lubrication system."
+    },
+    {
+      "heading": "Bar and Chain Compatibility",
+      "content": "Students demonstrate an understanding of chain pitch, gauge, drive-link count, and manufacturer-approved bar and chain combinations."
+    },
+    {
+      "heading": "Chainsaw Maintenance",
+      "content": "Students recognize incorrect chain tension, damaged cutting components, loose fasteners, lubrication problems, and malfunctioning safety devices."
+    },
+    {
+      "heading": "Chainsaw Safety",
+      "content": "Students identify kickback hazards, unsafe operating conditions, protective equipment requirements, and stop-work situations."
+    },
+    {
+      "heading": "Chain Sharpening Awareness",
+      "content": "Students identify cutting teeth, depth gauges, sharpening equipment, signs of dullness, and conditions requiring chain replacement."
+    },
+    {
+      "heading": "Ropes and Lifelines",
+      "content": "Students identify climbing rope characteristics, manufacturer ratings, compatibility requirements, and signs of rope deterioration."
+    },
+    {
+      "heading": "Carabiners and Connectors",
+      "content": "Students identify locking mechanisms, strength markings, improper loading conditions, and damaged connectors."
+    },
+    {
+      "heading": "OSHA Safety Awareness",
+      "content": "Students explain workplace safety responsibilities, hazard assessments, applicable safety procedures, and reporting unsafe conditions."
+    },
+    {
+      "heading": "Personal Protective Equipment",
+      "content": "Students identify appropriate head, eye, hearing, hand, leg, and foot protection and explain inspection requirements."
+    },
+    {
+      "heading": "Falling Limbs and Overhead Hazards",
+      "content": "Students recognize deadwood, hanging limbs, unstable tree sections, falling tools, and the importance of exclusion zones."
+    },
+    {
+      "heading": "Jobsite Awareness",
+      "content": "Students identify distractions, communication failures, fatigue, complacency, and changing working conditions."
+    },
+    {
+      "heading": "Emergency Awareness",
+      "content": "Students explain emergency communication, stop-work procedures, and the importance of established emergency response plans."
+    },
+    {
+      "heading": "Instructor Review",
+      "content": "The instructor reviews each student's performance, identifies any required additional training, and records the final evaluation result."
+    }
+  ],
+  "evaluation_categories": [
+    {
+      "category": "Fall Prevention",
+      "criteria": [
+        "Recognizes fall hazards",
+        "Understands pre-climb inspections",
+        "Identifies unsafe climbing conditions"
+      ]
+    },
+    {
+      "category": "Rappelling Equipment",
+      "criteria": [
+        "Identifies climbing equipment",
+        "Understands equipment compatibility",
+        "Recognizes damaged equipment"
+      ]
+    },
+    {
+      "category": "Chainsaw Fundamentals",
+      "criteria": [
+        "Identifies chainsaw components",
+        "Understands engine displacement",
+        "Recognizes safety features"
+      ]
+    },
+    {
+      "category": "Bars and Chains",
+      "criteria": [
+        "Explains chain pitch",
+        "Explains chain gauge",
+        "Understands drive-link count",
+        "Recognizes incompatible components"
+      ]
+    },
+    {
+      "category": "Chainsaw Maintenance",
+      "criteria": [
+        "Recognizes incorrect chain tension",
+        "Understands chain brake function",
+        "Identifies damaged components",
+        "Understands fastener inspection"
+      ]
+    },
+    {
+      "category": "Chainsaw Safety",
+      "criteria": [
+        "Explains kickback",
+        "Recognizes unsafe conditions",
+        "Identifies required protective equipment"
+      ]
+    },
+    {
+      "category": "Chain Sharpening",
+      "criteria": [
+        "Identifies cutting components",
+        "Recognizes dull chains",
+        "Understands sharpening equipment"
+      ]
+    },
+    {
+      "category": "Ropes and Connectors",
+      "criteria": [
+        "Understands equipment ratings",
+        "Recognizes compatibility requirements",
+        "Identifies damaged equipment"
+      ]
+    },
+    {
+      "category": "OSHA and PPE",
+      "criteria": [
+        "Understands workplace safety responsibilities",
+        "Identifies appropriate PPE",
+        "Recognizes unsafe conditions"
+      ]
+    },
+    {
+      "category": "Jobsite Hazards",
+      "criteria": [
+        "Recognizes falling-object hazards",
+        "Understands exclusion zones",
+        "Identifies distractions",
+        "Explains stop-work procedures"
+      ]
+    }
+  ],
+  "grading": {
+    "assessment_method": "Instructor competency assessment",
+    "result_options": [
+      "pass",
+      "needs_practice",
+      "not_assessed"
+    ],
+    "completion_requirements": [
+      "All required lessons completed",
+      "All critical safety criteria demonstrated",
+      "Equipment identification assessment passed",
+      "Hazard recognition assessment passed",
+      "Instructor approval recorded"
+    ],
+    "automatic_failure_conditions": [
+      "Failure to follow a stop-work instruction",
+      "Attempting unauthorized hazardous activity",
+      "Failure to recognize a critical equipment defect",
+      "Unsafe conduct requiring instructor intervention"
+    ],
+    "reassessment": "Students requiring additional practice may be reassessed after completing instructor-directed training."
+  },
+  "student_record": {
+    "student_id": null,
+    "student_name": "",
+    "enrollment_id": null,
+    "course_id": "SAFETY-EQUIPMENT-101",
+    "instructor": "Clayvonte Broach",
+    "evaluation_date": null,
+    "knowledge_result": "not_assessed",
+    "equipment_result": "not_assessed",
+    "hazard_recognition_result": "not_assessed",
+    "practical_result": "not_assessed",
+    "final_result": "not_assessed",
+    "instructor_notes": "",
+    "additional_training_required": [],
+    "instructor_signature": null,
+    "student_acknowledgment": null,
+    "completion_date": null
+  },
+  "certificate": {
+    "eligible_after_passing": true,
+    "title": "Tree Work Safety and Equipment Fundamentals - Course Completion",
+    "issuer": "Chainsaw Clay Climbing Academy",
+    "requires_instructor_approval": true,
+    "note": "Course completion documents the academy's assessment only and does not independently establish professional certification or authorization for unsupervised hazardous work."
+  },
+  "safety_note": "Practical evaluations require qualified supervision, appropriate equipment, a suitable training environment, and task-specific safety procedures.",
+  "previous_lesson": "13-jobsite-distractions",
+  "next_lesson": "15-safety-review"
+}
+15. 15-safety-review.json
+
+
+{
+  "id": "15",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Safety Review and Continuing Education",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Continuing Education",
+  "order": 15,
+  "description": "Reviewing essential safety practices, reinforcing hazard awareness, and encouraging continued learning after completion of the Tree Work Safety and Equipment course.",
+  "objectives": [
+    "Review essential safety principles",
+    "Reinforce fall prevention awareness",
+    "Review chainsaw safety",
+    "Reinforce equipment inspection habits",
+    "Review protective equipment requirements",
+    "Understand the importance of communication",
+    "Recognize changing workplace hazards",
+    "Understand continuing education",
+    "Develop a personal safety improvement plan"
+  ],
+  "sections": [
+    {
