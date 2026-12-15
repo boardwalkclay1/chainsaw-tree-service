@@ -1,0 +1,123 @@
+{
+  "id": "04",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Chainsaw Bars and Chains",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Chainsaw Fundamentals",
+  "order": 4,
+  "description": "Understanding guide bars, saw chains, chain specifications, compatibility, and selecting the correct replacement components.",
+  "objectives": [
+    "Identify the components of a chainsaw guide bar",
+    "Understand the different parts of a saw chain",
+    "Understand chain pitch, gauge, and drive-link count",
+    "Recognize differences between guide bar lengths",
+    "Understand how to identify replacement chain specifications",
+    "Recognize incompatible bar and chain combinations",
+    "Understand the importance of manufacturer-approved components",
+    "Identify worn or damaged cutting components"
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Guide Bar",
+      "content": "The guide bar supports and guides the saw chain during operation. Students identify the bar body, rails, groove, mounting area, and bar tip."
+    },
+    {
+      "heading": "Guide Bar Length",
+      "content": "Guide bars are available in different lengths. Students learn that the appropriate bar length depends on the chainsaw model, manufacturer-approved combinations, and intended application."
+    },
+    {
+      "heading": "Understanding the Saw Chain",
+      "content": "A saw chain consists of cutting teeth, drive links, tie straps, rivets, and other components that work together to cut wood."
+    },
+    {
+      "heading": "Chain Pitch",
+      "content": "Chain pitch describes the spacing of chain rivets. The pitch must be compatible with the guide bar and drive sprocket."
+    },
+    {
+      "heading": "Chain Gauge",
+      "content": "Gauge describes the thickness of the drive links that fit into the guide bar groove. Incorrect gauge can create compatibility and operating problems."
+    },
+    {
+      "heading": "Drive-Link Count",
+      "content": "Drive-link count identifies the number of drive links in a chain loop. Students learn why chain length must match the approved bar and saw configuration."
+    },
+    {
+      "heading": "Reading Guide Bar Markings",
+      "content": "Students learn to locate and interpret available markings identifying bar length, pitch, gauge, and drive-link specifications."
+    },
+    {
+      "heading": "Finding Replacement Chain Specifications",
+      "content": "Students learn to consult the chainsaw model number, manufacturer instruction manual, guide bar markings, and approved replacement-parts information."
+    },
+    {
+      "heading": "Matching Bars and Chains",
+      "content": "A replacement chain must have the correct pitch, gauge, and drive-link count and be approved for the chainsaw and guide bar combination."
+    },
+    {
+      "heading": "Understanding Different Chain Types",
+      "content": "Students compare different cutter designs and chain applications, including reduced-kickback chains and chains intended for specialized professional work."
+    },
+    {
+      "heading": "Understanding Bar Compatibility",
+      "content": "Students learn that two guide bars of the same advertised length are not necessarily interchangeable. Mounting configuration, oil passages, sprocket compatibility, and manufacturer specifications must be considered."
+    },
+    {
+      "heading": "Recognizing Bar Wear",
+      "content": "Students identify visible damage, uneven rail wear, damaged grooves, cracks, and other conditions requiring inspection or replacement."
+    },
+    {
+      "heading": "Recognizing Chain Wear",
+      "content": "Students identify damaged cutters, worn drive links, cracked components, and other visible defects."
+    },
+    {
+      "heading": "Why Compatibility Matters",
+      "content": "Using incompatible cutting components can affect saw performance and safety. Students learn to verify specifications rather than assuming components fit because they appear similar."
+    }
+  ],
+  "equipment": [
+    "De-energized chainsaw",
+    "Different guide bar samples",
+    "Different saw chain samples",
+    "Manufacturer instruction manuals",
+    "Guide bar specification examples",
+    "Chain identification chart",
+    "Approved replacement-parts catalog",
+    "Protective gloves"
+  ],
+  "instructor_demonstration": [
+    "Identify guide bar components",
+    "Identify saw chain components",
+    "Explain pitch, gauge, and drive-link count",
+    "Show students where to find bar markings",
+    "Compare different bar lengths",
+    "Compare compatible and incompatible components",
+    "Demonstrate how to verify replacement specifications using manufacturer documentation",
+    "Show examples of damaged bars and chains"
+  ],
+  "student_activities": [
+    "Identify guide bar components",
+    "Identify chain components",
+    "Read available chain markings",
+    "Locate replacement specifications",
+    "Compare chain pitch and gauge information",
+    "Identify incompatible component examples",
+    "Recognize damaged cutting components"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment identification",
+    "passing_requirements": [
+      "Identifies guide bar components",
+      "Identifies saw chain components",
+      "Explains chain pitch",
+      "Explains chain gauge",
+      "Understands drive-link count",
+      "Locates manufacturer specifications",
+      "Recognizes incompatible components",
+      "Identifies damaged cutting equipment"
+    ]
+  },
+  "safety_note": "All equipment identification and comparison exercises should use de-energized equipment. Replacement components must be verified against the manufacturer's approved specifications.",
+  "previous_lesson": "03-chainsaw-anatomy",
+  "next_lesson": "05-chainsaw-maintenance"
+}
