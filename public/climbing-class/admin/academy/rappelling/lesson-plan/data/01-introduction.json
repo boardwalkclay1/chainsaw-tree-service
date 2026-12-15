@@ -1,0 +1,61 @@
+{
+  "id": "01",
+  "course": "Rappelling Fundamentals",
+  "title": "Introduction to Rappelling",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Fundamentals",
+  "order": 1,
+  "description": "Introduction to controlled rope descent in professional tree work.",
+  "objectives": [
+    "Understand what rappelling means in arboriculture",
+    "Understand the relationship between gravity and friction",
+    "Identify the equipment used in controlled descent",
+    "Recognize common hazards associated with working at height",
+    "Understand the importance of controlled movement"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Rappelling?",
+      "content": "Rappelling is the controlled descent of a person using a rope system. In tree work, it allows a climber to move downward while maintaining control of their position and movement."
+    },
+    {
+      "heading": "Gravity",
+      "content": "Gravity pulls the climber downward. A properly selected and configured climbing system manages that movement through friction and other protective components."
+    },
+    {
+      "heading": "Friction",
+      "content": "Friction is the resistance created when surfaces move against each other. Friction hitches use contact between ropes to resist movement. Rope construction, condition, compatibility, and hitch configuration affect performance."
+    },
+    {
+      "heading": "Controlled Descent",
+      "content": "Students learn why maintaining balance, understanding the climbing system, and recognizing unsafe movement are essential to controlled descent."
+    },
+    {
+      "heading": "Common Hazards",
+      "content": "Hazards include unsuitable anchors, damaged equipment, incorrect connections, poorly dressed knots, uncontrolled movement, falling objects, and electrical hazards."
+    }
+  ],
+  "instructor_demonstration": [
+    "Introduce the complete climbing system",
+    "Identify the lifeline, harness, connectors, and friction hitch",
+    "Explain how friction contributes to descent control",
+    "Demonstrate hazard identification using ground-level examples"
+  ],
+  "student_activities": [
+    "Identify climbing system components",
+    "Explain gravity and friction",
+    "Identify unsafe conditions",
+    "Describe when to stop an activity"
+  ],
+  "evaluation": {
+    "type": "Knowledge and observation",
+    "passing_requirements": [
+      "Explains the purpose of controlled descent",
+      "Identifies major equipment components",
+      "Recognizes critical hazards",
+      "Understands instructor supervision requirements"
+    ]
+  },
+  "next_lesson": "02-throwball"
+}
