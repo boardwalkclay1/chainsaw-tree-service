@@ -1,0 +1,263 @@
+/* =========================================
+   CHAINSAW CLAY CLIMBING ACADEMY
+   SHARED LESSON STYLES
+========================================= */
+
+:root {
+  --green: #00c853;
+  --orange: #ff7b00;
+  --black: #050505;
+  --dark: #111;
+  --card: #171717;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* HEADER */
+
+.course-header {
+  text-align: center;
+  padding: 45px 20px;
+  background: linear-gradient(135deg, #071c10, #123f23);
+  border-bottom: 3px solid var(--green);
+}
+
+.academy-logo {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin: 20px auto;
+  border-radius: 16px;
+}
+
+.course-header h1 {
+  color: var(--green);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin: 15px 0;
+}
+
+.course-intro {
+  max-width: 850px;
+  margin: 15px auto;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--orange);
+}
+
+/* LAYOUT */
+
+.course-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.course-container > section {
+  margin-bottom: 45px;
+}
+
+h2 {
+  color: var(--green);
+}
+
+h3 {
+  margin: 8px 0;
+}
+
+p {
+  margin: 10px 0;
+}
+
+/* LESSON INDEX */
+
+.lesson-grid,
+#lessonList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.lesson-card {
+  display: block;
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid #285b38;
+  border-radius: 16px;
+  transition: 0.2s;
+}
+
+.lesson-card:hover {
+  border-color: var(--orange);
+  transform: translateY(-3px);
+}
+
+.lesson-number {
+  color: var(--orange);
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.lesson-card h3 {
+  color: var(--green);
+}
+
+.lesson-arrow {
+  display: block;
+  margin-top: 15px;
+  color: var(--orange);
+}
+
+/* LESSON CONTENT */
+
+#lessonContent {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.lesson-header {
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 2px solid var(--green);
+}
+
+.lesson-header h1 {
+  color: var(--green);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.lesson-category {
+  color: var(--orange);
+  font-weight: bold;
+}
+
+.lesson-section {
+  background: var(--card);
+  border: 1px solid #284b32;
+  border-radius: 16px;
+  padding: 25px;
+  margin: 22px 0;
+}
+
+.lesson-section h2 {
+  margin-top: 0;
+  border-bottom: 1px solid #315d3c;
+  padding-bottom: 10px;
+}
+
+.lesson-section ul {
+  padding-left: 22px;
+}
+
+.lesson-section li {
+  margin-bottom: 10px;
+}
+
+.lesson-section li::marker {
+  color: var(--green);
+}
+
+/* NAVIGATION */
+
+#lessonNavigation,
+.resource-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px auto;
+}
+
+.nav-btn,
+.resource-btn {
+  display: inline-block;
+  padding: 13px 22px;
+  background: var(--green);
+  color: #000;
+  border-radius: 30px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.nav-btn:hover,
+.resource-btn:hover {
+  background: var(--orange);
+}
+
+/* FOOTER */
+
+.course-footer {
+  text-align: center;
+  padding: 35px 20px;
+  background: var(--dark);
+  border-top: 2px solid var(--green);
+}
+
+.footer-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  margin: auto;
+  border-radius: 12px;
+}
+
+.course-footer a {
+  color: var(--orange);
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .course-header {
+    padding: 30px 15px;
+  }
+
+  .academy-logo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .course-container {
+    padding: 20px 12px;
+  }
+
+  .lesson-grid,
+  #lessonList {
+    grid-template-columns: 1fr;
+  }
+
+  .lesson-section {
+    padding: 18px;
+  }
+
+  .nav-btn {
+    width: 100%;
+  }
+}
