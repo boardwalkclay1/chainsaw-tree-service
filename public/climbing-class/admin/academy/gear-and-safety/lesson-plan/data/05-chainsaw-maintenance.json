@@ -1,0 +1,142 @@
+{
+  "id": "05",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Chainsaw Maintenance and Inspection",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Chainsaw Maintenance",
+  "order": 5,
+  "description": "Understanding chainsaw maintenance, chain tension, bar fasteners, chain brakes, lubrication, and pre-use inspection.",
+  "objectives": [
+    "Understand why chainsaw maintenance matters",
+    "Identify components requiring regular inspection",
+    "Understand chain brake function",
+    "Recognize incorrect chain tension",
+    "Understand the importance of properly secured bar nuts",
+    "Recognize signs of chain and bar wear",
+    "Understand chain lubrication",
+    "Recognize when a saw should be removed from service"
+  ],
+  "sections": [
+    {
+      "heading": "Why Chainsaw Maintenance Matters",
+      "content": "Proper maintenance helps keep a chainsaw operating as intended and reduces hazards associated with damaged or malfunctioning equipment."
+    },
+    {
+      "heading": "Pre-Use Inspection",
+      "content": "Before operation, students learn to check the chain, guide bar, fasteners, handles, controls, lubrication system, and safety devices according to the manufacturer's instructions."
+    },
+    {
+      "heading": "The Chain Brake",
+      "content": "The chain brake is designed to stop chain movement under specified conditions. Students learn why the brake must function correctly and why it does not replace shutting off the saw."
+    },
+    {
+      "heading": "Using the Chain Brake",
+      "content": "Students learn the importance of engaging the chain brake during appropriate pauses, starting procedures, and movement between work positions as directed by the manufacturer and applicable safety requirements."
+    },
+    {
+      "heading": "Understanding Chain Tension",
+      "content": "Chain tension affects how the saw chain sits and moves around the guide bar. Students learn why excessive looseness and excessive tightness are both undesirable."
+    },
+    {
+      "heading": "Recognizing a Loose Chain",
+      "content": "Students examine examples of chains that are not correctly seated against the guide bar and discuss the hazards of operating with incorrect tension."
+    },
+    {
+      "heading": "Recognizing Excessive Tension",
+      "content": "Students learn that overtightening can contribute to unnecessary wear or damage and that the correct adjustment depends on the specific chainsaw and manufacturer instructions."
+    },
+    {
+      "heading": "Changes in Chain Tension",
+      "content": "Chain tension can change during use and as the cutting equipment heats or cools. Students learn why periodic inspection is important."
+    },
+    {
+      "heading": "Bar Nuts and Fasteners",
+      "content": "Students identify the fasteners securing the guide bar and learn why loose or improperly tightened components create hazards."
+    },
+    {
+      "heading": "Avoiding Overtightening",
+      "content": "Students learn that fasteners should be tightened according to manufacturer requirements rather than using excessive force."
+    },
+    {
+      "heading": "Guide Bar Inspection",
+      "content": "Students examine the guide bar for visible damage, wear, deformation, and other conditions requiring service."
+    },
+    {
+      "heading": "Chain Inspection",
+      "content": "Students learn to recognize damaged cutters, worn drive links, cracked components, and other defects."
+    },
+    {
+      "heading": "Chain Lubrication",
+      "content": "The guide bar and chain require appropriate lubrication. Students learn why the correct bar oil and a functioning lubrication system matter."
+    },
+    {
+      "heading": "Air Filter Maintenance",
+      "content": "Students learn the purpose of the air filter and why inspection and servicing must follow the manufacturer's maintenance schedule."
+    },
+    {
+      "heading": "Fuel System Awareness",
+      "content": "Students learn to recognize fuel leaks, damaged fuel-system components, and unsafe fueling conditions."
+    },
+    {
+      "heading": "Sharpening Awareness",
+      "content": "Students learn to recognize signs of a dull or damaged chain and understand when sharpening or replacement may be necessary."
+    },
+    {
+      "heading": "When to Remove a Saw From Service",
+      "content": "A chainsaw should not be operated when safety devices malfunction, cutting components are damaged, critical fasteners are missing, or other conditions make the equipment unsafe."
+    }
+  ],
+  "equipment": [
+    "De-energized chainsaw",
+    "Manufacturer instruction manual",
+    "Approved maintenance tools",
+    "Guide bar samples",
+    "Saw chain samples",
+    "Bar and chain oil",
+    "Protective gloves",
+    "Chainsaw inspection checklist",
+    "Retired cutting components"
+  ],
+  "instructor_demonstration": [
+    "Identify components requiring inspection",
+    "Explain chain brake function",
+    "Compare examples of correct and incorrect chain tension using secured, de-energized equipment",
+    "Identify bar nuts and fasteners",
+    "Explain manufacturer tightening requirements",
+    "Identify guide bar wear",
+    "Identify damaged saw chains",
+    "Explain lubrication requirements",
+    "Review conditions requiring equipment removal from service"
+  ],
+  "student_activities": [
+    "Identify maintenance components",
+    "Recognize incorrect chain tension",
+    "Locate bar fasteners",
+    "Identify chain and bar damage",
+    "Explain chain brake purpose",
+    "Locate manufacturer maintenance instructions",
+    "Complete a chainsaw inspection checklist",
+    "Recognize equipment requiring service"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies components requiring maintenance",
+      "Understands chain brake function",
+      "Recognizes incorrect chain tension",
+      "Understands fastener inspection",
+      "Identifies damaged cutting equipment",
+      "Explains lubrication requirements",
+      "Recognizes unsafe equipment",
+      "Understands manufacturer maintenance requirements"
+    ]
+  },
+  "related_course": {
+    "title": "Chainsaw Chain Sharpening",
+    "url": "/climbing-class/admin/academy/chain-sharpening/lesson-plan/index.html"
+  },
+  "safety_note": "Maintenance demonstrations must use equipment secured against accidental startup. Chain tension and fastener adjustments must follow the instructions for the specific chainsaw model.",
+  "previous_lesson": "04-bars-and-chains",
+  "next_lesson": "06-chainsaw-safety"
+}
