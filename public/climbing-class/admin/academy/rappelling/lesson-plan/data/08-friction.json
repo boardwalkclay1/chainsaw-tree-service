@@ -1,0 +1,104 @@
+{
+  "id": "08",
+  "course": "Rappelling Fundamentals",
+  "title": "Friction and Knot Dressing",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Rope Mechanics",
+  "order": 8,
+  "description": "Understanding how friction affects rope movement, how knots change under repeated use, and why proper dressing matters.",
+  "objectives": [
+    "Understand friction in rope systems",
+    "Explain how rope surfaces interact",
+    "Understand how friction affects movement",
+    "Recognize factors influencing friction",
+    "Understand knot dressing and setting",
+    "Identify rope wear and deterioration",
+    "Recognize conditions requiring equipment inspection"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Friction?",
+      "content": "Friction is a force that resists relative movement between contacting surfaces. In rope systems, friction contributes to how components grip, slide, and respond to loading."
+    },
+    {
+      "heading": "Friction in Tree Climbing",
+      "content": "Arborist climbing systems use friction in several ways. Students learn how friction contributes to controlled movement and why predictable system behavior is important."
+    },
+    {
+      "heading": "Rope-on-Rope Friction",
+      "content": "When ropes contact each other, the interaction between their surfaces affects resistance to movement. Rope material, construction, diameter, condition, and loading all influence the result."
+    },
+    {
+      "heading": "Friction and Blake's Hitch",
+      "content": "Students examine how a friction hitch uses rope contact to resist movement and why the hitch must be compatible with the climbing line."
+    },
+    {
+      "heading": "Friction Is Not Constant",
+      "content": "Students learn that friction behavior can change with rope condition, contamination, moisture, temperature, and repeated use."
+    },
+    {
+      "heading": "Understanding Knot Dressing",
+      "content": "Knot dressing means arranging the rope into its intended configuration. Incorrect crossings, twists, or loose sections can affect the knot's behavior."
+    },
+    {
+      "heading": "Why Knot Dressing Matters",
+      "content": "Students learn that a knot can appear recognizable while still being incorrectly arranged. Proper inspection must examine the entire knot rather than its general appearance."
+    },
+    {
+      "heading": "How Knots Change Over Time",
+      "content": "Repeated loading and movement may affect rope condition and knot arrangement. Students learn to recognize changes that require inspection rather than assuming a previously checked knot remains suitable indefinitely."
+    },
+    {
+      "heading": "Heat and Friction",
+      "content": "Friction can generate heat. Students learn to recognize glazing, discoloration, unusual stiffness, and other possible signs of heat-related rope damage."
+    },
+    {
+      "heading": "Rope Abrasion",
+      "content": "Students examine how repeated contact with rope, hardware, bark, and other surfaces can contribute to wear."
+    },
+    {
+      "heading": "When to Stop",
+      "content": "Students learn that unexpected hitch behavior, damaged rope, questionable knot dressing, or unfamiliar changes in friction require stopping the activity and obtaining qualified inspection."
+    }
+  ],
+  "equipment": [
+    "Practice rope",
+    "Different rope construction samples",
+    "Instructor-prepared friction hitch examples",
+    "Correctly dressed knot examples",
+    "Incorrectly dressed knot examples",
+    "Retired rope with visible wear",
+    "Rope inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Explain friction using unloaded rope samples",
+    "Compare different rope textures",
+    "Show correctly and incorrectly dressed knots",
+    "Explain how loading affects rope contact",
+    "Identify abrasion and glazing",
+    "Discuss changes in friction-hitch behavior"
+  ],
+  "student_activities": [
+    "Explain friction in their own words",
+    "Compare rope surfaces",
+    "Identify knot dressing errors",
+    "Inspect rope samples",
+    "Recognize possible heat damage",
+    "Describe conditions requiring a stop-work decision"
+  ],
+  "evaluation": {
+    "type": "Knowledge and inspection assessment",
+    "passing_requirements": [
+      "Explains friction",
+      "Identifies factors affecting friction",
+      "Recognizes improper knot dressing",
+      "Identifies rope wear",
+      "Understands heat-related damage",
+      "Recognizes unsafe conditions"
+    ]
+  },
+  "safety_note": "Friction behavior must never be assumed from appearance or wrap count alone. Life-support systems require qualified verification and equipment-specific instruction.",
+  "previous_lesson": "07-blakes-hitch",
+  "next_lesson": "09-body-position"
+}
