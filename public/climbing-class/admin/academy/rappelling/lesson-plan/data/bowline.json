@@ -1,0 +1,99 @@
+{
+  "id": "06",
+  "course": "Rappelling Fundamentals",
+  "title": "The Bowline Knot",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Knots and Rope Systems",
+  "order": 6,
+  "description": "Understanding the bowline knot, its structure, purpose, dressing, inspection, and limitations in arborist rope systems.",
+  "objectives": [
+    "Understand the purpose of a bowline",
+    "Identify the components of a bowline",
+    "Recognize a correctly formed knot",
+    "Understand knot dressing and setting",
+    "Identify common knot errors",
+    "Understand the importance of appropriate knot finishing",
+    "Recognize how knots affect rope strength"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Bowline?",
+      "content": "A bowline is a knot used to form a fixed loop at the end of a rope. Arborists use bowline variations for specific applications, depending on the rope system and equipment."
+    },
+    {
+      "heading": "Why Arborists Use Bowlines",
+      "content": "Bowlines are valued for their fixed-loop structure and usefulness in appropriate rope applications. Students learn that the specific bowline variation and finishing method must be suitable for the intended use."
+    },
+    {
+      "heading": "Understanding Knot Anatomy",
+      "content": "Students identify the standing part, working end, loop, turns, and tail of a knot."
+    },
+    {
+      "heading": "Recognizing a Bowline",
+      "content": "Students examine a correctly prepared bowline and learn to recognize its characteristic structure using instructor-approved reference examples."
+    },
+    {
+      "heading": "Knot Dressing",
+      "content": "Dressing means arranging the rope segments into the intended configuration without unwanted twists, crossings, or loose sections."
+    },
+    {
+      "heading": "Knot Setting",
+      "content": "Setting involves preparing the correctly dressed knot for its intended loading conditions. Students learn why visual inspection alone is not sufficient."
+    },
+    {
+      "heading": "Knot Finishing",
+      "content": "Students learn that a basic bowline may require an appropriate approved finish or backup depending on the application. The instructor demonstrates the method approved for the specific rope system."
+    },
+    {
+      "heading": "Common Bowline Errors",
+      "content": "Students identify incorrect structure, inadequate finishing, poor dressing, unsuitable rope combinations, and other errors that can affect knot reliability."
+    },
+    {
+      "heading": "Knot Strength",
+      "content": "Knots introduce bends and concentrated forces into rope. Students learn that knot strength depends on the rope, knot configuration, loading, and manufacturer guidance."
+    },
+    {
+      "heading": "Inspection Before Use",
+      "content": "Students learn to inspect the knot's structure, dressing, finish, rope condition, and intended application before an instructor approves it for use."
+    }
+  ],
+  "equipment": [
+    "Practice rope",
+    "Approved arborist climbing rope",
+    "Instructor-prepared bowline examples",
+    "Examples of incorrectly dressed knots",
+    "Manufacturer rope documentation",
+    "Knot inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Identify knot anatomy",
+    "Demonstrate the approved bowline variation using unloaded practice rope",
+    "Explain dressing and setting",
+    "Compare correctly and incorrectly prepared examples",
+    "Explain required finishing and backup considerations",
+    "Demonstrate knot inspection"
+  ],
+  "student_activities": [
+    "Identify bowline components",
+    "Practice knot formation using unloaded rope",
+    "Recognize incorrect configurations",
+    "Demonstrate knot dressing",
+    "Identify appropriate finishing requirements",
+    "Complete a knot inspection exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Identifies bowline anatomy",
+      "Recognizes correct knot structure",
+      "Demonstrates dressing using practice rope",
+      "Identifies common errors",
+      "Understands finishing requirements",
+      "Explains why knots require inspection before loading"
+    ]
+  },
+  "safety_note": "Knot demonstrations in this lesson are ground-level learning exercises. No knot may be used for life support without instructor verification of the complete system and applicable manufacturer guidance.",
+  "previous_lesson": "05-carabiners",
+  "next_lesson": "07-blakes-hitch"
+}
