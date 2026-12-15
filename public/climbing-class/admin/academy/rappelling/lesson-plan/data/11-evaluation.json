@@ -1,0 +1,219 @@
+{
+  "id": "11",
+  "course": "Rappelling Fundamentals",
+  "title": "Final Rappelling Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of student knowledge, equipment awareness, knot inspection, friction principles, and supervised controlled descent competency.",
+  "objectives": [
+    "Evaluate understanding of rappelling fundamentals",
+    "Verify equipment inspection knowledge",
+    "Evaluate throwball and throwline awareness",
+    "Assess harness and lifeline knowledge",
+    "Evaluate carabiner understanding",
+    "Assess bowline and Blake's hitch knowledge",
+    "Evaluate friction and knot dressing awareness",
+    "Assess body positioning and descent safety",
+    "Document instructor observations and student progress"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students demonstrate the knowledge and practical competencies covered throughout the Rappelling Fundamentals course. Assessment includes instructor questioning, equipment identification, ground-level exercises, and supervised practical observation."
+    },
+    {
+      "heading": "Equipment Knowledge",
+      "content": "Students identify climbing harnesses, lifelines, carabiners, and other components of the approved training system."
+    },
+    {
+      "heading": "Throwball and Throwline",
+      "content": "Students demonstrate an understanding of throwline equipment, tree hazards, and the importance of verifying suitable rope placement."
+    },
+    {
+      "heading": "Harness Inspection",
+      "content": "Students identify harness components, manufacturer limitations, designated attachment points, and visible signs of damage."
+    },
+    {
+      "heading": "Lifeline Inspection",
+      "content": "Students identify climbing rope characteristics, manufacturer markings, compatibility requirements, and signs of deterioration."
+    },
+    {
+      "heading": "Carabiner Inspection",
+      "content": "Students identify connector components, locking mechanisms, strength markings, and improper loading conditions."
+    },
+    {
+      "heading": "Bowline Knowledge",
+      "content": "Students identify bowline anatomy, explain dressing and setting, recognize incorrect examples, and demonstrate the instructor-approved knot using unloaded practice rope."
+    },
+    {
+      "heading": "Blake's Hitch Knowledge",
+      "content": "Students identify Blake's hitch components, explain friction, recognize dressing errors, and demonstrate the instructor-approved configuration using unloaded practice rope."
+    },
+    {
+      "heading": "Friction and Rope Wear",
+      "content": "Students explain how friction works and identify factors that may affect hitch behavior, including rope condition, loading, contamination, and wear."
+    },
+    {
+      "heading": "Body Position and Center of Gravity",
+      "content": "Students explain how body position affects stability and identify hazards involving swinging, rotation, slipping, and contact with obstacles."
+    },
+    {
+      "heading": "Controlled Descent Assessment",
+      "content": "Students participate in a supervised practical evaluation using a system and training environment approved by the qualified instructor. The instructor assesses safety awareness, communication, equipment checks, and demonstrated control."
+    },
+    {
+      "heading": "Emergency Awareness",
+      "content": "Students demonstrate understanding of stop-work instructions, emergency communication, and the established rescue plan."
+    },
+    {
+      "heading": "Final Instructor Review",
+      "content": "The instructor reviews the student's performance, identifies any required additional practice, and records the final assessment outcome."
+    }
+  ],
+  "evaluation_categories": [
+    {
+      "category": "Rappelling Fundamentals",
+      "criteria": [
+        "Explains controlled descent",
+        "Understands gravity",
+        "Explains friction"
+      ]
+    },
+    {
+      "category": "Throwball and Throwline",
+      "criteria": [
+        "Identifies equipment",
+        "Recognizes tree hazards",
+        "Understands rope placement verification"
+      ]
+    },
+    {
+      "category": "Harnesses",
+      "criteria": [
+        "Identifies harness components",
+        "Understands weight ratings",
+        "Recognizes attachment points",
+        "Identifies damage"
+      ]
+    },
+    {
+      "category": "Lifeline",
+      "criteria": [
+        "Identifies climbing rope characteristics",
+        "Understands compatibility",
+        "Recognizes rope deterioration",
+        "Understands inspection requirements"
+      ]
+    },
+    {
+      "category": "Carabiners",
+      "criteria": [
+        "Identifies locking mechanisms",
+        "Understands strength markings",
+        "Recognizes cross-loading",
+        "Identifies damaged connectors"
+      ]
+    },
+    {
+      "category": "Bowline",
+      "criteria": [
+        "Identifies knot anatomy",
+        "Recognizes correct structure",
+        "Understands dressing",
+        "Identifies incorrect examples",
+        "Understands finishing requirements"
+      ]
+    },
+    {
+      "category": "Blake's Hitch",
+      "criteria": [
+        "Identifies hitch components",
+        "Explains friction",
+        "Recognizes dressing errors",
+        "Understands rope compatibility",
+        "Recognizes unsafe conditions"
+      ]
+    },
+    {
+      "category": "Body Position",
+      "criteria": [
+        "Explains center of gravity",
+        "Recognizes unstable positioning",
+        "Identifies movement hazards"
+      ]
+    },
+    {
+      "category": "Controlled Descent",
+      "criteria": [
+        "Completes required equipment checks",
+        "Follows instructor direction",
+        "Communicates clearly",
+        "Recognizes changing conditions",
+        "Demonstrates approved practical competencies under supervision"
+      ]
+    },
+    {
+      "category": "Emergency Awareness",
+      "criteria": [
+        "Understands stop-work procedures",
+        "Identifies emergency communication responsibilities",
+        "Understands the site-specific rescue plan"
+      ]
+    }
+  ],
+  "grading": {
+    "assessment_method": "Instructor competency assessment",
+    "result_options": [
+      "pass",
+      "needs_practice",
+      "not_assessed"
+    ],
+    "completion_requirements": [
+      "All required lessons completed",
+      "All critical safety criteria demonstrated",
+      "Equipment inspection assessment passed",
+      "Knot knowledge assessment passed",
+      "Practical assessment completed under direct supervision",
+      "Instructor approval recorded"
+    ],
+    "automatic_failure_conditions": [
+      "Failure to follow a stop-work instruction",
+      "Attempting unsupervised elevated activity",
+      "Failure to recognize a critical equipment defect",
+      "Proceeding with an unverified life-support system",
+      "Unsafe conduct that requires instructor intervention"
+    ],
+    "reassessment": "Students requiring additional practice may be reassessed after completing instructor-directed training."
+  },
+  "student_record": {
+    "student_id": null,
+    "student_name": "",
+    "enrollment_id": null,
+    "course_id": "REP-101",
+    "instructor": "Clayvonte Broach",
+    "evaluation_date": null,
+    "knowledge_result": "not_assessed",
+    "equipment_result": "not_assessed",
+    "knot_result": "not_assessed",
+    "practical_result": "not_assessed",
+    "emergency_awareness_result": "not_assessed",
+    "final_result": "not_assessed",
+    "instructor_notes": "",
+    "additional_training_required": [],
+    "instructor_signature": null,
+    "student_acknowledgment": null,
+    "completion_date": null
+  },
+  "certificate": {
+    "eligible_after_passing": true,
+    "title": "Rappelling Fundamentals - Course Completion",
+    "issuer": "Chainsaw Clay Climbing Academy",
+    "requires_instructor_approval": true,
+    "note": "Course completion documents the academy's assessment only and does not independently establish professional certification or authorization for unsupervised climbing."
+  },
+  "safety_note": "All practical evaluations must be conducted under qualified supervision using appropriate equipment, a suitable training environment, and an established emergency response plan.",
+  "previous_lesson": "10-descent",
+  "next_lesson": null
+}
