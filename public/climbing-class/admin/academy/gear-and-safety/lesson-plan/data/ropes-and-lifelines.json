@@ -1,0 +1,129 @@
+{
+  "id": "08",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Climbing Ropes and Lifelines",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Equipment",
+  "order": 8,
+  "description": "Understanding arborist climbing ropes, rope construction, strength, compatibility, inspection, and safe equipment selection.",
+  "objectives": [
+    "Understand the purpose of climbing lifelines",
+    "Recognize differences between climbing and rigging ropes",
+    "Identify rope construction types",
+    "Understand rope diameter and strength ratings",
+    "Understand rope compatibility",
+    "Recognize rope wear and deterioration",
+    "Understand rope inspection requirements",
+    "Recognize ropes unsuitable for life-support applications"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Climbing Lifeline?",
+      "content": "A climbing lifeline is a rope selected and approved for human life-support applications. It forms part of a complete climbing system used to support and position the climber."
+    },
+    {
+      "heading": "Climbing Rope Versus Rigging Rope",
+      "content": "Climbing ropes are selected for supporting people, while rigging ropes are used for handling branches, equipment, and other loads. Students learn why rigging rope must not automatically be considered suitable for climbing."
+    },
+    {
+      "heading": "Rope Construction",
+      "content": "Students compare rope construction types and learn how construction influences handling, elongation, abrasion resistance, and compatibility."
+    },
+    {
+      "heading": "Rope Diameter",
+      "content": "Students learn to identify rope diameter and understand why diameter matters when selecting compatible climbing equipment."
+    },
+    {
+      "heading": "Rope Strength",
+      "content": "Students learn to distinguish published breaking strength from manufacturer-defined working limitations and understand why the complete system must be considered."
+    },
+    {
+      "heading": "Understanding Rope Ratings",
+      "content": "Students learn to locate manufacturer markings, product identification, technical specifications, and applicable equipment documentation."
+    },
+    {
+      "heading": "Rope Stretch",
+      "content": "Different rope constructions have different elongation characteristics. Students learn why rope behavior under load matters for the intended climbing application."
+    },
+    {
+      "heading": "Rope Compatibility",
+      "content": "Students learn that ropes must be compatible with the harness connections, friction-control components, and other equipment used in the system."
+    },
+    {
+      "heading": "Rope Abrasion",
+      "content": "Repeated contact with bark, hardware, rough surfaces, and other materials can damage rope fibers. Students learn to identify visible abrasion."
+    },
+    {
+      "heading": "Heat Damage",
+      "content": "Heat and friction can damage rope materials. Students learn to recognize glazing, discoloration, unusual stiffness, and other possible signs of deterioration."
+    },
+    {
+      "heading": "Chemical Exposure",
+      "content": "Students learn why exposure to unsuitable chemicals, fuels, solvents, and other substances can affect rope condition."
+    },
+    {
+      "heading": "Rope Inspection",
+      "content": "Students learn to inspect the rope's full length, including its exterior and signs of internal damage, following manufacturer instructions."
+    },
+    {
+      "heading": "Rope Storage",
+      "content": "Students learn why climbing ropes should be stored in conditions that protect them from contamination, damaging temperatures, sunlight, moisture-related deterioration, and physical damage."
+    },
+    {
+      "heading": "Rope Retirement",
+      "content": "Students learn that damaged, questionable, unidentified, or otherwise unsuitable ropes must be removed from use pending competent inspection or retirement."
+    },
+    {
+      "heading": "Why Your Lifeline Matters",
+      "content": "Students learn that the climbing rope is a critical life-support component and that proper selection, inspection, and maintenance are essential."
+    }
+  ],
+  "equipment": [
+    "Approved arborist climbing rope",
+    "Rigging rope sample",
+    "Different rope construction samples",
+    "Manufacturer rope specifications",
+    "Rope inspection checklist",
+    "Retired rope samples",
+    "Rope storage bag"
+  ],
+  "instructor_demonstration": [
+    "Identify climbing rope characteristics",
+    "Compare climbing and rigging ropes",
+    "Explain rope diameter",
+    "Review manufacturer strength ratings",
+    "Identify rope construction",
+    "Show examples of abrasion and heat damage",
+    "Demonstrate manufacturer-approved rope inspection",
+    "Explain rope storage and retirement"
+  ],
+  "student_activities": [
+    "Identify climbing rope characteristics",
+    "Compare rope construction types",
+    "Locate manufacturer specifications",
+    "Recognize damaged rope",
+    "Explain rope compatibility",
+    "Complete a rope inspection exercise",
+    "Identify ropes requiring removal from service"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies climbing rope characteristics",
+      "Understands rope ratings",
+      "Recognizes compatibility requirements",
+      "Identifies abrasion",
+      "Recognizes possible heat damage",
+      "Understands rope inspection",
+      "Recognizes unsuitable ropes"
+    ]
+  },
+  "related_course": {
+    "title": "Rappelling Fundamentals",
+    "url": "/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+  },
+  "safety_note": "Life-support ropes must be selected and inspected according to manufacturer instructions. Unknown or questionable equipment must not be used for climbing.",
+  "previous_lesson": "07-chain-sharpening-introduction",
+  "next_lesson": "09-carabiners-and-connectors"
+}
