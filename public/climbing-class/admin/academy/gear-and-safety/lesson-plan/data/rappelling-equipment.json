@@ -1,0 +1,118 @@
+{
+  "id": "02",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Rappelling Equipment and Safety",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Equipment",
+  "order": 2,
+  "description": "Understanding the equipment used in arborist rappelling systems and the importance of compatibility, inspection, and safe connections.",
+  "objectives": [
+    "Identify equipment used in rappelling",
+    "Understand the purpose of climbing harnesses",
+    "Understand the role of the climbing lifeline",
+    "Identify locking connectors",
+    "Understand friction hitch applications",
+    "Recognize equipment compatibility requirements",
+    "Understand manufacturer weight limitations",
+    "Identify damaged or unsuitable equipment"
+  ],
+  "sections": [
+    {
+      "heading": "Understanding the Rappelling System",
+      "content": "A rappelling system consists of compatible components that support and control a climber during descent. Students learn why the complete system must be evaluated rather than considering individual components in isolation."
+    },
+    {
+      "heading": "Climbing Harnesses",
+      "content": "Arborist climbing harnesses support the climber and provide designated attachment points for approved life-support systems."
+    },
+    {
+      "heading": "Harness Weight Ratings",
+      "content": "Each harness has manufacturer-defined limitations. Students learn to identify the approved load rating for the specific harness and understand that the weight of equipment carried by the climber may need to be included."
+    },
+    {
+      "heading": "Your Lifeline",
+      "content": "The climbing lifeline is a rope selected and approved for human life-support applications. Students learn why rope construction, diameter, condition, and compatibility matter."
+    },
+    {
+      "heading": "Carabiners",
+      "content": "Life-support carabiners connect compatible climbing components. Students learn to identify locking mechanisms, strength markings, and intended loading directions."
+    },
+    {
+      "heading": "Friction Hitches",
+      "content": "Friction hitches use rope contact to resist movement. Students are introduced to Blake's hitch and learn why correct construction, dressing, inspection, and compatibility are essential."
+    },
+    {
+      "heading": "The Bowline",
+      "content": "Students review the bowline as a fixed-loop knot and learn why the approved variation, dressing, setting, and finishing requirements must match the intended application."
+    },
+    {
+      "heading": "Rope Protection",
+      "content": "Students learn why climbing ropes must be protected from abrasion, sharp edges, heat, chemicals, and other damaging conditions."
+    },
+    {
+      "heading": "Equipment Compatibility",
+      "content": "Students learn that a harness, rope, connector, and friction-control system must be compatible with one another and suitable for the intended climbing application."
+    },
+    {
+      "heading": "Understanding Weight Limits",
+      "content": "Students learn to read manufacturer ratings for harnesses, connectors, ropes, and other components. Published breaking strength must not be treated as an allowable working load."
+    },
+    {
+      "heading": "Equipment Inspection",
+      "content": "Students learn to recognize worn webbing, damaged rope, malfunctioning connector gates, corrosion, deformation, and other signs of equipment deterioration."
+    },
+    {
+      "heading": "Equipment That Must Not Be Used",
+      "content": "Students learn to reject damaged, incompatible, unidentified, or unapproved equipment for life-support applications."
+    }
+  ],
+  "equipment": [
+    "Approved arborist climbing harness",
+    "Approved climbing rope",
+    "Locking carabiners",
+    "Instructor-approved friction hitch examples",
+    "Practice rope",
+    "Rope protection equipment",
+    "Manufacturer instruction manuals",
+    "Equipment inspection checklist",
+    "Retired equipment samples"
+  ],
+  "instructor_demonstration": [
+    "Identify the components of a rappelling system",
+    "Explain harness attachment points",
+    "Review manufacturer load ratings",
+    "Compare approved and unsuitable connectors",
+    "Identify climbing rope characteristics",
+    "Show unloaded friction hitch examples",
+    "Demonstrate equipment inspection",
+    "Explain equipment compatibility"
+  ],
+  "student_activities": [
+    "Identify climbing equipment",
+    "Locate manufacturer markings",
+    "Compare equipment ratings",
+    "Recognize damaged equipment",
+    "Identify life-support attachment points",
+    "Explain rope compatibility",
+    "Complete an equipment inspection exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies rappelling equipment",
+      "Understands manufacturer limitations",
+      "Recognizes suitable attachment points",
+      "Understands rope compatibility",
+      "Identifies damaged equipment",
+      "Explains why the complete system requires verification"
+    ]
+  },
+  "related_course": {
+    "title": "Rappelling Fundamentals",
+    "url": "/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+  },
+  "safety_note": "This lesson introduces equipment awareness. Students must not assemble or use life-support systems without direct instruction and verification by a qualified instructor.",
+  "previous_lesson": "01-fall-prevention",
+  "next_lesson": "03-chainsaw-anatomy"
+}
