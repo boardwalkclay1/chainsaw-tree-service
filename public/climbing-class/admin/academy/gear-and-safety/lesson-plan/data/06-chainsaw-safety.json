@@ -1,0 +1,134 @@
+{
+  "id": "06",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Chainsaw Safety and Hazard Awareness",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Chainsaw Safety",
+  "order": 6,
+  "description": "Understanding chainsaw hazards, safe handling principles, chain brake awareness, kickback, protective equipment, and jobsite safety.",
+  "objectives": [
+    "Identify major chainsaw hazards",
+    "Understand kickback",
+    "Understand chain brake safety",
+    "Recognize unsafe operating conditions",
+    "Understand appropriate protective equipment",
+    "Recognize falling-object hazards",
+    "Understand safe communication around chainsaw operations",
+    "Recognize when chainsaw work should stop"
+  ],
+  "sections": [
+    {
+      "heading": "Why Chainsaw Safety Matters",
+      "content": "Chainsaws are powerful cutting tools that can cause serious injury when used incorrectly or when equipment is damaged. Students learn why training, equipment inspection, and continuous attention are essential."
+    },
+    {
+      "heading": "Understanding Kickback",
+      "content": "Kickback is a sudden reaction that can occur when the moving chain encounters certain conditions, particularly near the upper portion of the guide bar tip. Students learn to recognize kickback hazards and understand the importance of approved protective features and operating procedures."
+    },
+    {
+      "heading": "Chain Brake Safety",
+      "content": "Students review the purpose of the chain brake and learn why it must be functional and used according to the manufacturer's instructions."
+    },
+    {
+      "heading": "Starting a Chainsaw",
+      "content": "Students learn why a chainsaw must be started using a manufacturer-approved method with stable support and appropriate safety precautions."
+    },
+    {
+      "heading": "Stopping a Chainsaw",
+      "content": "Students learn why operators must understand the stop control, chain brake, and safe shutdown procedures for the specific saw."
+    },
+    {
+      "heading": "Transporting a Chainsaw",
+      "content": "Students learn why moving between work areas requires attention to the saw's operating condition, chain brake, protective covers, and surrounding hazards."
+    },
+    {
+      "heading": "Maintaining Control",
+      "content": "Students learn why stable footing, approved handling techniques, and awareness of surrounding objects are important during chainsaw operations."
+    },
+    {
+      "heading": "Personal Protective Equipment",
+      "content": "Students identify appropriate protective equipment, including head, eye, face, hearing, hand, leg, and foot protection, as required by the task and applicable safety requirements."
+    },
+    {
+      "heading": "Falling Branches and Debris",
+      "content": "Tree work may expose workers to falling limbs, branches, tools, and other objects. Students learn the importance of recognizing overhead hazards and maintaining designated exclusion zones."
+    },
+    {
+      "heading": "Working Around Other Employees",
+      "content": "Students learn the importance of clear communication, maintaining appropriate separation, and preventing unauthorized entry into hazardous work areas."
+    },
+    {
+      "heading": "Electrical Hazards",
+      "content": "Students learn to recognize electrical hazards and understand that work near energized electrical equipment requires appropriate qualifications and controls."
+    },
+    {
+      "heading": "Unstable Wood",
+      "content": "Students learn that damaged, leaning, suspended, or tensioned wood can move unexpectedly and requires qualified assessment."
+    },
+    {
+      "heading": "Distractions",
+      "content": "Students discuss how phones, conversations, fatigue, and other distractions can interfere with hazard recognition and safe equipment operation."
+    },
+    {
+      "heading": "Fatigue and Complacency",
+      "content": "Students learn why fatigue and overconfidence can affect decision-making and why experience does not eliminate the need for safety procedures."
+    },
+    {
+      "heading": "When Not to Operate",
+      "content": "Students learn to stop work when equipment is damaged, safety devices malfunction, environmental conditions become unsafe, communication fails, or a task exceeds their training."
+    },
+    {
+      "heading": "Emergency Awareness",
+      "content": "Students review emergency communication, first-aid readiness, and the importance of established emergency response procedures."
+    }
+  ],
+  "equipment": [
+    "De-energized chainsaw",
+    "Manufacturer safety manual",
+    "Helmet",
+    "Eye protection",
+    "Hearing protection",
+    "Appropriate gloves",
+    "Chainsaw protective legwear",
+    "Protective footwear",
+    "Safety inspection checklist",
+    "Emergency communication equipment"
+  ],
+  "instructor_demonstration": [
+    "Identify chainsaw safety features",
+    "Explain kickback hazards using a de-energized saw",
+    "Review chain brake function",
+    "Identify appropriate protective equipment",
+    "Explain safe transportation considerations",
+    "Demonstrate hazard recognition using jobsite scenarios",
+    "Review stop-work procedures",
+    "Discuss emergency response responsibilities"
+  ],
+  "student_activities": [
+    "Identify chainsaw hazards",
+    "Explain kickback",
+    "Identify chain brake components",
+    "Recognize appropriate protective equipment",
+    "Identify falling-object hazards",
+    "Discuss jobsite communication",
+    "Recognize unsafe operating conditions",
+    "Explain when to stop work"
+  ],
+  "evaluation": {
+    "type": "Knowledge and safety observation",
+    "passing_requirements": [
+      "Identifies major chainsaw hazards",
+      "Explains kickback",
+      "Understands chain brake function",
+      "Identifies appropriate PPE",
+      "Recognizes falling-object hazards",
+      "Understands communication requirements",
+      "Recognizes unsafe conditions",
+      "Explains stop-work procedures"
+    ]
+  },
+  "safety_note": "This lesson covers safety awareness and does not authorize unsupervised chainsaw operation. Practical operation requires qualified instruction, suitable protective equipment, and task-specific safety procedures.",
+  "previous_lesson": "05-chainsaw-maintenance",
+  "next_lesson": "07-chain-sharpening-introduction"
+}
