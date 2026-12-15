@@ -1,0 +1,117 @@
+{
+  "id": "07",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Introduction to Chainsaw Chain Sharpening",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Chainsaw Maintenance",
+  "order": 7,
+  "description": "Understanding why chainsaw chains require sharpening, how to recognize dull cutters, and when sharpening or replacement is necessary.",
+  "objectives": [
+    "Understand why chain sharpness matters",
+    "Identify the cutting components of a saw chain",
+    "Recognize signs of a dull chain",
+    "Understand how dull chains affect cutting performance",
+    "Identify common sharpening tools",
+    "Understand the purpose of depth gauges",
+    "Recognize damaged chains that require replacement",
+    "Understand the importance of manufacturer sharpening specifications"
+  ],
+  "sections": [
+    {
+      "heading": "Why Chain Sharpness Matters",
+      "content": "A properly maintained saw chain cuts efficiently and helps reduce unnecessary strain on the operator and equipment. Students learn why chain condition must be checked before work."
+    },
+    {
+      "heading": "Understanding Cutting Teeth",
+      "content": "Saw chains contain cutting teeth designed to remove wood as the chain travels around the guide bar. Students identify the cutting edge, top plate, side plate, and depth gauge."
+    },
+    {
+      "heading": "What Makes a Chain Dull?",
+      "content": "Cutting teeth gradually lose sharpness through use. Contact with dirt, rocks, metal, and other unsuitable materials can also damage cutting edges."
+    },
+    {
+      "heading": "Signs of a Dull Chain",
+      "content": "Students learn to recognize fine sawdust instead of larger chips, reduced cutting performance, excessive vibration, uneven cutting, and other conditions that may indicate a dull or damaged chain."
+    },
+    {
+      "heading": "Why Forcing a Dull Chain Is Dangerous",
+      "content": "A dull chain may require additional operator effort and can contribute to poor control, fatigue, and unnecessary equipment wear."
+    },
+    {
+      "heading": "Sharpening Files",
+      "content": "Students identify round files, flat files, file guides, and other sharpening equipment. File selection must match the specific chain."
+    },
+    {
+      "heading": "Understanding Sharpening Angles",
+      "content": "Different saw chains have manufacturer-defined sharpening requirements. Students learn why filing angles must be determined from the specifications for the actual chain."
+    },
+    {
+      "heading": "Depth Gauges",
+      "content": "Depth gauges influence how much wood a cutter removes. Students learn why their condition and adjustment affect cutting performance."
+    },
+    {
+      "heading": "Uneven Cutter Wear",
+      "content": "Students learn to recognize differences in cutter condition and why uneven wear may affect how the chainsaw cuts."
+    },
+    {
+      "heading": "Sharpening Versus Replacement",
+      "content": "Some chains can be maintained through sharpening, while chains with cracks, excessive wear, damaged components, or other serious defects may require replacement."
+    },
+    {
+      "heading": "Sharpening Safety",
+      "content": "Students learn why sharpening must be performed with the saw secured against accidental startup and with appropriate protective equipment."
+    },
+    {
+      "heading": "Continuing to the Sharpening Course",
+      "content": "This lesson introduces sharpening fundamentals. Detailed sharpening instruction and practical assessment are provided in the separate Chainsaw Chain Sharpening course."
+    }
+  ],
+  "equipment": [
+    "De-energized chainsaw",
+    "New saw chain sample",
+    "Dull saw chain sample",
+    "Damaged saw chain sample",
+    "Round sharpening file",
+    "Flat file",
+    "File guide",
+    "Depth gauge tool",
+    "Manufacturer chain specifications",
+    "Protective gloves"
+  ],
+  "instructor_demonstration": [
+    "Identify cutting teeth and depth gauges",
+    "Compare sharp and dull chain samples",
+    "Show examples of damaged cutters",
+    "Identify sharpening tools",
+    "Explain manufacturer sharpening specifications",
+    "Discuss conditions requiring chain replacement"
+  ],
+  "student_activities": [
+    "Identify cutting tooth components",
+    "Recognize dull cutters",
+    "Identify sharpening tools",
+    "Explain depth gauge purpose",
+    "Locate manufacturer sharpening specifications",
+    "Recognize chains requiring replacement"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment identification",
+    "passing_requirements": [
+      "Identifies cutting tooth components",
+      "Recognizes signs of dullness",
+      "Understands why sharpness matters",
+      "Identifies sharpening tools",
+      "Explains depth gauge purpose",
+      "Recognizes damaged chains",
+      "Understands manufacturer requirements"
+    ]
+  },
+  "related_course": {
+    "title": "Chainsaw Chain Sharpening",
+    "url": "/climbing-class/admin/academy/chain-sharpening/lesson-plan/index.html"
+  },
+  "safety_note": "This lesson is introductory. Sharpening procedures require model-specific instruction, equipment secured against startup, and appropriate protective equipment.",
+  "previous_lesson": "06-chainsaw-safety",
+  "next_lesson": "08-ropes-and-lifelines"
+}
