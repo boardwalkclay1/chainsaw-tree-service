@@ -1,277 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
+  <title>Staff Dashboard | Chainsaw Clay</title>
 
-<meta
-name="viewport"
-content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101510;
+      --panel: #1b241b;
+      --border: #354535;
+      --green: #91cf65;
+      --text: #f2f5f0;
+      --muted: #b8c5b5;
+    }
 
-<title>
+    * {
+      box-sizing: border-box;
+    }
 
-Staff Dashboard | Chainsaw Clay
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+    }
 
-</title>
+    header, main, footer {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
 
-<meta
-name="description"
-content="Staff Portal for Chainsaw Clay. Manage jobs, payroll, equipment, schedules, notifications and crew communication.">
+    h1, h2 {
+      color: var(--green);
+    }
 
-<meta
-property="og:title"
-content="Chainsaw Clay Staff Portal">
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0;
+    }
 
-<meta
-property="og:description"
-content="Employee scheduling, payroll tracking, equipment management and crew communication.">
+    a, button {
+      display: inline-block;
+      background: #243024;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 15px;
+      text-decoration: none;
+      cursor: pointer;
+      font: inherit;
+    }
 
-<meta
-property="og:image"
-content="/img/climb-logo.jpg">
+    a:hover, button:hover {
+      border-color: var(--green);
+    }
 
-<meta
-property="og:type"
-content="website">
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
 
-<link
-rel="icon"
-href="/img/climb-logo.jpg">
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
 
-<link
-rel="stylesheet"
-href="/css/climb-index.css">
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      overflow-wrap: anywhere;
+    }
 
-<link
-rel="stylesheet"
-href="/staff/css/dashboard.css">
+    .card h2 {
+      margin-top: 0;
+      font-size: 20px;
+    }
 
+    .value {
+      font-size: 28px;
+      font-weight: bold;
+      color: var(--green);
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .clock-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .calendar-preview-item,
+    .notice {
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
 </head>
 
 <body>
 
-<div id="academy-watermark"></div>
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p class="muted">Employee Dashboard</p>
 
-<header id="staff-header">
-
-<img
-src="/img/climb-logo.jpg"
-class="portal-logo">
-
-<div>
-
-<h1>
-
-Staff Dashboard
-
-</h1>
-
-<p>
-
-Chainsaw Clay Operations
-
-</p>
-
-</div>
-
+  <nav>
+    <a href="/staff/">Dashboard</a>
+    <a href="/staff/pages/jobs.html">My Jobs</a>
+    <a href="/staff/pages/schedule.html">Schedule</a>
+    <a href="/staff/pages/timeclock.html">Time Clock</a>
+    <a href="/staff/pages/payroll.html">Payroll</a>
+    <a href="/staff/pages/equipment.html">Equipment</a>
+    <a href="/staff/pages/notifications.html">Notifications</a>
+    <a href="/staff/pages/messages.html">Messages</a>
+    <a href="/staff/pages/profile.html">Profile</a>
+  </nav>
 </header>
 
 <main>
 
-<section class="hero-grid">
+  <div class="dashboard-grid">
+
+    <section class="card">
+      <h2>Current Job</h2>
+
+      <div id="currentJob">
+        No job loaded
+      </div>
 
-<div class="dashboard-card">
-
-<h2>
-
-🟢 Today's Status
-
-</h2>
-
-<div id="currentStatus">
-
-Available
-
-</div>
-
-</div>
-
-<div class="dashboard-card">
-
-<h2>
-
-🌲 Current Job
-
-</h2>
-
-<div id="currentJob">
-
-No Assignment
-
-</div>
-
-</div>
-
-<div class="dashboard-card">
-
-<h2>
-
-💰 Next Payday
-
-</h2>
-
-<div id="nextPayday">
-
-Loading...
-
-</div>
-
-</div>
-
-<div class="dashboard-card">
-
-<h2>
-
-⏱ Weekly Hours
-
-</h2>
-
-<div id="weeklyHours">
-
-0.0
-
-</div>
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-🕒 Time Clock
-
-</h2>
-
-<div class="clock-actions">
-
-<button id="clockInBtn">
-
-Clock In
-
-</button>
-
-<button id="startBreakBtn">
-
-Start Break
-
-</button>
-
-<button id="endBreakBtn">
-
-End Break
-
-</button>
-
-<button id="clockOutBtn">
-
-Clock Out
-
-</button>
-
-</div>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-📅 Schedule Preview
-
-</h2>
-
-<div id="calendarPreview">
-
-</div>
-
-<a
-href="/staff/pages/calendar.html"
-class="dashboard-btn">
-
-Open Full Calendar
-
-</a>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-🧰 Assigned Equipment
-
-</h2>
-
-<div id="equipmentPreview">
-
-</div>
-
-<a
-href="/staff/pages/equipment.html"
-class="dashboard-btn">
-
-View Equipment
-
-</a>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-📬 Crew Messages
-
-</h2>
-
-<div id="messagePreview">
-
-</div>
-
-<a
-href="/staff/pages/messages.html"
-class="dashboard-btn">
-
-Open Messages
-
-</a>
-
-</section>
-
-<section class="dashboard-card">
-
-<h2>
-
-🔔 Notifications
-
-</h2>
-
-<div id="notificationPreview">
-
-</div>
-
-</section>
+      <p>
+        Assigned Jobs:
+        <strong id="jobCount">0</strong>
+      </p>
+
+      <a href="/staff/pages/jobs.html">
+        View Jobs
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Time Clock</h2>
+
+      <div class="clock-controls">
+        <button type="button" id="clockInBtn">
+          Clock In
+        </button>
+
+        <button type="button" id="clockOutBtn">
+          Clock Out
+        </button>
+
+        <button type="button" id="startBreakBtn">
+          Start Break
+        </button>
+
+        <button type="button" id="endBreakBtn">
+          End Break
+        </button>
+      </div>
+
+      <p>
+        Weekly Hours:
+        <strong id="weeklyHours">0.0</strong>
+      </p>
+
+      <a href="/staff/pages/timeclock.html">
+        Time Clock Details
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Payroll</h2>
+
+      <p>Estimated Pay</p>
+
+      <div class="value" id="estimatedPay">
+        $0.00
+      </div>
+
+      <p>
+        Next Payday:
+        <strong id="nextPayday">Not scheduled</strong>
+      </p>
+
+      <a href="/staff/pages/payroll.html">
+        View Payroll
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Schedule</h2>
+
+      <div id="calendarPreview">
+        Loading schedule...
+      </div>
+
+      <a href="/staff/pages/schedule.html">
+        Full Schedule
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Notifications</h2>
+
+      <div id="notificationPreview">
+        Loading notifications...
+      </div>
+
+      <a href="/staff/pages/notifications.html">
+        View Notifications
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Equipment</h2>
+
+      <div id="equipmentPreview">
+        Loading equipment...
+      </div>
+
+      <a href="/staff/pages/equipment.html">
+        My Equipment
+      </a>
+    </section>
+
+    <section class="card">
+      <h2>Messages</h2>
+
+      <div id="messagePreview">
+        Loading messages...
+      </div>
+
+      <a href="/staff/pages/messages.html">
+        Message Center
+      </a>
+    </section>
+
+  </div>
 
 </main>
 
-<script
-src="/staff/js/dashboard.js">
+<footer>
+  Chainsaw Clay Staff Portal
+</footer>
 
-</script>
+<script src="/staff/js/dashboard.js" defer></script>
 
 </body>
-
 </html>
