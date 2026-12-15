@@ -1,0 +1,143 @@
+{
+  "id": "11",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Hard Hats, Climbing Helmets and PPE",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Personal Protective Equipment",
+  "order": 11,
+  "description": "Understanding protective equipment used in professional tree work, including helmets, eye protection, hearing protection, chainsaw protective clothing, and equipment inspection.",
+  "objectives": [
+    "Understand why protective equipment is necessary",
+    "Identify different types of head protection",
+    "Understand arborist climbing helmets",
+    "Recognize helmet protection ratings",
+    "Understand helmet fit and retention",
+    "Identify appropriate eye and face protection",
+    "Understand hearing protection",
+    "Recognize chainsaw protective clothing",
+    "Identify appropriate footwear and gloves",
+    "Recognize damaged protective equipment",
+    "Understand when PPE must be replaced"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Personal Protective Equipment?",
+      "content": "Personal protective equipment helps reduce exposure to specific workplace hazards. Students learn why equipment must be selected for the work being performed."
+    },
+    {
+      "heading": "Why Head Protection Matters",
+      "content": "Tree workers may be exposed to falling branches, tools, and other objects. Appropriate head protection helps reduce certain impact hazards but does not eliminate the need for exclusion zones and safe work practices."
+    },
+    {
+      "heading": "Hard Hats",
+      "content": "Students learn about protective hard hats used during ground operations and other activities where head protection is required."
+    },
+    {
+      "heading": "Arborist Climbing Helmets",
+      "content": "Students examine helmets intended for climbing and work at height, including fit, retention systems, manufacturer instructions, and intended applications."
+    },
+    {
+      "heading": "Type I and Type II Protection",
+      "content": "Students learn that Type I head protection is designed primarily for impacts to the top of the head, while Type II protection addresses impacts to the top and sides."
+    },
+    {
+      "heading": "Electrical Protection Classes",
+      "content": "Students identify helmet electrical classifications, including Class G, Class E, and Class C. Students learn that Class C head protection is not intended to provide electrical protection."
+    },
+    {
+      "heading": "Chin Straps",
+      "content": "Students learn how approved retention systems help keep head protection positioned during movement. Fit and adjustment must follow manufacturer instructions."
+    },
+    {
+      "heading": "Proper Helmet Fit",
+      "content": "Students learn why head protection must fit securely without interfering with visibility, communication, or other required equipment."
+    },
+    {
+      "heading": "Eye Protection",
+      "content": "Students identify protective eyewear used against flying wood chips, dust, and other eye hazards."
+    },
+    {
+      "heading": "Face Protection",
+      "content": "Students examine face shields and other face protection used for appropriate tasks. Face shields do not automatically replace required safety eyewear."
+    },
+    {
+      "heading": "Hearing Protection",
+      "content": "Chainsaws, wood chippers, and other equipment can create significant noise exposure. Students learn about appropriate hearing protection and the importance of communication."
+    },
+    {
+      "heading": "Chainsaw Protective Legwear",
+      "content": "Students learn about chainsaw protective pants and chaps, their intended uses, limitations, and inspection requirements."
+    },
+    {
+      "heading": "Protective Footwear",
+      "content": "Students learn why footwear must provide appropriate protection, support, and traction for the working environment."
+    },
+    {
+      "heading": "Protective Gloves",
+      "content": "Students compare gloves intended for different tasks and learn why hand protection must be compatible with equipment operation."
+    },
+    {
+      "heading": "Inspecting Protective Equipment",
+      "content": "Students inspect helmets, straps, suspension systems, protective clothing, and other PPE for damage, deterioration, missing components, and manufacturer-defined retirement conditions."
+    },
+    {
+      "heading": "When to Replace PPE",
+      "content": "Students learn why equipment with significant damage, failed inspections, unknown history, or conditions identified by the manufacturer must be removed from service."
+    },
+    {
+      "heading": "PPE Does Not Replace Awareness",
+      "content": "Protective equipment is only one part of workplace safety. Students must still recognize hazards, follow procedures, and maintain awareness of their surroundings."
+    }
+  ],
+  "equipment": [
+    "Arborist climbing helmet",
+    "Protective hard hat",
+    "Helmet manufacturer documentation",
+    "Safety glasses",
+    "Face shield",
+    "Hearing protection",
+    "Chainsaw protective pants or chaps",
+    "Protective footwear",
+    "Work gloves",
+    "PPE inspection checklist",
+    "Retired PPE samples"
+  ],
+  "instructor_demonstration": [
+    "Compare hard hats and climbing helmets",
+    "Identify helmet protection markings",
+    "Explain electrical classifications",
+    "Demonstrate manufacturer-approved helmet inspection",
+    "Explain helmet retention and fit",
+    "Compare eye and face protection",
+    "Identify hearing protection",
+    "Show examples of chainsaw protective clothing",
+    "Identify damaged PPE"
+  ],
+  "student_activities": [
+    "Identify different head protection types",
+    "Locate helmet manufacturer markings",
+    "Explain helmet protection classifications",
+    "Identify appropriate PPE for different tasks",
+    "Inspect a helmet for damage",
+    "Recognize damaged protective clothing",
+    "Explain PPE limitations",
+    "Complete an equipment inspection exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies head protection types",
+      "Understands helmet ratings",
+      "Recognizes electrical classifications",
+      "Understands helmet fit and retention",
+      "Identifies appropriate protective equipment",
+      "Recognizes damaged PPE",
+      "Explains equipment limitations",
+      "Understands inspection requirements"
+    ]
+  },
+  "safety_note": "Head protection and other PPE must be selected according to the jobsite hazard assessment, applicable safety requirements, and manufacturer instructions.",
+  "previous_lesson": "10-osha-tree-work-safety",
+  "next_lesson": "12-falling-limbs"
+}
