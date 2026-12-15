@@ -1,0 +1,140 @@
+{
+  "id": "09",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Carabiners and Climbing Connectors",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Equipment",
+  "order": 9,
+  "description": "Understanding carabiner types, locking mechanisms, strength ratings, connector compatibility, and equipment inspection.",
+  "objectives": [
+    "Understand the purpose of climbing connectors",
+    "Identify carabiner components",
+    "Recognize different locking mechanisms",
+    "Understand connector strength ratings",
+    "Recognize improper loading conditions",
+    "Understand connector compatibility",
+    "Identify damaged or unsuitable connectors",
+    "Understand connector inspection requirements"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Carabiner?",
+      "content": "A carabiner is a connector used to join compatible components of a climbing system. Life-support connectors must be suitable for their intended application."
+    },
+    {
+      "heading": "Carabiner Components",
+      "content": "Students identify the frame, spine, gate, nose, locking sleeve, and other components found on different connector designs."
+    },
+    {
+      "heading": "Locking Carabiners",
+      "content": "Locking carabiners use mechanisms intended to reduce accidental gate opening. Students learn why the locking mechanism must be inspected and verified."
+    },
+    {
+      "heading": "Nonlocking Carabiners",
+      "content": "Students learn that nonlocking connectors are not automatically suitable for life-support connections and that equipment must be selected according to its approved application."
+    },
+    {
+      "heading": "Screw-Lock Connectors",
+      "content": "Screw-lock connectors use manually operated locking sleeves. Students learn the importance of verifying correct locking operation."
+    },
+    {
+      "heading": "Automatic-Locking Connectors",
+      "content": "Automatic-locking connectors use mechanisms designed to lock when the gate is released. Students learn why automatic locking does not eliminate inspection requirements."
+    },
+    {
+      "heading": "Steel and Aluminum",
+      "content": "Students compare steel and aluminum connectors, including differences in weight, construction, durability, and intended applications."
+    },
+    {
+      "heading": "Understanding Kilonewtons",
+      "content": "Connector strength ratings are commonly expressed in kilonewtons. Students learn to identify manufacturer ratings and understand that rated strength depends on loading conditions."
+    },
+    {
+      "heading": "Major-Axis Loading",
+      "content": "Students learn to recognize the intended primary loading direction of a connector."
+    },
+    {
+      "heading": "Minor-Axis Loading",
+      "content": "Students learn why loading across the connector's minor axis may substantially reduce its rated strength."
+    },
+    {
+      "heading": "Cross-Loading",
+      "content": "Cross-loading occurs when forces act across a connector in an unintended direction. Students learn to identify examples of improper connector positioning."
+    },
+    {
+      "heading": "Gate Loading",
+      "content": "Students learn why pressure or loading against a connector gate can create hazards."
+    },
+    {
+      "heading": "Connector Compatibility",
+      "content": "Students learn that a connector must be compatible with the harness, rope system, and other components it joins."
+    },
+    {
+      "heading": "Inspecting the Frame",
+      "content": "Students learn to identify cracks, deformation, corrosion, unusual wear, and other signs of connector damage."
+    },
+    {
+      "heading": "Inspecting the Gate",
+      "content": "Students learn to verify gate movement, closure, alignment, and locking operation according to manufacturer instructions."
+    },
+    {
+      "heading": "Connector Retirement",
+      "content": "Students learn why damaged, malfunctioning, unidentified, or otherwise unsuitable connectors must be removed from life-support service."
+    },
+    {
+      "heading": "Choosing the Correct Connector",
+      "content": "Students learn to evaluate intended use, manufacturer approval, compatibility, strength markings, locking requirements, and equipment condition."
+    }
+  ],
+  "equipment": [
+    "Approved locking arborist carabiners",
+    "Screw-lock connector",
+    "Automatic-locking connector",
+    "Steel connector",
+    "Aluminum connector",
+    "Nonlocking connector for comparison",
+    "Manufacturer specifications",
+    "Retired connector samples",
+    "Connector inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Identify carabiner components",
+    "Compare locking mechanisms",
+    "Explain connector strength markings",
+    "Demonstrate loading orientation using unloaded examples",
+    "Show examples of cross-loading",
+    "Identify gate-loading hazards",
+    "Demonstrate manufacturer-approved connector inspection",
+    "Compare suitable and unsuitable connectors"
+  ],
+  "student_activities": [
+    "Identify connector components",
+    "Compare locking mechanisms",
+    "Locate strength ratings",
+    "Recognize improper loading",
+    "Identify damaged connectors",
+    "Explain compatibility requirements",
+    "Complete a connector inspection exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment inspection",
+    "passing_requirements": [
+      "Identifies connector components",
+      "Understands locking mechanisms",
+      "Explains strength ratings",
+      "Recognizes cross-loading",
+      "Identifies gate-loading hazards",
+      "Understands compatibility",
+      "Recognizes damaged connectors",
+      "Explains connector inspection requirements"
+    ]
+  },
+  "related_course": {
+    "title": "Rappelling Fundamentals",
+    "url": "/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+  },
+  "safety_note": "Connectors used for life support must be approved for their intended application, compatible with connected equipment, and inspected according to manufacturer instructions.",
+  "previous_lesson": "08-ropes-and-lifelines",
+  "next_lesson": "10-osha-tree-work-safety"
+}
