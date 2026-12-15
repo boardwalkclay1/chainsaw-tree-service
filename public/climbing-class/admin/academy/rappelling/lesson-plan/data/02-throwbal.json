@@ -1,0 +1,77 @@
+{
+  "id": "02",
+  "course": "Rappelling Fundamentals",
+  "title": "Throwball and Throwline",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Equipment and Preparation",
+  "order": 2,
+  "description": "Understanding throwball equipment, tree assessment, and rope placement preparation.",
+  "objectives": [
+    "Identify throwball and throwline equipment",
+    "Understand why throwlines are used in tree climbing",
+    "Recognize suitable and unsuitable tree conditions",
+    "Understand rope placement considerations",
+    "Develop accuracy and equipment handling skills"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Throwball?",
+      "content": "A throwball is a weighted bag attached to a lightweight throwline. Arborists use this equipment to help position lines within trees."
+    },
+    {
+      "heading": "Throwline Equipment",
+      "content": "Students identify throwballs, throwlines, storage cubes, and related equipment used for line placement."
+    },
+    {
+      "heading": "Understanding the Tree",
+      "content": "Before line placement, the climber must assess the tree for visible defects, deadwood, unstable limbs, electrical hazards, and other conditions that could affect safety."
+    },
+    {
+      "heading": "Rope Placement",
+      "content": "Students learn the importance of selecting and verifying an appropriate rope path and attachment location. A successful throw does not establish that an anchor is safe."
+    },
+    {
+      "heading": "Throwline Accuracy",
+      "content": "Students develop coordination and accuracy using instructor-approved ground-level practice targets."
+    },
+    {
+      "heading": "Equipment Care",
+      "content": "Students learn to inspect throwline equipment for damage, tangles, and deterioration before use."
+    }
+  ],
+  "equipment": [
+    "Throwball",
+    "Throwline",
+    "Throwline storage cube",
+    "Helmet",
+    "Eye protection",
+    "Instructor-approved practice targets"
+  ],
+  "instructor_demonstration": [
+    "Identify throwline equipment",
+    "Demonstrate equipment inspection",
+    "Explain tree hazard assessment",
+    "Demonstrate controlled practice using ground-level targets",
+    "Explain the need for independent anchor verification"
+  ],
+  "student_activities": [
+    "Identify equipment",
+    "Inspect a throwline",
+    "Practice accuracy using ground-level targets",
+    "Identify potential tree hazards",
+    "Explain why anchor verification matters"
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical observation",
+    "passing_requirements": [
+      "Identifies required equipment",
+      "Recognizes damaged throwline equipment",
+      "Demonstrates safe ground-level handling",
+      "Identifies potential tree hazards",
+      "Understands that rope placement requires qualified assessment"
+    ]
+  },
+  "previous_lesson": "01-introduction",
+  "next_lesson": "03-harnesses"
+}
