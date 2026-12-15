@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Time Clock | Chainsaw Clay</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101510;
+  --panel: #1b241b;
+  --green: #91cf65;
+  --border: #354535;
+  --text: #f2f5f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header, main, footer {
+  max-width: 1100px;
+  margin: auto;
+  padding: 22px;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+}
+
+h1, h2, h3 {
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+a, button {
+  display: inline-block;
+  background: #243024;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+a:hover, button:hover {
+  border-color: var(--green);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.panel, .admin-card {
+  background: var(--panel);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.admin-card {
+  background: #101510;
+  padding: 15px;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.admin-card h3 {
+  margin-top: 0;
+}
+
+.admin-card p {
+  color: #b8c5b5;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: var(--panel);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 30px;
+  color: var(--green);
+  margin-top: 10px;
+}
+
+#status {
+  color: #b8c5b5;
+}
+
+footer {
+  color: #b8c5b5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p>Employee Time Clock</p>
+
+  <nav>
+    <a href="/admin/">Admin Home</a>
+    <a href="/admin/pages/staff/">Staff Overview</a>
+    <a href="/admin/pages/staff/directory.html">Directory</a>
+    <a href="/admin/pages/staff/hours.html">Hours</a>
+    <a href="/admin/pages/staff/payroll.html">Payroll</a>
+    <a href="/admin/pages/staff/assignments.html">Assignments</a>
+  </nav>
+</header>
+
+<main>
+
+<h2>Employee Time Tracking</h2>
+
+<div class="stats">
+
+  <div class="stat">
+    Active Shifts
+    <strong id="activeShiftCount">0</strong>
+  </div>
+
+  <div class="stat">
+    Completed Shifts
+    <strong id="completedShiftCount">0</strong>
+  </div>
+
+  <div class="stat">
+    Recorded Hours
+    <strong id="totalHours">0.0</strong>
+  </div>
+
+</div>
+
+<section class="panel">
+
+  <h3>Currently Clocked In</h3>
+
+  <div id="activeShifts">
+    Loading active shifts...
+  </div>
+
+</section>
+
+<section class="panel">
+
+  <h3>Time Entry History</h3>
+
+  <div id="staffHoursList">
+    Loading time records...
+  </div>
+
+</section>
+
+<button type="button" id="refreshTimeClock">
+  Refresh Time Clock
+</button>
+
+<p id="status" role="status" aria-live="polite"></p>
+
+</main>
+
+<footer>
+  Chainsaw Clay Staff Administration
+</footer>
+
+<script type="module">
+
+import {
+  loadStaffHours
+} from "/js/admin-staff.js";
+
+const status =
+  document.getElementById("status");
+
+function setText(id, value) {
+  document.getElementById(id).textContent = value;
+}
+
+function addField(card, label, value) {
+
+  const p = document.createElement("p");
+
+  p.textContent =
+    `${label}: ${value ?? "Not available"}`;
+
+  card.appendChild(p);
+
+}
+
+async function loadTimeClock() {
+
+  status.textContent =
+    "Loading time records...";
+
+  try {
+
+    const entries = await loadStaffHours();
+
+    if (!Array.isArray(entries)) {
+      throw new Error("Invalid time records");
+    }
+
+    const active = entries.filter(
+      entry => entry.clock_in && !entry.clock_out
+    );
+
+    const completed = entries.filter(
+      entry => Boolean(entry.clock_out)
+    );
+
+    const total = entries.reduce(
+      (sum, entry) => {
+        const hours = Number(entry.total_hours);
+
+        return sum + (
+          Number.isFinite(hours) && hours > 0
+            ? hours
+            : 0
+        );
+      },
+      0
+    );
+
+    setText(
+      "activeShiftCount",
+      active.length
+    );
+
+    setText(
+      "completedShiftCount",
+      completed.length
+    );
+
+    setText(
+      "totalHours",
+      total.toFixed(1)
+    );
+
+    const container =
+      document.getElementById("activeShifts");
+
+    container.replaceChildren();
+
+    if (!active.length) {
+
+      container.textContent =
+        "No employees currently clocked in.";
+
+    } else {
+
+      active.forEach(entry => {
+
+        const card = document.createElement("div");
+
+        card.className = "admin-card";
+
+        const heading = document.createElement("h3");
+
+        heading.textContent =
+          entry.staff_name ||
+          entry.user_id ||
+          "Employee";
+
+        card.appendChild(heading);
+
+        addField(
+          card,
+          "Clock In",
+          entry.clock_in
+        );
+
+        addField(
+          card,
+          "Date",
+          entry.date_worked
+        );
+
+        addField(
+          card,
+          "Job",
+          entry.event_id
+        );
+
+        container.appendChild(card);
+
+      });
+
+    }
+
+    status.textContent =
+      "Time clock records updated.";
+
+  } catch (error) {
+
+    console.error(error);
+
+    status.textContent =
+      "Unable to load time records: " + error.message;
+
+    document.getElementById(
+      "activeShifts"
+    ).textContent = "Unable to load active shifts.";
+
+  }
+
+}
+
+document.getElementById(
+  "refreshTimeClock"
+).addEventListener(
+  "click",
+  loadTimeClock
+);
+
+loadTimeClock();
+
+</script>
+
+</body>
+</html>
