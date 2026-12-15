@@ -1,0 +1,126 @@
+{
+  "id": "13",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Jobsite Distractions and Situational Awareness",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Jobsite Safety",
+  "order": 13,
+  "description": "Understanding how distractions, poor communication, fatigue, and complacency contribute to dangerous conditions during professional tree service operations.",
+  "objectives": [
+    "Understand situational awareness",
+    "Identify common jobsite distractions",
+    "Recognize the dangers of cellphone use",
+    "Understand why hearing warnings is important",
+    "Recognize hazards involving distracted ground workers",
+    "Understand the importance of communication",
+    "Recognize fatigue and complacency",
+    "Understand how changing conditions affect safety",
+    "Recognize when work must stop"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Situational Awareness?",
+      "content": "Situational awareness means recognizing what is happening around you, understanding potential hazards, and anticipating how conditions may change."
+    },
+    {
+      "heading": "Why Awareness Matters in Tree Work",
+      "content": "Tree service operations involve moving equipment, falling branches, suspended loads, cutting tools, and workers performing different tasks. Students learn why continuous awareness is essential."
+    },
+    {
+      "heading": "Cellphone Distractions",
+      "content": "Students discuss how texting, browsing social media, recording videos, and taking calls can divert attention from active work hazards."
+    },
+    {
+      "heading": "Headphones and Music",
+      "content": "Students learn why personal audio devices may interfere with hearing warnings, equipment sounds, and communication between workers."
+    },
+    {
+      "heading": "Conversations During Hazardous Work",
+      "content": "Unnecessary conversations can distract workers from equipment operation, overhead activity, and instructions. Students learn to prioritize safety communication."
+    },
+    {
+      "heading": "Ground Crew Awareness",
+      "content": "Ground personnel must remain aware of climber positions, overhead operations, equipment movement, and designated exclusion zones."
+    },
+    {
+      "heading": "Watching the Climber",
+      "content": "Students learn why ground crews must maintain effective communication and awareness of climber activity without entering hazardous areas."
+    },
+    {
+      "heading": "Communication Failures",
+      "content": "Students examine situations where workers cannot hear or understand instructions. Work must stop when essential safety communication is lost."
+    },
+    {
+      "heading": "Fatigue",
+      "content": "Physical exhaustion, insufficient rest, heat exposure, and demanding work can affect attention and decision-making."
+    },
+    {
+      "heading": "Complacency",
+      "content": "Repeatedly performing familiar tasks can cause workers to overlook hazards. Students learn why experience does not eliminate the need for inspections and safety procedures."
+    },
+    {
+      "heading": "Overconfidence",
+      "content": "Students discuss how attempting tasks beyond their training, rushing, or ignoring warning signs can create unnecessary risk."
+    },
+    {
+      "heading": "Changing Jobsite Conditions",
+      "content": "Weather, equipment movement, changing tree conditions, and repositioning workers can introduce new hazards requiring reassessment."
+    },
+    {
+      "heading": "Maintaining a Safe Work Area",
+      "content": "Students learn why clear communication, organized equipment, designated work zones, and attention to surrounding activity support safer operations."
+    },
+    {
+      "heading": "Recognizing When to Stop",
+      "content": "Students learn to stop work when distractions, communication failures, fatigue, unauthorized personnel, or changing conditions make the task unsafe."
+    },
+    {
+      "heading": "Building Good Safety Habits",
+      "content": "Students discuss how preparation, communication, hazard recognition, and consistent attention contribute to professional tree work."
+    }
+  ],
+  "equipment": [
+    "Jobsite safety checklist",
+    "Communication equipment",
+    "Sample jobsite diagrams",
+    "Exclusion-zone markers",
+    "Hazard identification photographs",
+    "Emergency communication plan"
+  ],
+  "instructor_demonstration": [
+    "Explain situational awareness",
+    "Identify common distractions",
+    "Discuss cellphone and headphone hazards",
+    "Demonstrate communication scenarios",
+    "Explain ground crew responsibilities",
+    "Identify changing jobsite hazards",
+    "Discuss fatigue and complacency",
+    "Review stop-work procedures"
+  ],
+  "student_activities": [
+    "Identify distractions in example scenarios",
+    "Recognize communication failures",
+    "Explain ground crew awareness",
+    "Identify fatigue-related hazards",
+    "Discuss complacency",
+    "Recognize changing conditions",
+    "Practice stop-work communication",
+    "Complete a situational awareness exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and safety observation",
+    "passing_requirements": [
+      "Explains situational awareness",
+      "Identifies common distractions",
+      "Recognizes communication hazards",
+      "Understands ground crew responsibilities",
+      "Recognizes fatigue and complacency",
+      "Identifies changing conditions",
+      "Explains stop-work procedures"
+    ]
+  },
+  "safety_note": "Students must remain attentive to active operations and follow established communication and exclusion-zone procedures. Distracted or impaired workers must not continue hazardous tasks.",
+  "previous_lesson": "12-falling-limbs",
+  "next_lesson": "14-final-evaluation"
+}
