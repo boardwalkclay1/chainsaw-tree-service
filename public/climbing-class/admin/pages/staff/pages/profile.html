@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employee Profiles | Chainsaw Clay</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101510;
+  --panel: #1b241b;
+  --green: #91cf65;
+  --border: #354535;
+  --text: #f2f5f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header, main, footer {
+  max-width: 1100px;
+  margin: auto;
+  padding: 22px;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+}
+
+h1, h2, h3 {
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+a, button {
+  display: inline-block;
+  background: #243024;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+a:hover, button:hover {
+  border-color: var(--green);
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.panel {
+  background: var(--panel);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  background: #101510;
+  color: white;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.profile-item {
+  background: #101510;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.profile-item strong {
+  display: block;
+  color: var(--green);
+  margin-bottom: 8px;
+}
+
+#status {
+  color: #b8c5b5;
+}
+
+footer {
+  color: #b8c5b5;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p>Employee Profiles</p>
+
+  <nav>
+    <a href="/admin/">Admin Home</a>
+    <a href="/admin/pages/staff/">Staff Overview</a>
+    <a href="/admin/pages/staff/directory.html">Directory</a>
+    <a href="/admin/pages/staff/assignments.html">Assignments</a>
+    <a href="/admin/pages/staff/timeclock.html">Time Clock</a>
+  </nav>
+</header>
+
+<main>
+
+<h2>Employee Profile Management</h2>
+
+<section class="panel">
+
+  <h3>Select Employee</h3>
+
+  <label for="employeeSelect">
+    Staff Member
+  </label>
+
+  <select id="employeeSelect">
+    <option value="">Loading employees...</option>
+  </select>
+
+  <button type="button" id="refreshProfiles">
+    Refresh Employees
+  </button>
+
+</section>
+
+<section class="panel">
+
+  <h3>Employee Information</h3>
+
+  <div class="profile-grid">
+
+    <div class="profile-item">
+      <strong>Employee ID</strong>
+      <span id="profileId">Not selected</span>
+    </div>
+
+    <div class="profile-item">
+      <strong>Full Name</strong>
+      <span id="profileName">Not selected</span>
+    </div>
+
+    <div class="profile-item">
+      <strong>Email</strong>
+      <span id="profileEmail">Not selected</span>
+    </div>
+
+    <div class="profile-item">
+      <strong>Phone</strong>
+      <span id="profilePhone">Not selected</span>
+    </div>
+
+    <div class="profile-item">
+      <strong>Position</strong>
+      <span id="profileRole">Not selected</span>
+    </div>
+
+    <div class="profile-item">
+      <strong>Employment Status</strong>
+      <span id="profileStatus">Not selected</span>
+    </div>
+
+  </div>
+
+</section>
+
+<p id="status" role="status" aria-live="polite"></p>
+
+</main>
+
+<footer>
+  Chainsaw Clay Staff Administration
+</footer>
+
+<script type="module">
+
+import {
+  loadStaff
+} from "/js/admin-staff.js";
+
+const employeeSelect =
+  document.getElementById("employeeSelect");
+
+const status =
+  document.getElementById("status");
+
+let employees = [];
+
+function setText(id, value) {
+  document.getElementById(id).textContent =
+    value ?? "Not available";
+}
+
+function showEmployee(employee) {
+  setText("profileId", employee?.id);
+  setText("profileName", employee?.name);
+  setText("profileEmail", employee?.email);
+  setText("profilePhone", employee?.phone);
+  setText("profileRole", employee?.role);
+  setText("profileStatus", employee?.status);
+}
+
+async function loadProfiles() {
+
+  status.textContent = "Loading employees...";
+
+  try {
+
+    const result = await loadStaff();
+
+    if (!Array.isArray(result)) {
+      throw new Error("Invalid employee data");
+    }
+
+    employees = result;
+
+    employeeSelect.replaceChildren();
+
+    const placeholder =
+      new Option("Select Employee", "");
+
+    employeeSelect.add(placeholder);
+
+    employees.forEach(employee => {
+
+      const option = new Option(
+        employee.name || employee.id,
+        employee.id
+      );
+
+      employeeSelect.add(option);
+
+    });
+
+    const requestedId =
+      new URLSearchParams(location.search)
+        .get("userId");
+
+    if (
+      requestedId &&
+      employees.some(e => String(e.id) === requestedId)
+    ) {
+      employeeSelect.value = requestedId;
+    }
+
+    updateProfile();
+
+    status.textContent =
+      `${employees.length} employee records loaded.`;
+
+  } catch (error) {
+
+    console.error(error);
+
+    status.textContent =
+      "Unable to load employees: " + error.message;
+
+  }
+}
+
+function updateProfile() {
+
+  const employee = employees.find(
+    e => String(e.id) === employeeSelect.value
+  );
+
+  showEmployee(employee || null);
+
+}
+
+employeeSelect.addEventListener(
+  "change",
+  updateProfile
+);
+
+document.getElementById(
+  "refreshProfiles"
+).addEventListener(
+  "click",
+  loadProfiles
+);
+
+loadProfiles();
+
+</script>
+
+</body>
+</html>
