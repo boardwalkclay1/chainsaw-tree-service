@@ -1,0 +1,104 @@
+{
+  "id": "09",
+  "course": "Rappelling Fundamentals",
+  "title": "Body Position and Center of Gravity",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Movement and Descent",
+  "order": 9,
+  "description": "Understanding balance, body positioning, center of gravity, and controlled movement during arborist rappelling.",
+  "objectives": [
+    "Understand center of gravity",
+    "Recognize how body position affects balance",
+    "Understand the relationship between the climber and the rope system",
+    "Recognize uncontrolled movement",
+    "Understand the role of foot placement",
+    "Identify hazards during movement around trees",
+    "Understand the importance of communication and instructor supervision"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Center of Gravity?",
+      "content": "The center of gravity is the approximate point through which the combined weight of a body acts. Students learn how changes in body position affect balance and stability."
+    },
+    {
+      "heading": "Center of Gravity in Rappelling",
+      "content": "During rope-supported movement, the climber's body position interacts with the harness, rope system, and surrounding environment. Students learn why balance and stable positioning matter."
+    },
+    {
+      "heading": "Understanding Body Position",
+      "content": "Students examine how posture, body orientation, and movement affect stability. The instructor explains positioning considerations for the specific equipment and training environment."
+    },
+    {
+      "heading": "The Role of the Harness",
+      "content": "Students learn how harness design, adjustment, and approved attachment points influence supported body position."
+    },
+    {
+      "heading": "Foot Placement",
+      "content": "Students learn to recognize suitable and unsuitable foot contact surfaces and understand how slipping or losing contact can affect stability."
+    },
+    {
+      "heading": "Moving Away From the Tree",
+      "content": "Students discuss why a climber may need to maintain clearance from the trunk or obstacles during descent. Any practical demonstration of moving away from the tree must be conducted using an instructor-approved system with appropriate protection."
+    },
+    {
+      "heading": "Understanding Pendulum Movement",
+      "content": "Students learn how a suspended climber may swing when body position or loading changes and why the surrounding environment must be assessed."
+    },
+    {
+      "heading": "Recognizing Uncontrolled Movement",
+      "content": "Students identify unexpected swinging, rotation, slipping, or loss of stable positioning as conditions requiring immediate instructor attention."
+    },
+    {
+      "heading": "Body Position and Friction",
+      "content": "Students discuss how body movement and changing loads can influence the behavior of a rope-supported system."
+    },
+    {
+      "heading": "Communication During Descent",
+      "content": "Students learn the importance of clear communication, agreed stop-work signals, and maintaining awareness of other people in the work area."
+    },
+    {
+      "heading": "Maintaining Control",
+      "content": "Students learn that controlled descent requires appropriate equipment, correct system configuration, stable positioning, and continuous attention to changing conditions."
+    }
+  ],
+  "equipment": [
+    "Approved arborist harness",
+    "Compatible climbing rope",
+    "Instructor-approved training system",
+    "Helmet",
+    "Appropriate footwear",
+    "Ground-level balance demonstration equipment",
+    "Safety inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Explain center of gravity",
+    "Demonstrate balance concepts at ground level",
+    "Identify stable and unstable positioning examples",
+    "Discuss body clearance around trees",
+    "Explain pendulum hazards",
+    "Review communication and stop-work procedures"
+  ],
+  "student_activities": [
+    "Identify center-of-gravity concepts",
+    "Discuss stable body positioning",
+    "Recognize slipping and swinging hazards",
+    "Identify obstacles around a simulated descent area",
+    "Practice communication signals",
+    "Explain when to stop an activity"
+  ],
+  "evaluation": {
+    "type": "Knowledge and instructor observation",
+    "passing_requirements": [
+      "Explains center of gravity",
+      "Recognizes unstable positioning",
+      "Identifies movement hazards",
+      "Understands the role of harness fit",
+      "Recognizes pendulum hazards",
+      "Demonstrates clear communication"
+    ]
+  },
+  "safety_note": "Elevated body-positioning and descent exercises require qualified direct supervision, an approved life-support system, suitable backup protection, and a site-specific rescue plan.",
+  "previous_lesson": "08-friction",
+  "next_lesson": "10-descent"
+}
