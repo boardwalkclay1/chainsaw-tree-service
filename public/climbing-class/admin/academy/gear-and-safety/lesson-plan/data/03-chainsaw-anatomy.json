@@ -1,0 +1,136 @@
+{
+  "id": "03",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Chainsaw Anatomy and Fundamentals",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Chainsaw Fundamentals",
+  "order": 3,
+  "description": "Introduction to chainsaws, their major components, engine displacement, guide bars, chains, and built-in safety features.",
+  "objectives": [
+    "Understand what a chainsaw is",
+    "Identify major chainsaw components",
+    "Understand engine displacement",
+    "Recognize the purpose of a guide bar",
+    "Understand the function of a saw chain",
+    "Identify chainsaw safety features",
+    "Understand chain lubrication",
+    "Recognize the importance of equipment inspection"
+  ],
+  "sections": [
+    {
+      "heading": "What Is a Chainsaw?",
+      "content": "A chainsaw is a portable power tool that uses a motor-driven cutting chain moving around a guide bar. Chainsaws are used for tree removal, pruning, cutting wood, and other approved applications."
+    },
+    {
+      "heading": "Gas and Electric Chainsaws",
+      "content": "Students compare gasoline-powered and electric chainsaws, including their power sources, maintenance considerations, and intended applications."
+    },
+    {
+      "heading": "Understanding Engine CC",
+      "content": "Cubic centimeters (cc) describe the displacement of a gasoline engine. Students learn that engine displacement is one factor related to engine characteristics, but does not independently establish cutting performance or determine a suitable bar length."
+    },
+    {
+      "heading": "The Guide Bar",
+      "content": "The guide bar supports and guides the cutting chain. Students identify the bar tip, rails, groove, and other relevant components."
+    },
+    {
+      "heading": "The Saw Chain",
+      "content": "The saw chain contains cutting teeth, drive links, and connecting components. Students learn how the chain travels around the guide bar."
+    },
+    {
+      "heading": "The Drive Sprocket",
+      "content": "The drive sprocket transfers power from the saw's drive system to the cutting chain. Students learn why sprocket condition and compatibility matter."
+    },
+    {
+      "heading": "The Chain Brake",
+      "content": "The chain brake is a safety mechanism designed to stop chain movement under specified conditions. Students learn to identify the brake and understand its role in chainsaw safety."
+    },
+    {
+      "heading": "Throttle and Throttle Interlock",
+      "content": "Students identify the throttle control and throttle interlock and learn why these components must function correctly."
+    },
+    {
+      "heading": "The Front and Rear Handles",
+      "content": "Students identify the chainsaw handles and learn why approved operating procedures require secure control of the saw."
+    },
+    {
+      "heading": "The Chain Tensioner",
+      "content": "The chain tensioner allows adjustment of chain tension according to the manufacturer's instructions. Students learn why incorrect tension creates hazards."
+    },
+    {
+      "heading": "Bar Nuts and Fasteners",
+      "content": "Students identify the fasteners securing the guide bar and learn why they must be checked and tightened according to the manufacturer's specifications."
+    },
+    {
+      "heading": "Chain Lubrication",
+      "content": "The chain lubrication system supplies oil to the guide bar and chain. Students learn why lubrication is necessary and why the oil system must be checked."
+    },
+    {
+      "heading": "Air Filter",
+      "content": "Gasoline-powered chainsaws use air filters to help prevent debris from entering the engine. Students learn why proper maintenance matters."
+    },
+    {
+      "heading": "Muffler and Exhaust",
+      "content": "Students identify the muffler and exhaust system and recognize heat, noise, and exhaust-related hazards."
+    },
+    {
+      "heading": "Chainsaw Safety Features",
+      "content": "Students identify the chain brake, hand guards, throttle interlock, chain catcher, and other safety components present on the training saw."
+    },
+    {
+      "heading": "Pre-Use Inspection",
+      "content": "Students learn to check controls, chain condition, chain tension, bar condition, fasteners, lubrication, and safety devices according to the manufacturer's instructions."
+    },
+    {
+      "heading": "Understanding Bar and Chain Compatibility",
+      "content": "Students are introduced to chain pitch, gauge, drive-link count, and manufacturer-approved bar and chain combinations. Detailed compatibility instruction follows in the next lesson."
+    }
+  ],
+  "equipment": [
+    "Instructor-approved chainsaw",
+    "De-energized chainsaw for classroom demonstration",
+    "Guide bar samples",
+    "Saw chain samples",
+    "Manufacturer instruction manuals",
+    "Chainsaw component identification chart",
+    "Appropriate protective equipment",
+    "Inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Identify major chainsaw components using a de-energized saw",
+    "Explain engine displacement",
+    "Identify the guide bar and chain",
+    "Explain the purpose of the drive sprocket",
+    "Identify the chain brake and throttle controls",
+    "Explain the chain tensioner",
+    "Identify bar fasteners",
+    "Explain the lubrication system",
+    "Review the manufacturer's pre-use inspection requirements"
+  ],
+  "student_activities": [
+    "Identify chainsaw components",
+    "Explain the purpose of the guide bar",
+    "Identify cutting chain components",
+    "Explain engine displacement",
+    "Identify safety features",
+    "Recognize damaged or missing components",
+    "Locate manufacturer specifications",
+    "Complete a component identification exercise"
+  ],
+  "evaluation": {
+    "type": "Knowledge and equipment identification",
+    "passing_requirements": [
+      "Identifies major chainsaw components",
+      "Explains the purpose of the guide bar",
+      "Recognizes chain components",
+      "Understands engine displacement",
+      "Identifies chainsaw safety features",
+      "Understands pre-use inspection requirements",
+      "Recognizes equipment requiring maintenance"
+    ]
+  },
+  "safety_note": "Classroom equipment identification should use a fully shut-down and secured saw. Powered operation, maintenance, and cutting require separate supervised instruction using the specific manufacturer's procedures.",
+  "previous_lesson": "02-rappelling-equipment",
+  "next_lesson": "04-bars-and-chains"
+}
