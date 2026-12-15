@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Notifications | Chainsaw Clay</title>
+
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #101510;
+  --panel: #1b241b;
+  --border: #354535;
+  --green: #91cf65;
+  --text: #f2f5f0;
+  --muted: #b8c5b5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header, main, footer {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: var(--green);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+a, button {
+  display: inline-block;
+  background: #243024;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 11px 15px;
+  text-decoration: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+a:hover, button:hover {
+  border-color: var(--green);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+.notification-card {
+  background: #121912;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.notification-card h3 {
+  margin-top: 0;
+}
+
+.notification-card.unread {
+  border-left: 4px solid var(--green);
+}
+
+.notification-date {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.stat {
+  background: #121912;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.stat strong {
+  display: block;
+  color: var(--green);
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#notificationStatus {
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Chainsaw Clay</h1>
+  <p>Staff Notifications</p>
+
+  <nav>
+    <a href="/staff/">Dashboard</a>
+    <a href="/staff/pages/jobs.html">My Jobs</a>
+    <a href="/staff/pages/schedule.html">Schedule</a>
+    <a href="/staff/pages/messages.html">Messages</a>
+    <a href="/staff/pages/profile.html">Profile</a>
+  </nav>
+</header>
+
+<main>
+
+<h2>My Notifications</h2>
+
+<section class="panel">
+
+  <div class="stats">
+
+    <div class="stat">
+      Total Notifications
+      <strong id="notificationCount">0</strong>
+    </div>
+
+    <div class="stat">
+      Unread Notifications
+      <strong id="unreadCount">0</strong>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="panel">
+
+  <h3>Notification Center</h3>
+
+  <div class="controls">
+
+    <button type="button" id="showAllNotifications">
+      All
+    </button>
+
+    <button type="button" id="showUnreadNotifications">
+      Unread
+    </button>
+
+    <button type="button" id="markAllRead">
+      Mark All Read
+    </button>
+
+  </div>
+
+  <div id="notificationList">
+    Loading notifications...
+  </div>
+
+</section>
+
+<button type="button" id="refreshNotifications">
+  Refresh Notifications
+</button>
+
+<p
+  id="notificationStatus"
+  role="status"
+  aria-live="polite"
+></p>
+
+</main>
+
+<footer>
+  Chainsaw Clay Staff Portal
+</footer>
+
+<script src="/staff/js/notifications.js" defer></script>
+
+</body>
+</html>
