@@ -1,20 +1,34 @@
 "use strict";
 
 /*
-=========================================
+==================================================
 CHAINSAW CLAY CLIMBING ACADEMY
-SHARED LESSON CONTROLLER
-=========================================
+MAIN LESSON CONTROLLER
+
+Controls:
+- Rappelling Fundamentals
+- Gear & Safety
+- Future Academy Courses
+
+Each course can have its own JS controller.
+All courses share the academy CSS.
+==================================================
 */
+
+import {
+  initializeGearAndSafety
+} from "../gear-and-safety/gear-and-safety-lessons.js";
+
+// ==================================================
+// CONFIGURATION
+// ==================================================
 
 const ACADEMY = "/climbing-class/admin/academy";
 
 const COURSES = {
 
   rappelling: {
-
     title: "Rappelling Fundamentals",
-
     path: `${ACADEMY}/rappelling/lesson-plan`,
 
     lessons: [
@@ -30,71 +44,31 @@ const COURSES = {
       ["10-descent", "Controlled Descent"],
       ["11-evaluation", "Final Evaluation"]
     ]
-
   },
 
-  "safety-equipment": {
-
-    title: "Safety & Equipment Fundamentals",
-
-    path: `${ACADEMY}/safety-equipment/lesson-plan`,
-
-    lessons: [
-      ["01-safety-fundamentals", "Tree Climbing Safety"],
-      ["02-ppe", "Personal Protective Equipment"],
-      ["03-harnesses", "Harnesses & Saddles"],
-      ["04-ropes", "Climbing Ropes & Lifelines"],
-      ["05-carabiners", "Carabiners & Connectors"],
-      ["06-climbing-equipment", "Climbing Equipment"],
-      ["07-equipment-inspection", "Equipment Inspection"],
-      ["08-jobsite-hazards", "Jobsite Hazards"],
-      ["09-emergency-response", "Emergency Response"],
-      ["10-final-evaluation", "Final Safety Evaluation"]
-    ]
-
+  "gear-and-safety": {
+    title: "Tree Work Safety & Equipment",
+    path: `${ACADEMY}/gear-and-safety/lesson-plan`,
+    controller: initializeGearAndSafety
   }
 
 };
 
+// ==================================================
+// HELPERS
+// ==================================================
+
 const $ = id => document.getElementById(id);
 
-const params = new URLSearchParams(window.location.search);
+const params = new URLSearchParams(
+  window.location.search
+);
 
-/*
-=========================================
-COURSE DETECTION
-=========================================
-*/
-
-function getCourseId() {
-
-  const requested = params.get("course");
-
-  if (requested && COURSES[requested]) {
-    return requested;
-  }
-
-  const pathname = window.location.pathname;
-
-  if (pathname.includes("/safety-equipment/")) {
-    return "safety-equipment";
-  }
-
-  return "rappelling";
-
-}
-
-function getCourse() {
-  return COURSES[getCourseId()];
-}
-
-/*
-=========================================
-ELEMENT HELPERS
-=========================================
-*/
-
-function createElement(tag, className = "", text = "") {
+function createElement(
+  tag,
+  className = "",
+  text = ""
+) {
 
   const element = document.createElement(tag);
 
@@ -105,7 +79,6 @@ function createElement(tag, className = "", text = "") {
   element.textContent = text;
 
   return element;
-
 }
 
 function renderList(parent, items) {
@@ -125,12 +98,18 @@ function renderList(parent, items) {
   });
 
   parent.append(list);
-
 }
 
 function renderSection(parent, title, content) {
 
-  if (!content) return;
+  if (
+    content === undefined ||
+    content === null ||
+    content === "" ||
+    (Array.isArray(content) && !content.length)
+  ) {
+    return;
+  }
 
   const section = createElement(
     "section",
@@ -154,20 +133,51 @@ function renderSection(parent, title, content) {
   }
 
   parent.append(section);
-
 }
 
-/*
-=========================================
-COURSE INDEX
-=========================================
-*/
+// ==================================================
+// COURSE DETECTION
+// ==================================================
+
+function getCourseId() {
+
+  const requested = params.get("course");
+
+  if (requested && COURSES[requested]) {
+    return requested;
+  }
+
+  const pathname = window.location.pathname;
+
+  if (pathname.includes("/gear-and-safety/")) {
+    return "gear-and-safety";
+  }
+
+  if (pathname.includes("/rappelling/")) {
+    return "rappelling";
+  }
+
+  return null;
+}
+
+function getCourse() {
+
+  const id = getCourseId();
+
+  return id ? COURSES[id] : null;
+}
+
+// ==================================================
+// COURSE INDEX
+// ==================================================
 
 function renderCourseIndex(course) {
 
   const container = $("lessonList");
 
-  if (!container) return;
+  if (!container || !course.lessons) {
+    return;
+  }
 
   container.replaceChildren();
 
@@ -193,7 +203,11 @@ function renderCourseIndex(course) {
         `LESSON ${String(index + 1).padStart(2, "0")}`
       ),
 
-      createElement("h3", "", title),
+      createElement(
+        "h3",
+        "",
+        title
+      ),
 
       createElement(
         "span",
@@ -206,14 +220,11 @@ function renderCourseIndex(course) {
     container.append(link);
 
   });
-
 }
 
-/*
-=========================================
-LOAD LESSON JSON
-=========================================
-*/
+// ==================================================
+// LOAD LESSON JSON
+// ==================================================
 
 async function loadLesson(course, lessonId) {
 
@@ -232,7 +243,7 @@ async function loadLesson(course, lessonId) {
   if (!response.ok) {
 
     throw new Error(
-      `Unable to load lesson: ${response.status}`
+      `Unable to load lesson (${response.status}).`
     );
 
   }
@@ -248,20 +259,19 @@ async function loadLesson(course, lessonId) {
   }
 
   return data;
-
 }
 
-/*
-=========================================
-DISPLAY LESSON
-=========================================
-*/
+// ==================================================
+// LESSON CONTENT
+// ==================================================
 
 function renderLesson(data, course, lessonId) {
 
   const container = $("lessonContent");
 
-  if (!container) return;
+  if (!container) {
+    return;
+  }
 
   container.replaceChildren();
 
@@ -297,11 +307,15 @@ function renderLesson(data, course, lessonId) {
 
   container.append(header);
 
+  // LEARNING OBJECTIVES
+
   renderSection(
     container,
     "Learning Objectives",
     data.objectives
   );
+
+  // LESSON INFORMATION
 
   if (Array.isArray(data.sections)) {
 
@@ -309,13 +323,15 @@ function renderLesson(data, course, lessonId) {
 
       renderSection(
         container,
-        item.heading,
-        item.content
+        item.heading || "Lesson Topic",
+        item.content || ""
       );
 
     });
 
   }
+
+  // EQUIPMENT
 
   renderSection(
     container,
@@ -323,17 +339,23 @@ function renderLesson(data, course, lessonId) {
     data.equipment
   );
 
+  // INSTRUCTOR MATERIAL
+
   renderSection(
     container,
     "Instructor Demonstration",
     data.instructor_demonstration
   );
 
+  // STUDENT ACTIVITIES
+
   renderSection(
     container,
     "Student Activities",
     data.student_activities
   );
+
+  // EVALUATION
 
   if (data.evaluation) {
 
@@ -345,13 +367,15 @@ function renderLesson(data, course, lessonId) {
 
   }
 
+  // EVALUATION CATEGORIES
+
   if (Array.isArray(data.evaluation_categories)) {
 
     data.evaluation_categories.forEach(category => {
 
       renderSection(
         container,
-        category.category,
+        category.category || "Evaluation",
         category.criteria
       );
 
@@ -359,37 +383,100 @@ function renderLesson(data, course, lessonId) {
 
   }
 
-  if (data.safety_note) {
+  // GRADING
+
+  if (data.grading) {
 
     renderSection(
       container,
-      "Safety Notice",
-      data.safety_note
+      "Completion Requirements",
+      data.grading.completion_requirements
+    );
+
+    renderSection(
+      container,
+      "Reassessment",
+      data.grading.reassessment
     );
 
   }
 
-  renderNavigation(course, lessonId);
+  // CONTINUING EDUCATION
 
+  if (data.continuing_education) {
+
+    renderSection(
+      container,
+      "Continuing Education",
+      data.continuing_education.recommended_topics
+    );
+
+  }
+
+  // RELATED COURSE
+
+  if (
+    data.related_course &&
+    data.related_course.url
+  ) {
+
+    const section = createElement(
+      "section",
+      "lesson-section"
+    );
+
+    section.append(
+      createElement("h2", "", "Related Course")
+    );
+
+    const link = createElement(
+      "a",
+      "resource-btn",
+      data.related_course.title || "View Course"
+    );
+
+    link.href = data.related_course.url;
+
+    section.append(link);
+
+    container.append(section);
+
+  }
+
+  // SAFETY NOTICE
+
+  renderSection(
+    container,
+    "Safety Notice",
+    data.safety_note
+  );
+
+  // NAVIGATION
+
+  renderNavigation(course, lessonId);
 }
 
-/*
-=========================================
-LESSON NAVIGATION
-=========================================
-*/
+// ==================================================
+// PREVIOUS / NEXT NAVIGATION
+// ==================================================
 
 function renderNavigation(course, lessonId) {
 
   const container = $("lessonNavigation");
 
-  if (!container) return;
+  if (!container) {
+    return;
+  }
 
   container.replaceChildren();
 
   const index = course.lessons.findIndex(
     ([id]) => id === lessonId
   );
+
+  if (index === -1) {
+    return;
+  }
 
   const courseId = getCourseId();
 
@@ -407,8 +494,9 @@ function renderNavigation(course, lessonId) {
       `&lesson=${encodeURIComponent(id)}`;
 
     return link;
-
   }
+
+  // PREVIOUS
 
   if (index > 0) {
 
@@ -421,6 +509,8 @@ function renderNavigation(course, lessonId) {
 
   }
 
+  // COURSE HOME
+
   const home = createElement(
     "a",
     "nav-btn",
@@ -431,10 +521,9 @@ function renderNavigation(course, lessonId) {
 
   container.append(home);
 
-  if (
-    index >= 0 &&
-    index < course.lessons.length - 1
-  ) {
+  // NEXT
+
+  if (index < course.lessons.length - 1) {
 
     container.append(
       makeLink(
@@ -444,18 +533,13 @@ function renderNavigation(course, lessonId) {
     );
 
   }
-
 }
 
-/*
-=========================================
-INITIALIZE
-=========================================
-*/
+// ==================================================
+// Rappelling CONTROLLER
+// ==================================================
 
-async function initializeLessons() {
-
-  const course = getCourse();
+async function initializeRappelling(course) {
 
   const title = $("courseTitle");
 
@@ -486,14 +570,68 @@ async function initializeLessons() {
 
   } catch (error) {
 
-    console.error(error);
+    console.error(
+      "Rappelling Lesson Error:",
+      error
+    );
 
     $("lessonContent").textContent =
       error.message;
 
   }
-
 }
+
+// ==================================================
+// MAIN ACADEMY CONTROLLER
+// ==================================================
+
+async function initializeLessons() {
+
+  const courseId = getCourseId();
+
+  const course = getCourse();
+
+  if (!course) {
+
+    const container =
+      $("lessonContent") ||
+      $("lessonList");
+
+    if (container) {
+      container.textContent =
+        "Select an academy course.";
+    }
+
+    return;
+  }
+
+  switch (courseId) {
+
+    case "rappelling":
+
+      await initializeRappelling(course);
+
+      break;
+
+    case "gear-and-safety":
+
+      await initializeGearAndSafety();
+
+      break;
+
+    default:
+
+      console.warn(
+        "Unknown academy course:",
+        courseId
+      );
+
+  }
+}
+
+// ==================================================
+// START
+// ==================================================
 
 if (document.readyState === "loading") {
 
