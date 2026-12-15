@@ -1,0 +1,122 @@
+{
+  "id": "10",
+  "course": "Rappelling Fundamentals",
+  "title": "Controlled Descent",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Practical Rappelling",
+  "order": 10,
+  "description": "Instructor-led training in controlled rope descent, Blake's hitch awareness, body positioning, communication, and descent safety.",
+  "objectives": [
+    "Understand the principles of controlled descent",
+    "Recognize the relationship between gravity and friction",
+    "Understand the role of Blake's hitch during descent",
+    "Recognize stable and unstable body positioning",
+    "Understand movement away from the tree",
+    "Recognize hazards during descent",
+    "Demonstrate safe communication and stop-work awareness"
+  ],
+  "sections": [
+    {
+      "heading": "What Is Controlled Descent?",
+      "content": "Controlled descent is the managed downward movement of a climber using an appropriate rope-supported system. The goal is predictable movement while maintaining stability and awareness of surrounding hazards."
+    },
+    {
+      "heading": "Preparing for Descent",
+      "content": "Before practical training, the instructor verifies equipment condition, system compatibility, suitable anchorage, environmental hazards, student readiness, and rescue arrangements."
+    },
+    {
+      "heading": "Understanding the Climbing System",
+      "content": "Students review how the harness, lifeline, carabiners, knots, and other approved components function together. The complete system must be inspected and approved before use."
+    },
+    {
+      "heading": "Blake's Hitch During Descent",
+      "content": "Students review how Blake's hitch contributes friction to an approved climbing system. The instructor discusses the importance of consistent hitch behavior, correct dressing, rope compatibility, and recognizing unexpected movement."
+    },
+    {
+      "heading": "Gravity and Friction",
+      "content": "Gravity acts on the climber while friction and other protective components influence movement. Students learn why friction can change with rope condition, loading, and environmental factors."
+    },
+    {
+      "heading": "Body Position",
+      "content": "Students review how posture, harness fit, and body orientation affect balance during rope-supported movement."
+    },
+    {
+      "heading": "Center of Gravity",
+      "content": "Students learn how shifting body weight changes balance and may affect the relationship between the climber, rope system, and tree."
+    },
+    {
+      "heading": "Moving Away From the Tree",
+      "content": "Students discuss controlled movement away from the trunk, including the hazards of swinging, rotation, slipping, and contacting obstacles. The instructor determines which movements are appropriate for the supervised training environment."
+    },
+    {
+      "heading": "Foot Contact and Stability",
+      "content": "Students learn to recognize unsuitable contact surfaces, unstable footing, and conditions that may cause loss of balance."
+    },
+    {
+      "heading": "Descent Awareness",
+      "content": "Students learn to monitor changing conditions, maintain communication, recognize unexpected system behavior, and follow the instructor's stop-work directions."
+    },
+    {
+      "heading": "Completing a Descent",
+      "content": "Students learn the importance of remaining attentive until the activity has ended and the instructor confirms that the student and equipment are secure."
+    },
+    {
+      "heading": "Emergency Situations",
+      "content": "Students review how to recognize a developing emergency, communicate the problem, and follow the established site-specific emergency response plan."
+    }
+  ],
+  "equipment": [
+    "Approved arborist climbing harness",
+    "Compatible climbing lifeline",
+    "Approved locking connectors",
+    "Instructor-approved friction hitch system",
+    "Helmet",
+    "Appropriate footwear",
+    "Additional protective equipment required by the site assessment",
+    "Equipment inspection checklist",
+    "Emergency communication equipment",
+    "Site-specific rescue equipment"
+  ],
+  "instructor_demonstration": [
+    "Review the complete climbing system",
+    "Conduct the site safety briefing",
+    "Explain equipment and anchor verification",
+    "Demonstrate body-position concepts using a controlled training setup",
+    "Discuss Blake's hitch behavior and friction",
+    "Explain hazards associated with movement away from the tree",
+    "Demonstrate communication and stop-work procedures",
+    "Supervise practical descent only after verifying student readiness and appropriate protective systems"
+  ],
+  "student_activities": [
+    "Identify components of the descent system",
+    "Explain the relationship between gravity and friction",
+    "Identify potential descent hazards",
+    "Explain center-of-gravity concepts",
+    "Recognize unstable positioning",
+    "Demonstrate communication signals",
+    "Complete instructor-approved supervised practical activities",
+    "Participate in a post-training safety discussion"
+  ],
+  "evaluation": {
+    "type": "Knowledge and supervised practical observation",
+    "passing_requirements": [
+      "Identifies the components of the climbing system",
+      "Explains controlled descent principles",
+      "Understands Blake's hitch function",
+      "Recognizes equipment and environmental hazards",
+      "Demonstrates stable behavior under instructor supervision",
+      "Follows communication procedures",
+      "Responds correctly to stop-work instructions",
+      "Completes the approved practical assessment"
+    ],
+    "result_options": [
+      "pass",
+      "needs_practice",
+      "not_assessed"
+    ]
+  },
+  "safety_note": "Elevated descent requires direct supervision by a qualified instructor, equipment-specific procedures, suitable protection, and a documented rescue plan. Students must not perform unsupervised descent based solely on this lesson.",
+  "previous_lesson": "09-body-position",
+  "next_lesson": "11-evaluation"
+}
