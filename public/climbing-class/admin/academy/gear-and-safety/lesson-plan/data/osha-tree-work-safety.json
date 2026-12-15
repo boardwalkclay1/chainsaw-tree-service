@@ -1,0 +1,117 @@
+{
+  "id": "10",
+  "course": "Tree Work Safety & Equipment",
+  "title": "OSHA and Tree Work Safety",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Safety Standards",
+  "order": 10,
+  "description": "Understanding OSHA, workplace safety responsibilities, hazard assessments, and safety practices used in professional tree service operations.",
+  "objectives": [
+    "Understand what OSHA is",
+    "Understand why OSHA regulations matter",
+    "Recognize employer and employee safety responsibilities",
+    "Identify common tree work hazards",
+    "Understand workplace hazard assessments",
+    "Recognize fall and falling-object hazards",
+    "Understand electrical hazard awareness",
+    "Recognize the importance of personal protective equipment",
+    "Understand stop-work procedures",
+    "Recognize the importance of emergency preparation"
+  ],
+  "sections": [
+    {
+      "heading": "What Is OSHA?",
+      "content": "The Occupational Safety and Health Administration establishes and enforces workplace safety and health requirements. Students learn how OSHA regulations relate to professional tree care operations."
+    },
+    {
+      "heading": "Why OSHA Matters",
+      "content": "Tree service operations involve hazards such as falls, falling branches, chainsaws, heavy equipment, and electrical exposure. Students learn why safety requirements, training, and hazard prevention are important."
+    },
+    {
+      "heading": "Employer Responsibilities",
+      "content": "Students learn about employer responsibilities involving workplace hazard assessment, appropriate protective equipment, employee training, and compliance with applicable safety requirements."
+    },
+    {
+      "heading": "Employee Responsibilities",
+      "content": "Students discuss following safety procedures, using required protective equipment, reporting unsafe conditions, and communicating hazards to supervisors."
+    },
+    {
+      "heading": "Understanding OSHA Standards",
+      "content": "Students are introduced to applicable workplace safety standards and learn how to locate official OSHA guidance. Requirements depend on the type of work being performed."
+    },
+    {
+      "heading": "Jobsite Hazard Assessments",
+      "content": "Before work begins, hazards involving trees, terrain, equipment, electrical lines, weather, and surrounding structures must be evaluated."
+    },
+    {
+      "heading": "Fall Prevention",
+      "content": "Students review the importance of suitable climbing equipment, verified anchorage, appropriate work positioning, training, and emergency preparation."
+    },
+    {
+      "heading": "Falling-Object Hazards",
+      "content": "Falling branches, tools, and tree sections can endanger workers below. Students learn about exclusion zones, overhead awareness, and communication between climbers and ground crews."
+    },
+    {
+      "heading": "Electrical Hazards",
+      "content": "Students learn to recognize electrical lines and other energized equipment. Work involving electrical hazards requires appropriate qualifications and protective procedures."
+    },
+    {
+      "heading": "Personal Protective Equipment",
+      "content": "Students review why protective equipment must be selected for the hazards of the task and inspected before use."
+    },
+    {
+      "heading": "Stop-Work Responsibility",
+      "content": "Students learn to recognize unsafe conditions, notify the appropriate person, and stop work until hazards have been addressed."
+    },
+    {
+      "heading": "Emergency Preparation",
+      "content": "Students learn why jobsite emergency plans should identify communication methods, emergency contacts, first-aid arrangements, and rescue responsibilities."
+    },
+    {
+      "heading": "Safety Is Everyone's Responsibility",
+      "content": "Students discuss how clear communication, consistent procedures, and attention to changing conditions contribute to a safer workplace."
+    }
+  ],
+  "equipment": [
+    "Current OSHA safety references",
+    "Jobsite hazard assessment checklist",
+    "Personal protective equipment samples",
+    "Equipment inspection checklist",
+    "Emergency response plan",
+    "Sample jobsite safety briefing"
+  ],
+  "instructor_demonstration": [
+    "Explain OSHA's role in workplace safety",
+    "Identify common tree service hazards",
+    "Review a sample hazard assessment",
+    "Demonstrate a jobsite safety briefing",
+    "Discuss unsafe work scenarios",
+    "Explain stop-work communication",
+    "Review emergency responsibilities"
+  ],
+  "student_activities": [
+    "Identify workplace hazards",
+    "Locate an OSHA tree care safety resource",
+    "Complete a sample hazard assessment",
+    "Identify unsafe working conditions",
+    "Discuss employer and employee responsibilities",
+    "Practice reporting a safety concern",
+    "Explain when work should stop"
+  ],
+  "evaluation": {
+    "type": "Knowledge and safety assessment",
+    "passing_requirements": [
+      "Explains OSHA's purpose",
+      "Recognizes major tree work hazards",
+      "Understands hazard assessments",
+      "Identifies appropriate safety responsibilities",
+      "Recognizes unsafe conditions",
+      "Explains stop-work procedures",
+      "Understands emergency preparation"
+    ]
+  },
+  "safety_note": "This lesson introduces OSHA safety principles and does not replace the applicable regulations, employer safety program, or required practical training.",
+  "previous_lesson": "09-carabiners-and-connectors",
+  "next_lesson": "11-hard-hats-and-ppe"
+}
