@@ -1,0 +1,126 @@
+{
+  "id": "12",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Falling Limbs and Overhead Hazards",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Jobsite Hazard Awareness",
+  "order": 12,
+  "description": "Understanding the dangers of falling branches, suspended limbs, overhead equipment, and poor communication during professional tree service operations.",
+  "objectives": [
+    "Understand why falling objects are dangerous",
+    "Recognize deadwood and unstable branches",
+    "Identify hanging limbs and overhead hazards",
+    "Understand designated drop zones",
+    "Recognize hazards involving ground personnel",
+    "Understand communication between climbers and ground crews",
+    "Recognize changing jobsite conditions",
+    "Understand the importance of continuous awareness",
+    "Recognize when work must stop",
+    "Understand emergency communication"
+  ],
+  "sections": [
+    {
+      "heading": "Understanding Falling-Object Hazards",
+      "content": "Tree care workers may be exposed to falling branches, tree sections, tools, and other materials. Students learn why overhead hazards must be identified before work begins."
+    },
+    {
+      "heading": "Deadwood",
+      "content": "Dead branches may be weakened or unstable. Students learn to identify visible deadwood and understand why its condition requires qualified assessment."
+    },
+    {
+      "heading": "Hanging Limbs",
+      "content": "Branches suspended in trees may move unexpectedly. Students learn why hanging limbs must be treated as potential hazards."
+    },
+    {
+      "heading": "Unstable Tree Sections",
+      "content": "Students learn to recognize visible cracks, decay, damaged unions, and other conditions that may affect the stability of tree sections."
+    },
+    {
+      "heading": "Understanding Drop Zones",
+      "content": "A drop zone is an area designated to keep people clear of falling material during overhead operations. Students learn why exclusion zones must be established and maintained."
+    },
+    {
+      "heading": "Ground Crew Awareness",
+      "content": "Ground personnel must remain aware of overhead operations and avoid entering hazardous areas without appropriate authorization and communication."
+    },
+    {
+      "heading": "Climber Communication",
+      "content": "Students learn why climbers and ground workers need clear verbal or visual communication before and during overhead work."
+    },
+    {
+      "heading": "Warning Signals",
+      "content": "Students learn the importance of agreed warning signals, acknowledging instructions, and ensuring that workers understand when an overhead hazard exists."
+    },
+    {
+      "heading": "Falling Tools",
+      "content": "Tools and equipment used above ground level may create falling-object hazards. Students learn about appropriate tool control and equipment security."
+    },
+    {
+      "heading": "Changing Weather",
+      "content": "Wind and other changing weather conditions may affect branches, suspended materials, and worker stability. Students learn why conditions must be reassessed."
+    },
+    {
+      "heading": "Distractions",
+      "content": "Phones, conversations, fatigue, and loss of attention can interfere with hazard recognition. Students discuss why continuous awareness is important."
+    },
+    {
+      "heading": "Complacency",
+      "content": "Experience does not eliminate risk. Students learn why familiar jobs still require inspections, communication, and consistent safety practices."
+    },
+    {
+      "heading": "When to Stop Work",
+      "content": "Students learn to stop and notify the crew when an unstable object is discovered, someone enters a hazardous area, communication fails, or conditions become unsafe."
+    },
+    {
+      "heading": "Emergency Awareness",
+      "content": "Students review emergency communication procedures, first-aid readiness, and the importance of following the established jobsite emergency plan."
+    }
+  ],
+  "equipment": [
+    "Jobsite hazard assessment checklist",
+    "Protective helmet",
+    "Communication equipment",
+    "Exclusion-zone markers",
+    "Sample jobsite diagrams",
+    "Photographs of deadwood",
+    "Photographs of hanging limbs",
+    "Emergency response plan"
+  ],
+  "instructor_demonstration": [
+    "Identify overhead hazards using photographs",
+    "Explain deadwood and hanging-limb hazards",
+    "Demonstrate a simulated jobsite hazard assessment",
+    "Explain exclusion-zone boundaries",
+    "Demonstrate climber and ground-crew communication",
+    "Discuss falling-tool hazards",
+    "Explain stop-work procedures",
+    "Review emergency communication responsibilities"
+  ],
+  "student_activities": [
+    "Identify overhead hazards in photographs",
+    "Recognize unstable tree conditions",
+    "Identify a simulated drop zone",
+    "Explain ground-crew responsibilities",
+    "Practice communication signals",
+    "Recognize distraction hazards",
+    "Identify changing jobsite conditions",
+    "Explain when work must stop"
+  ],
+  "evaluation": {
+    "type": "Knowledge and hazard recognition",
+    "passing_requirements": [
+      "Identifies falling-object hazards",
+      "Recognizes deadwood",
+      "Recognizes hanging-limb hazards",
+      "Understands drop-zone boundaries",
+      "Explains climber and ground-crew communication",
+      "Recognizes distraction hazards",
+      "Understands stop-work procedures",
+      "Explains emergency awareness"
+    ]
+  },
+  "safety_note": "Practical tree work involving overhead hazards requires qualified site assessment, appropriate exclusion zones, clear communication, and task-specific safety procedures.",
+  "previous_lesson": "11-hard-hats-and-ppe",
+  "next_lesson": "13-jobsite-distractions"
+}
