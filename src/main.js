@@ -1,3 +1,10 @@
+/*
+=================================================
+CHAINSAW CLAY
+SYSTEM MODULE LOADER
+=================================================
+*/
+
 import * as auth
 from "./modules/auth.js";
 
@@ -40,66 +47,68 @@ from "./modules/certificates.js";
 import * as equipment
 from "./modules/equipment.js";
 
-window.auth = auth;
+/*
+=================================================
+SYSTEM MODULE REGISTRY
+=================================================
+*/
 
-window.clients = clients;
-
-window.students = students;
-
-window.payments = payments;
-
-window.messages = messages;
-
-window.dashboard = dashboard;
-
-window.calendar = calendar;
-
-window.notifications = notifications;
-
-window.employees = employees;
-
-window.sales = sales;
-
-window.payroll = payroll;
-
-window.progress = progress;
-
-window.certificates = certificates;
-
-window.equipment = equipment;
-
-console.log(
-  "Chainsaw Clay System Loaded"
-);
-
-console.log({
-
+const modules = {
   auth,
-
   clients,
-
   students,
-
   payments,
-
   messages,
-
   dashboard,
-
   calendar,
-
   notifications,
-
   employees,
-
   sales,
-
   payroll,
-
   progress,
-
   certificates,
-
   equipment
+};
 
-});
+/*
+=================================================
+BROWSER GLOBALS
+=================================================
+*/
+
+if (typeof window !== "undefined") {
+
+  Object.assign(window, modules);
+
+  window.chainsawClay = modules;
+
+  console.log(
+    "Chainsaw Clay System Loaded"
+  );
+
+}
+
+/*
+=================================================
+MODULE EXPORTS
+=================================================
+*/
+
+export {
+  auth,
+  clients,
+  students,
+  payments,
+  messages,
+  dashboard,
+  calendar,
+  notifications,
+  employees,
+  sales,
+  payroll,
+  progress,
+  certificates,
+  equipment
+};
+
+export default modules;
