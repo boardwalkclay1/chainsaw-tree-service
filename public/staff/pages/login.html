@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>Staff Login | Chainsaw Clay</title>
+
+  <meta
+    name="description"
+    content="Chainsaw Clay employee portal login."
+  >
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101510;
+      --panel: #1b241b;
+      --border: #354535;
+      --green: #91cf65;
+      --text: #f2f5f0;
+      --muted: #b8c5b5;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .login-container {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .login-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 35px 25px;
+      text-align: center;
+    }
+
+    .logo {
+      font-size: 45px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: var(--green);
+      margin: 0 0 10px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-bottom: 30px;
+      line-height: 1.6;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-bottom: 8px;
+      color: var(--muted);
+    }
+
+    input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    input:focus {
+      outline: 2px solid var(--green);
+      outline-offset: 2px;
+    }
+
+    button {
+      width: 100%;
+      padding: 15px;
+      background: var(--green);
+      color: #101510;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #a7e47d;
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid white;
+      outline-offset: 3px;
+    }
+
+    #loginStatus {
+      margin-top: 20px;
+      min-height: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .links {
+      margin-top: 25px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .links a {
+      color: var(--green);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="login-container">
+
+    <main class="login-card">
+
+      <div class="logo">🌲</div>
+
+      <h1>Chainsaw Clay</h1>
+
+      <p class="subtitle">
+        Employee Portal
+        <br>
+        Staff Sign In
+      </p>
+
+      <form id="loginForm">
+
+        <label for="loginEmail">
+          Email Address
+        </label>
+
+        <input
+          type="email"
+          id="loginEmail"
+          name="email"
+          autocomplete="username"
+          placeholder="Enter your email"
+          required
+        >
+
+        <button
+          type="submit"
+          id="loginBtn"
+        >
+          Employee Sign In
+        </button>
+
+      </form>
+
+      <p
+        id="loginStatus"
+        role="status"
+        aria-live="polite"
+      ></p>
+
+      <div class="links">
+
+        <a href="/">
+          Return to Website
+        </a>
+
+      </div>
+
+    </main>
+
+    <footer>
+      Chainsaw Clay's Tree Service
+      <br>
+      Authorized Employees Only
+    </footer>
+
+  </div>
+
+  <script
+    type="module"
+    src="/staff/js/auth.js"
+  ></script>
+
+</body>
+</html>
