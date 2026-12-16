@@ -1,3 +1,10 @@
+/*
+=================================================
+CHAINSAW CLAY
+MAIN CLOUDFLARE WORKER
+=================================================
+*/
+
 import * as calendar from "./modules/calendar.js";
 import * as notifications from "./modules/notifications.js";
 import * as employees from "./modules/employees.js";
@@ -7,6 +14,10 @@ import * as progress from "./modules/progress.js";
 import * as certificates from "./modules/certificates.js";
 import * as equipment from "./modules/equipment.js";
 import * as forms from "./modules/forms-worker.js";
+
+import {
+  handleStaffApi
+} from "./modules/staff-worker.js";
 
 export default {
 
@@ -22,13 +33,29 @@ export default {
       {
         status,
         headers: {
-          "Content-Type":
-          "application/json"
+          "Content-Type": "application/json",
+          "Cache-Control": "no-store"
         }
       }
     );
 
     try {
+
+      /*
+      =========================================
+      STAFF AND ADMIN API
+      =========================================
+      */
+
+      if (
+        url.pathname.startsWith("/api/staff/") ||
+        url.pathname.startsWith("/api/admin/")
+      ) {
+        return await handleStaffApi(
+          request,
+          env
+        );
+      }
 
       /*
       =========================================
@@ -42,7 +69,7 @@ export default {
       ) {
 
         const payload =
-        await request.json();
+          await request.json();
 
         return json(
           await forms.processForm(
@@ -65,9 +92,7 @@ export default {
       ) {
 
         return json(
-          await forms.getEstimates(
-            env
-          )
+          await forms.getEstimates(env)
         );
 
       }
@@ -84,9 +109,7 @@ export default {
       ) {
 
         return json(
-          await forms.getAcademyApplications(
-            env
-          )
+          await forms.getAcademyApplications(env)
         );
 
       }
@@ -103,9 +126,7 @@ export default {
       ) {
 
         return json(
-          await forms.getWoodworkCommissions(
-            env
-          )
+          await forms.getWoodworkCommissions(env)
         );
 
       }
@@ -133,7 +154,7 @@ export default {
       ) {
 
         const data =
-        await request.json();
+          await request.json();
 
         return json(
           await calendar.createEvent(
@@ -158,9 +179,7 @@ export default {
         return json(
           await notifications.getNotifications(
             env,
-            url.searchParams.get(
-              "userId"
-            )
+            url.searchParams.get("userId")
           )
         );
 
@@ -180,13 +199,17 @@ export default {
         return json(
           await employees.getAssignedJobs(
             env,
-            url.searchParams.get(
-              "userId"
-            )
+            url.searchParams.get("userId")
           )
         );
 
       }
+
+      /*
+      =========================================
+      CLOCK IN
+      =========================================
+      */
 
       if (
         url.pathname === "/api/clock-in" &&
@@ -202,13 +225,19 @@ export default {
 
       }
 
+      /*
+      =========================================
+      CLOCK OUT
+      =========================================
+      */
+
       if (
         url.pathname === "/api/clock-out" &&
         request.method === "POST"
       ) {
 
         const data =
-        await request.json();
+          await request.json();
 
         return json(
           await employees.clockOut(
@@ -281,9 +310,7 @@ export default {
         return json(
           await progress.getProgress(
             env,
-            url.searchParams.get(
-              "userId"
-            )
+            url.searchParams.get("userId")
           )
         );
 
@@ -303,9 +330,7 @@ export default {
         return json(
           await certificates.getUserCertificates(
             env,
-            url.searchParams.get(
-              "userId"
-            )
+            url.searchParams.get("userId")
           )
         );
 
@@ -323,9 +348,7 @@ export default {
       ) {
 
         return json(
-          await equipment.getEquipment(
-            env
-          )
+          await equipment.getEquipment(env)
         );
 
       }
@@ -342,14 +365,13 @@ export default {
       ) {
 
         const { results } =
-
-        await env.DB_chainsaw
-        .prepare(`
-          SELECT *
-          FROM reviews
-          ORDER BY id DESC
-        `)
-        .all();
+          await env.DB_chainsaw
+            .prepare(`
+              SELECT *
+              FROM reviews
+              ORDER BY id DESC
+            `)
+            .all();
 
         return json(results);
 
@@ -367,42 +389,42 @@ export default {
       ) {
 
         const form =
-        await request.formData();
+          await request.formData();
 
         const name =
-        form.get("name");
+          form.get("name");
 
         const email =
-        form.get("email");
+          form.get("email");
 
         const stars =
-        parseInt(
-          form.get("stars")
-        );
+          parseInt(
+            form.get("stars")
+          );
 
         const text =
-        form.get("text");
+          form.get("text");
 
         await env.DB_chainsaw
-        .prepare(`
-          INSERT INTO reviews (
+          .prepare(`
+            INSERT INTO reviews (
+              name,
+              email,
+              stars,
+              text
+            )
+            VALUES (?, ?, ?, ?)
+          `)
+          .bind(
             name,
             email,
             stars,
             text
           )
-          VALUES (?, ?, ?, ?)
-        `)
-        .bind(
-          name,
-          email,
-          stars,
-          text
-        )
-        .run();
+          .run();
 
         return json({
-          success:true
+          success: true
         });
 
       }
@@ -414,74 +436,84 @@ export default {
       */
 
       if (
-        url.pathname === "/api/dashboard"
+        url.pathname === "/api/dashboard" &&
+        request.method === "GET"
       ) {
 
         const estimates =
-        await env.DB_chainsaw
-        .prepare(`
-          SELECT COUNT(*) total
-          FROM estimate_requests
-        `)
-        .first();
+          await env.DB_chainsaw
+            .prepare(`
+              SELECT COUNT(*) total
+              FROM estimate_requests
+            `)
+            .first();
 
         const academy =
-        await env.DB_chainsaw
-        .prepare(`
-          SELECT COUNT(*) total
-          FROM academy_applications
-        `)
-        .first();
+          await env.DB_chainsaw
+            .prepare(`
+              SELECT COUNT(*) total
+              FROM academy_applications
+            `)
+            .first();
 
         const commissions =
-        await env.DB_chainsaw
-        .prepare(`
-          SELECT COUNT(*) total
-          FROM woodwork_commissions
-        `)
-        .first();
+          await env.DB_chainsaw
+            .prepare(`
+              SELECT COUNT(*) total
+              FROM woodwork_commissions
+            `)
+            .first();
 
         const reviews =
-        await env.DB_chainsaw
-        .prepare(`
-          SELECT COUNT(*) total
-          FROM reviews
-        `)
-        .first();
+          await env.DB_chainsaw
+            .prepare(`
+              SELECT COUNT(*) total
+              FROM reviews
+            `)
+            .first();
 
         return json({
 
           estimates:
-          estimates?.total || 0,
+            estimates?.total || 0,
 
           academy:
-          academy?.total || 0,
+            academy?.total || 0,
 
           commissions:
-          commissions?.total || 0,
+            commissions?.total || 0,
 
           reviews:
-          reviews?.total || 0
+            reviews?.total || 0
 
         });
 
       }
 
+      /*
+      =========================================
+      NOT FOUND
+      =========================================
+      */
+
       return json(
         {
-          error:"Not Found"
+          error: "Not Found"
         },
         404
       );
 
-    }
+    } catch (error) {
 
-    catch(error) {
+      console.error(
+        "Chainsaw Clay Worker Error:",
+        error
+      );
 
       return json(
         {
-          success:false,
-          error:error.message
+          success: false,
+          error: error.message
         },
         500
       );
