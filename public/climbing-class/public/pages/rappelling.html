@@ -2,111 +2,98 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Professional Rappelling Academy | Chainsaw Clay</title>
+<meta charset="UTF-8">
 
-    <meta
-        name="description"
-        content="Professional arborist rappelling instruction, rope systems, Blake's hitch, controlled descents and tree climbing safety."
-    >
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1">
 
-    <meta property="og:title" content="Professional Rappelling Academy | Chainsaw Clay">
+<title>
 
-    <meta
-        property="og:description"
-        content="Learn rappelling fundamentals, climbing equipment, friction, knots and controlled descent."
-    >
+🧗 Professional Rappelling Academy | Chainsaw Clay
 
-    <meta
-        property="og:image"
-        content="https://chainsawclay.com/climbing-class/public/img/rappel.jpg"
-    >
+</title>
 
-    <meta property="og:type" content="website">
+<meta
+name="description"
+content="Professional arborist rappelling instruction, aerial rope systems, controlled descents, emergency procedures and canopy movement.">
 
-    <meta
-        property="og:url"
-        content="https://chainsawclay.com/climbing-class/public/pages/rappelling.html"
-    >
+<meta
+property="og:title"
+content="Professional Rappelling Academy | Chainsaw Clay">
 
-    <link
-        rel="stylesheet"
-        href="/climbing-class/public/css/climb-index.css"
-    >
+<meta
+property="og:description"
+content="Learn professional rappelling, aerial movement, emergency descents, work positioning and arborist rope systems.">
 
-    <link
-        rel="stylesheet"
-        href="/climbing-class/admin/academy/css/lessons.css"
-    >
+<meta
+property="og:image"
+content="https://chainsawclay.com/climbing-class/public/img/rappel.jpg">
 
-    <style>
-        .hero-video {
-            width: 100%;
-            max-height: 650px;
-            object-fit: cover;
-            border-radius: 24px;
-            border: 3px solid #ff7b00;
-        }
+<meta
+property="og:type"
+content="website">
 
-        .module-video {
-            width: 100%;
-            height: 260px;
-            display: block;
-            object-fit: cover;
-            border-radius: 14px;
-            background: #000;
-        }
+<meta
+property="og:url"
+content="https://chainsawclay.com/climbing-class/public/pages/rappelling.html">
 
-        .training-card {
-            background: linear-gradient(
-                180deg,
-                rgba(25,25,25,.98),
-                rgba(0,0,0,.96)
-            );
-            border-radius: 18px;
-            padding: 18px;
-            border: 2px solid #ff7b00;
-        }
+<link
+rel="stylesheet"
+href="/climbing-class/public/css/climb-index.css">
 
-        #rappelling-lessons {
-            max-width: 1250px;
-            margin: 40px auto;
-        }
+<style>
 
-        #rappelling-lessons h2 {
-            color: #00c853;
-            text-align: center;
-        }
+.hero-video{
 
-        #rappelling-lessons .lesson-grid {
-            margin-top: 25px;
-        }
+  width:100%;
 
-        #rappelling-lessons .lesson-card {
-            background: #111;
-            border: 2px solid #00c853;
-            border-radius: 16px;
-            padding: 22px;
-            color: #fff;
-            text-decoration: none;
-        }
+  max-height:650px;
 
-        #rappelling-lessons .lesson-card:hover {
-            border-color: #ff7b00;
-            box-shadow: 0 0 18px rgba(0,200,83,.3);
-        }
+  object-fit:cover;
 
-        #rappelling-lessons .lesson-card h3 {
-            color: #00c853;
-        }
+  border-radius:24px;
 
-        #rappelling-lessons .lesson-number,
-        #rappelling-lessons .lesson-arrow {
-            color: #ff7b00;
-        }
-    </style>
+  border:3px solid #ff7b00;
+
+}
+
+.module-video{
+
+  width:100%;
+
+  height:260px;
+
+  display:block;
+
+  object-fit:cover;
+
+  border-radius:14px;
+
+  background:#000;
+
+}
+
+.training-card{
+
+  background:
+  linear-gradient(
+    180deg,
+    rgba(25,25,25,.98),
+    rgba(0,0,0,.96)
+  );
+
+  border-radius:18px;
+
+  padding:18px;
+
+  border:2px solid #ff7b00;
+
+}
+
+</style>
+
 </head>
 
 <body>
@@ -115,383 +102,461 @@
 
 <header id="compact-header">
 
-    <button
-        type="button"
-        id="header-menu-button"
-        aria-label="Open navigation menu"
-        aria-controls="sidebar"
-        aria-expanded="false"
-        style="background:none;border:0;padding:0;cursor:pointer;"
-    >
-        <img
-            src="/img/climb-logo.jpg"
-            id="header-logo"
-            alt="Chainsaw Clay Climbing Academy"
-        >
-    </button>
+<img
+src="/img/climb-logo.jpg"
+id="header-logo"
+onclick="toggleSidebar()">
 
-    <div id="header-text">
-        <h1>Professional Rappelling Academy</h1>
-        <p>Controlled Descents • Rope Systems • Arborist Training</p>
-    </div>
+<div id="header-text">
+
+<h1>
+
+Professional Rappelling Academy
+
+</h1>
+
+<p>
+
+Controlled Descents • Rope Systems • Arborist Training
+
+</p>
+
+</div>
 
 </header>
 
-<nav id="sidebar" aria-label="Climbing Academy Navigation">
+<nav id="sidebar">
 
-    <button
-        id="sidebar-close"
-        type="button"
-        aria-label="Close navigation menu"
-    >
-        ✕
-    </button>
+<div id="sidebar-close">
+✕
+</div>
 
-    <a href="/climbing-class/public/index.html">Home</a>
+<a href="/climbing-class/public/index.html">Home</a>
 
-    <a href="/climbing-class/public/pages/classes.html">Classes</a>
+<a href="/climbing-class/public/pages/classes.html">Classes</a>
 
-    <a href="/climbing-class/public/pages/pricing.html">Pricing</a>
+<a href="/climbing-class/public/pages/pricing.html">Pricing</a>
 
-    <a href="/climbing-class/public/pages/videos.html">Video Library</a>
+<a href="/climbing-class/public/pages/videos.html">Video Library</a>
 
-    <a href="#rappelling-lessons">Rappelling Lessons</a>
+<a href="/climbing-class/public/pages/contact.html">Contact</a>
 
-    <a href="/climbing-class/public/pages/contact.html">Contact</a>
-
-    <a href="/climbing-class/public/app/pages/index.html">Open Training App</a>
+<a href="/climbing-class/public/app/pages/index.html">Open Training App</a>
 
 </nav>
 
 <div class="overlay">
 
-    <!-- INTRODUCTION -->
-
-    <section class="intro-section">
-
-        <h2>Professional Arborist Rappelling</h2>
-
-        <p>
-            Learn controlled aerial descents,
-            rope systems, friction management,
-            Blake's hitch, the bowline knot,
-            work positioning and safe movement
-            through professional tree climbing instruction.
-        </p>
-
-    </section>
-
-    <!-- FEATURED VIDEO -->
-
-    <section class="section">
-
-        <h2>🎥 Featured Training</h2>
-
-        <video
-            class="hero-video"
-            controls
-            muted
-            loop
-            autoplay
-            playsinline
-            preload="metadata"
-        >
-            <source
-                src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/home"
-                type="video/mp4"
-            >
-            Your browser does not support video playback.
-        </video>
-
-    </section>
-
-    <!-- TRAINING MODULES -->
-
-    <section class="section">
-
-        <h2>Training Modules</h2>
-
-        <div class="category-grid">
-
-            <div class="training-card">
-
-                <h3>🧗 Equipment & Safety Systems</h3>
-
-                <video
-                    class="module-video autoplay-video"
-                    muted
-                    loop
-                    playsinline
-                    preload="none"
-                >
-                    <source
-                        src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/chainsaw/look-climb.mov"
-                        type="video/quicktime"
-                    >
-                </video>
-
-                <ul>
-                    <li>Equipment Inspection</li>
-                    <li>Anchor Systems</li>
-                    <li>PPE Requirements</li>
-                    <li>Safety Procedures</li>
-                </ul>
-
-            </div>
-
-            <div class="training-card">
-
-                <h3>🪢 Controlled Descents</h3>
-
-                <video
-                    class="module-video autoplay-video"
-                    muted
-                    loop
-                    playsinline
-                    preload="none"
-                >
-                    <source
-                        src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/orange-slide"
-                        type="video/mp4"
-                    >
-                </video>
+<section class="intro-section">
 
-                <ul>
-                    <li>Blake's Hitch</li>
-                    <li>Friction Control</li>
-                    <li>Body Positioning</li>
-                    <li>Descent Management</li>
-                </ul>
+<h2>
 
-            </div>
+Professional Arborist Rappelling
 
-            <div class="training-card">
+</h2>
 
-                <h3>⚡ Advanced Rope Movement</h3>
+<p>
 
-                <video
-                    class="module-video autoplay-video"
-                    muted
-                    loop
-                    playsinline
-                    preload="none"
-                >
-                    <source
-                        src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/walk-down"
-                        type="video/mp4"
-                    >
-                </video>
+Learn controlled aerial descents,
+rope systems,
+friction management,
+emergency procedures,
+work positioning
+and canopy movement.
 
-                <ul>
-                    <li>Advanced Techniques</li>
-                    <li>Canopy Movement</li>
-                    <li>Efficiency Systems</li>
-                    <li>Professional Flow</li>
-                </ul>
+</p>
 
-            </div>
+</section>
 
-            <div class="training-card">
+<section class="section">
 
-                <h3>🚨 Rescue Procedures</h3>
+<h2>
 
-                <img
-                    src="/climbing-class/public/img/crane-close.jpg"
-                    alt="Tree work equipment and rescue training"
-                    style="width:100%;height:260px;object-fit:cover;border-radius:14px;"
-                >
+🎥 Featured Training
 
-                <ul>
-                    <li>Emergency Response</li>
-                    <li>Rescue Planning</li>
-                    <li>Backup Systems</li>
-                    <li>Professional Applications</li>
-                </ul>
+</h2>
 
-            </div>
+<video
+class="hero-video"
+controls
+muted
+loop
+autoplay
+playsinline>
 
-        </div>
+<source
+src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/home"
+type="video/mp4">
 
-    </section>
+</video>
 
-    <!-- DYNAMIC RAPPELLING LESSONS -->
+</section>
 
-    <section class="section" id="rappelling-lessons">
+<section class="section">
 
-        <h2>📚 Rappelling Fundamentals Lesson Plan</h2>
+<h2>
 
-        <p style="text-align:center;">
-            Explore the 11 lessons covering
-            throwball, harnesses, lifelines,
-            carabiners, the bowline, Blake's hitch,
-            friction, body positioning and controlled descent.
-        </p>
+Training Modules
 
-        <div
-            id="lessonList"
-            class="lesson-grid"
-            aria-live="polite"
-        >
-            <p>Loading rappelling lessons...</p>
-        </div>
+</h2>
 
-        <p style="text-align:center;margin-top:25px;">
-            Practical climbing and descent activities
-            require qualified instructor supervision.
-        </p>
+<div class="category-grid">
 
-    </section>
+<div
+class="training-card">
 
-    <!-- PRICING -->
+<h3>
 
-    <section class="section">
+🧗 Equipment & Safety Systems
 
-        <h2>Class Pricing</h2>
+</h3>
 
-        <div class="category-grid">
+<video
+class="module-video autoplay-video"
+muted
+loop
+playsinline>
 
-            <div class="category-card">
+<source
+src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/chainsaw/look-climb.mov"
+type="video/mp4">
 
-                <h3>Group Rappelling Class</h3>
+</video>
 
-                <ul>
-                    <li>2-3 Hour Class</li>
-                    <li>Equipment Included</li>
-                    <li>Hands-On Instruction</li>
-                    <li>Tree-Based Training</li>
-                </ul>
+<ul>
 
-                <h3>$125</h3>
+<li>Equipment Inspection</li>
 
-            </div>
+<li>Anchor Systems</li>
 
-            <div class="category-card">
+<li>PPE Requirements</li>
 
-                <h3>Private Training</h3>
+<li>Safety Procedures</li>
 
-                <ul>
-                    <li>One-On-One Instruction</li>
-                    <li>Custom Plan</li>
-                    <li>Fast Progression</li>
-                    <li>Direct Coaching</li>
-                </ul>
-
-                <h3>$200/hr</h3>
-
-            </div>
-
-            <div class="category-card">
-
-                <h3>Beginner Bundle</h3>
-
-                <ul>
-                    <li>Climbing</li>
-                    <li>Safety</li>
-                    <li>Knots</li>
-                    <li>Rappelling</li>
-                </ul>
-
-                <h3>$299</h3>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- FOOTER -->
-
-    <footer class="site-footer">
-
-        <img
-            id="treeLogoBottom"
-            src="/img/tree-service-logo.png"
-            alt="Chainsaw Clay Tree Service"
-        >
-
-        <p>
-            <a href="mailto:support@chainsawclay.com">
-                support@chainsawclay.com
-            </a>
-        </p>
-
-        <p>
-            <a href="tel:4706952055">
-                (470) 695-2055
-            </a>
-        </p>
-
-    </footer>
+</ul>
 
 </div>
 
-<!-- EXISTING PAGE SCRIPTS -->
+<div
+class="training-card">
+
+<h3>
+
+🪢 Controlled Descents
+
+</h3>
+
+<video
+class="module-video autoplay-video"
+muted
+loop
+playsinline>
+
+<source
+src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/orange-slide"
+type="video/mp4">
+
+</video>
+
+<ul>
+
+<li>Figure Eight Devices</li>
+
+<li>Friction Control</li>
+
+<li>Body Positioning</li>
+
+<li>Descent Management</li>
+
+</ul>
+
+</div>
+
+<div
+class="training-card">
+
+<h3>
+
+⚡ Advanced Rope Movement
+
+</h3>
+
+<video
+class="module-video autoplay-video"
+muted
+loop
+playsinline>
+
+<source
+src="https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/walk-down"
+type="video/mp4">
+
+</video>
+
+<ul>
+
+<li>Advanced Techniques</li>
+
+<li>Canopy Movement</li>
+
+<li>Efficiency Systems</li>
+
+<li>Professional Flow</li>
+
+</ul>
+
+</div>
+
+<div
+class="training-card">
+
+<h3>
+
+🚨 Rescue Procedures
+
+</h3>
+
+<img
+src="/climbing-class/public/img/crane-close.jpg"
+style="
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:14px;">
+
+<ul>
+
+<li>Emergency Response</li>
+
+<li>Rescue Planning</li>
+
+<li>Backup Systems</li>
+
+<li>Professional Applications</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>
+
+Class Pricing
+
+</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+
+<h3>
+
+Group Rappelling Class
+
+</h3>
+
+<ul>
+
+<li>2-3 Hour Class</li>
+
+<li>Equipment Included</li>
+
+<li>Hands-On Instruction</li>
+
+<li>Tree-Based Training</li>
+
+</ul>
+
+<h3>
+
+$125
+
+</h3>
+
+</div>
+
+<div class="category-card">
+
+<h3>
+
+Private Training
+
+</h3>
+
+<ul>
+
+<li>One-On-One Instruction</li>
+
+<li>Custom Plan</li>
+
+<li>Fast Progression</li>
+
+<li>Direct Coaching</li>
+
+</ul>
+
+<h3>
+
+$200/hr
+
+</h3>
+
+</div>
+
+<div class="category-card">
+
+<h3>
+
+Beginner Bundle
+
+</h3>
+
+<ul>
+
+<li>Climbing</li>
+
+<li>Safety</li>
+
+<li>Knots</li>
+
+<li>Rappelling</li>
+
+</ul>
+
+<h3>
+
+$299
+
+</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="site-footer">
+
+<img
+id="treeLogoBottom"
+src="/img/tree-service-logo.png">
+
+<p>
+
+<a href="mailto:support@chainsawclay.com">
+
+support@chainsawclay.com
+
+</a>
+
+</p>
+
+<p>
+
+<a href="tel:4706952055">
+
+(470)695-2055
+
+</a>
+
+</p>
+
+</footer>
+
+</div>
 
 <script src="/climbing-class/public/js/climb-index.js"></script>
 
 <script src="/climbing-class/public/js/squirrel.js"></script>
 
-<!-- PAGE CONTROLS -->
-
 <script>
-    const sidebar = document.getElementById("sidebar");
-    const menuButton = document.getElementById("header-menu-button");
-    const sidebarClose = document.getElementById("sidebar-close");
 
-    function toggleSidebar() {
-        const isOpen = sidebar.classList.toggle("open");
-        menuButton.setAttribute("aria-expanded", String(isOpen));
-    }
+function toggleSidebar(){
 
-    menuButton.addEventListener("click", toggleSidebar);
+document
+.getElementById(
+"sidebar"
+)
+.classList
+.toggle(
+"open"
+);
 
-    sidebarClose.addEventListener("click", () => {
-        sidebar.classList.remove("open");
-        menuButton.setAttribute("aria-expanded", "false");
-    });
+}
 
-    document.addEventListener("keydown", event => {
-        if (event.key === "Escape") {
-            sidebar.classList.remove("open");
-            menuButton.setAttribute("aria-expanded", "false");
-        }
-    });
+document
+.getElementById(
+"sidebar-close"
+)
+.onclick=function(){
 
-    const observer = new IntersectionObserver(
-        entries => {
-            entries.forEach(entry => {
-                const video = entry.target;
+document
+.getElementById(
+"sidebar"
+)
+.classList
+.remove(
+"open"
+);
 
-                if (entry.isIntersecting) {
-                    video.play().catch(() => {});
-                } else {
-                    video.pause();
-                }
-            });
-        },
-        { threshold: 0.4 }
-    );
+};
 
-    document.querySelectorAll(".autoplay-video").forEach(video => {
-        observer.observe(video);
-    });
-</script>
+const observer =
+new IntersectionObserver(
 
-<!-- LOAD RAPPELLING COURSE THROUGH MAIN ACADEMY CONTROLLER -->
+(entries)=>{
 
-<script>
-    const courseUrl = new URL(window.location.href);
+entries.forEach(
 
-    if (!courseUrl.searchParams.has("course")) {
-        courseUrl.searchParams.set("course", "rappelling");
-        window.history.replaceState({}, "", courseUrl);
-    }
-</script>
+(entry)=>{
 
-<script
-    type="module"
-    src="/climbing-class/admin/academy/js/lessons.js">
+const video =
+entry.target;
+
+if(entry.isIntersecting){
+
+video.play()
+.catch(()=>{});
+
+}else{
+
+video.pause();
+
+}
+
+});
+
+},
+{
+threshold:.4
+}
+
+);
+
+document
+.querySelectorAll(
+".autoplay-video"
+)
+.forEach(
+
+(video)=>{
+
+observer.observe(
+video
+);
+
+}
+
+);
+
 </script>
 
 </body>
-</html>
+
+</html> 
+<br>
