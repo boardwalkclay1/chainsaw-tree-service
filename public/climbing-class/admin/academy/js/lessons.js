@@ -11,11 +11,11 @@ Loads individual academy course controllers.
 
 import {
   initializeRappelling
-} from "../rappelling/lesson-plan/rappelling-lessons.js";
+} from "/climbing-class/admin/academy/rappelling/lesson-plan/js/rappelling-lessons.js";
 
 import {
   initializeGearAndSafety
-} from "../gear-and-safety/gear-and-safety-lessons.js";
+} from "/climbing-class/admin/academy/gear-and-safety/js/gear-and-safety-lessons.js";
 
 const ACADEMY = "/climbing-class/admin/academy";
 
