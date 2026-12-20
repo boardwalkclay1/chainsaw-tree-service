@@ -1,4 +1,4 @@
-{`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -7,11 +7,10 @@
     <title>Chainsaw Clay's Tree Service | Tree Removal & Storm Cleanup</title>
 
     <meta name="description" content="Chainsaw Clay's Tree Service offers tree removal, pruning, storm cleanup, grapple truck hauling and Dingo compact loader services in Georgia.">
-
     <meta name="theme-color" content="#00c853">
 
-    /img/tree-service-logo.png
-    /css/index.css
+    <link rel="icon" href="/img/tree-service-logo.png">
+    <link rel="stylesheet" href="/css/index.css">
 </head>
 
 <body>
@@ -27,12 +26,16 @@
             aria-controls="main-menu"
             aria-expanded="false"
         >
-            /img/tree-service-logo.png
+            <img
+                src="/img/tree-service-logo.png"
+                alt="Chainsaw Clay's Tree Service"
+                id="main-logo"
+            >
         </button>
 
         <div id="top-contact-stack">
-            tel:+14704692358
-                📞 (470) 469-2358
+            <a href="tel:+14706952055">
+                📞 (470) 695-2055
             </a>
 
             <a href="mailto:support@chainsawclay.com">
@@ -41,8 +44,12 @@
         </div>
     </div>
 
-    /climbing-class/public/index.html
-        /img/climb-logo.jpg
+    <a href="/climbing-class/public/index.html" aria-label="Visit Climbing Academy">
+        <img
+            src="/img/climb-logo.jpg"
+            alt="Chainsaw Clay Climbing Academy"
+            id="climb-logo-top"
+        >
     </a>
 </header>
 
@@ -55,14 +62,14 @@
         </button>
 
         <ul>
-            <li>/Home</a></li>
-            <li>/pages/services.htmlTree Services</a></li>
-            <li>/pages/gallery.htmlGallery</a></li>
-            <li>#estimate-sectionFree Estimate</a></li>
-            <li>/woodworks/index.htmlBoardwalk Woodwork</a></li>
-            <li>/climbing-class/public/index.htmlClimbing Academy</a></li>
-            <li>/staff/index.htmlStaff Login</a></li>
-            <li>/sales/index.htmlSales Login</a></li>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/services.html">Tree Services</a></li>
+            <li><a href="/pages/gallery.html">Gallery</a></li>
+            <li><a href="#estimate-section">Free Estimate</a></li>
+            <li><a href="/woodworks/index.html">Boardwalk Woodwork</a></li>
+            <li><a href="/climbing-class/public/index.html">Climbing Academy</a></li>
+            <li><a href="/staff/index.html">Staff Login</a></li>
+            <li><a href="/sales/index.html">Sales Login</a></li>
         </ul>
     </div>
 </nav>
@@ -81,15 +88,13 @@
             preload="metadata"
             aria-hidden="true"
         >
-            /video/hero.mp4
+            <source src="/video/hero.mp4" type="video/mp4">
         </video>
 
         <div class="hero-overlay"></div>
 
         <div class="hero-content">
-            <h1>
-                Professional Tree Removal & Storm Cleanup
-            </h1>
+            <h1>Professional Tree Removal & Storm Cleanup</h1>
 
             <p class="hero-tagline">
                 Serving Georgia with experienced tree climbing,
@@ -103,11 +108,11 @@
             </p>
 
             <div class="hero-buttons">
-                #estimate-section
+                <a href="#estimate-section" class="primary-btn">
                     Request a Free Estimate
                 </a>
 
-                /pages/services.html
+                <a href="/pages/services.html" class="link-btn">
                     Explore Our Services
                 </a>
             </div>
@@ -161,9 +166,7 @@
                 >
 
                 <select name="service" required>
-                    <option value="" selected disabled>
-                        Select a Service
-                    </option>
+                    <option value="" selected disabled>Select a Service</option>
                     <option value="Tree Removal">Tree Removal</option>
                     <option value="Tree Pruning">Tree Pruning</option>
                     <option value="Storm Cleanup">Storm Cleanup</option>
@@ -191,7 +194,12 @@
     <section id="tree-service-section">
         <h2>🌳 Professional Tree Services</h2>
 
-        /img/done-climb.jpg
+        <img
+            src="/img/done-climb.jpg"
+            alt="Chainsaw Clay tree climbing work"
+            class="section-photo"
+            loading="lazy"
+        >
 
         <p class="section-body">
             From hazardous tree removals and storm-damaged
@@ -201,7 +209,7 @@
         </p>
 
         <div class="section-links">
-            /pages/services.html
+            <a href="/pages/services.html" class="link-btn">
                 View Tree Services
             </a>
         </div>
@@ -212,7 +220,12 @@
     <section id="grapple-section">
         <h2>🌲 Grapple Truck Service</h2>
 
-        /img/grapple-truck.jpg
+        <img
+            src="/img/grapple-truck.jpg"
+            alt="Grapple truck hauling service"
+            class="section-photo"
+            loading="lazy"
+        >
 
         <p class="section-body">
             Large logs, brush piles and storm debris can
@@ -222,7 +235,7 @@
         </p>
 
         <div class="section-links">
-            #estimate-section
+            <a href="#estimate-section" class="link-btn">
                 Request Hauling Estimate
             </a>
         </div>
@@ -233,7 +246,12 @@
     <section id="dingo-section">
         <h2>🍃 Dingo Compact Loader Service</h2>
 
-        /img/dingo.jpg
+        <img
+            src="/img/dingo.jpg"
+            alt="Compact wheeled mini skid steer loader"
+            class="section-photo"
+            loading="lazy"
+        >
 
         <p class="section-body">
             Compact equipment makes a difference when
@@ -243,7 +261,7 @@
         </p>
 
         <div class="section-links">
-            #estimate-section
+            <a href="#estimate-section" class="link-btn">
                 Request Loader Service
             </a>
         </div>
@@ -259,7 +277,12 @@
             <details class="business-card">
                 <summary>Chainsaw Clay Climbing Academy</summary>
 
-                /img/climb-logo.jpg
+                <img
+                    src="/img/climb-logo.jpg"
+                    alt="Chainsaw Clay Climbing Academy"
+                    class="section-logo"
+                    loading="lazy"
+                >
 
                 <p class="section-body">
                     Learn arborist climbing fundamentals
@@ -269,7 +292,7 @@
                 </p>
 
                 <div class="section-links">
-                    /climbing-class/public/index.html
+                    <a href="/climbing-class/public/index.html" class="link-btn">
                         Visit Climbing Academy
                     </a>
                 </div>
@@ -278,7 +301,12 @@
             <details class="business-card">
                 <summary>Boardwalk Woodwork</summary>
 
-                /woodworks/img/woodwork-logo.jpg
+                <img
+                    src="/woodworks/img/woodwork-logo.jpg"
+                    alt="Boardwalk Woodwork"
+                    class="section-logo"
+                    loading="lazy"
+                >
 
                 <p class="section-body">
                     Discover handcrafted furniture,
@@ -288,7 +316,7 @@
                 </p>
 
                 <div class="section-links">
-                    /woodworks/index.html
+                    <a href="/woodworks/index.html" class="link-btn">
                         Visit Boardwalk Woodwork
                     </a>
                 </div>
@@ -315,15 +343,20 @@
 <!-- FOOTER -->
 
 <footer>
-    /img/tree-service-logo.png
+    <img
+        src="/img/tree-service-logo.png"
+        alt="Chainsaw Clay's Tree Service"
+        class="section-logo"
+        loading="lazy"
+    >
 
     <h2>Chainsaw Clay's Tree Service</h2>
 
     <p>Professional Tree Service & Storm Cleanup</p>
 
     <p>
-        tel:+14704692358
-            📞 (470) 469-2358
+        <a href="tel:+14706952055">
+            📞 (470) 695-2055
         </a>
     </p>
 
@@ -334,10 +367,10 @@
     </p>
 
     <div class="footer-links">
-        /pages/services.htmlServices</a>
-        /pages/gallery.htmlGallery</a>
-        /pages/privacy.htmlPrivacy Policy</a>
-        /pages/terms.htmlTerms & Conditions</a>
+        <a href="/pages/services.html">Services</a>
+        <a href="/pages/gallery.html">Gallery</a>
+        <a href="/pages/privacy.html">Privacy Policy</a>
+        <a href="/pages/terms.html">Terms & Conditions</a>
     </div>
 
     <p>© Chainsaw Clay's Tree Service</p>
@@ -354,23 +387,16 @@
     role="dialog"
     aria-modal="true"
     aria-label="Contact Chainsaw Clay"
+    aria-hidden="true"
 >
     <div id="contact-box">
         <h3>Contact Clay</h3>
 
         <p>Let's talk about your tree service project.</p>
 
-        tel:+14704692358
-            📞 Call Clay
-        </a>
-
-        sms:+14704692358
-            💬 Send a Text
-        </a>
-
-        <a href="mailto:support@chainsawclay.com">
-            ✉️ Send an Email
-        </a>
+        <a href="tel:+14706952055">📞 Call Clay</a>
+        <a href="sms:+14706952055">💬 Send a Text</a>
+        <a href="mailto:support@chainsawclay.com">✉️ Send an Email</a>
 
         <button id="close-contact" type="button">
             Close
@@ -378,9 +404,7 @@
     </div>
 </div>
 
-<!-- EXISTING HOMEPAGE CONTROLLER -->
-
-/js/index.jsscript>
+<script src="/js/index.js" defer></script>
 
 </body>
-</html>`}
+</html>
