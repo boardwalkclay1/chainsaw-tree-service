@@ -6,6 +6,7 @@ One controller for every admin page.
 */
 
 import { h, api, loadCourses, date, money, toast, act, form, table, card } from "../public/js/portal-ui.js";
+import { hire, sendToSales, teamView, pipelineView, videosView, squirrelView } from "./admin-business.js";
 
 const PAGES = "/climbing-class/admin/pages";
 const page = location.pathname.split("/").pop().replace(/\.html$/, "") || "dashboard";
@@ -17,8 +18,9 @@ const NAV = [
   ["dashboard", "🏠 Dashboard"], ["students", "🎓 Students"], ["class-enrollments", "📝 Enrollments"],
   ["courses", "📚 Classes & Courses"], ["attendance", "✅ Attendance"], ["student-progress", "📊 Progress"],
   ["certificates", "🏆 Certificates"], ["messages", "💬 Messages"], ["estimates", "🧾 Estimates"],
-  ["applications", "📥 Applications"], ["clients", "🤝 Clients"], ["lead-board", "📋 Leads"],
+  ["applications", "📥 Applications"], ["team", "👷 Team & Hiring"], ["clients", "🤝 Clients"], ["lead-board", "📋 Sales"],
   ["jobs", "🌲 Jobs"], ["calendar", "📅 Calendar"], ["payments", "💰 Payments"],
+  ["videos", "🎬 Videos"], ["squirrel", "🐿️ Squirrel"],
   ["notifications", "🔔 Alerts"], ["wood", "🪵 Woodworks"], ["analytics", "📈 Analytics"],
   ["settings", "⚙️ Settings"]
 ];
@@ -74,6 +76,13 @@ function record(kind, row) {
     row.phone && h("a", { href: `tel:${row.phone}`, class: "btn-sm alt" }, "Call"),
     "status" in row && choice(STATUSES, row.status || "new", status =>
       act(() => api(`/admin/inbox/${kind}/${row.id}`, { method: "PATCH", body: { status } }), "Status saved", reload), "Status"),
+    kind === "estimates" && button("Send to sales", () => act(async () => {
+      if (await sendToSales(row.id)) location.href = `${PAGES}/lead-board.html`;
+    }), "alt"),
+    ["staff-applications", "new-hires"].includes(kind) && button("Hire as crew", () =>
+      act(() => hire(row, "staff"), "Added to your team", reload)),
+    ["sales-applications", "new-hires"].includes(kind) && button("Hire as sales", () =>
+      act(() => hire(row, "sales"), "Added to your team", reload)),
     kind === "applications" && button("Add as student", () => act(async () => {
       const result = await api("/admin/students", {
         method: "POST", body: { name: row.full_name, email: row.email, phone: row.phone }
@@ -407,29 +416,6 @@ async function estimateView() {
   ];
 }
 
-async function leadsView() {
-  const leads = await api("/admin/inbox/leads");
-  const column = (status, title) => card(title, table(["Name", "Phone", "Service", "Stage"],
-    leads.filter(l => (l.status || "new") === status).map(l => [
-      l.client_name, l.client_phone, l.service_requested,
-      choice(["new", "contacted", "converted", "declined"], status, next =>
-        act(() => api(`/admin/inbox/leads/${l.id}`, { method: "PATCH", body: { status: next } }), "Lead moved", reload), "Stage")
-    ])));
-  return [
-    card("Add Lead", form([
-      ["client_name", "Name", "text", { required: true }],
-      ["client_phone", "Phone", "tel"],
-      ["client_email", "Email", "email"],
-      ["service_requested", "Service"]
-    ], "Add lead", async body => {
-      await api("/leads", { method: "POST", body: { ...body, status: "new", lead_source: "admin" } });
-      toast("Lead added");
-      await reload();
-    })),
-    column("new", "New"), column("contacted", "Contacted"), column("converted", "Converted"), column("declined", "Declined")
-  ];
-}
-
 const addEvent = (data, type) => api("/events", {
   method: "POST",
   body: { ...data, type, status: "active", created_by: "admin", end_date: data.start_date, visibility: "staff" }
@@ -453,7 +439,7 @@ async function jobsView() {
       (await api("/admin/jobs")).filter(j => !id || j.id === id).map(j => [
         link("job-details", j.title, `?id=${j.id}`), `${j.start_date || ""} ${j.start_time || ""}`, j.address, j.description, j.staff_name || "Unassigned"
       ]), "No jobs scheduled.")),
-    card("Crew", h("a", { class: "btn-sm alt", href: `${PAGES}/staff/index.html` }, "Assign crew in staff tools"))
+    card("Crew", h("p", {}, link("team", "Assign crew members on the Team page")))
   ];
 }
 
@@ -630,7 +616,10 @@ const VIEWS = {
   "estimate-details": estimateView,
   "applications": () => Promise.all(INBOXES.slice(1).map(([kind, title]) => inbox(kind, title))),
   "client-details": clientView,
-  "lead-board": leadsView,
+  "lead-board": () => pipelineView(reload),
+  "team": () => teamView(reload),
+  "videos": () => videosView(reload, courseOptions()),
+  "squirrel": () => squirrelView(reload),
   "jobs": jobsView,
   "job-details": jobsView,
   "payments": paymentsView,

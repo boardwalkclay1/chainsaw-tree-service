@@ -7,6 +7,8 @@ src/modules/staff-worker.js
 */
 
 import { isAdmin } from "./academy.js";
+import { ensureSchema } from "./academy-db.js";
+import { teamUser } from "./team.js";
 
 /*
 =================================================
@@ -99,6 +101,12 @@ STAFF AUTHENTICATION
 */
 
 export async function authenticate(request, env) {
+  await ensureSchema(env.DB_chainsaw);
+  const member = await teamUser(env.DB_chainsaw, request);
+  if (member) {
+    return member;
+  }
+
   const token = request.headers.get(
     "Cf-Access-Jwt-Assertion"
   );
@@ -320,9 +328,12 @@ export async function handleStaffApi(request, env) {
   let user;
 
   try {
-    user = await isAdmin(request, env)
+    /* a crew sign-in wins on crew routes; admin screens ask for the admin identity */
+    const asAdmin = path.startsWith("/api/admin/") || url.searchParams.get("as") === "admin";
+    const member = asAdmin ? null : await authenticate(request, env);
+    user = member || (await isAdmin(request, env)
       ? { id: "admin", name: "Admin", email: "", role: "admin", status: "active" }
-      : await authenticate(request, env);
+      : asAdmin ? await authenticate(request, env) : null);
   } catch (authError) {
     console.error("Staff authentication:", authError);
 
@@ -931,7 +942,9 @@ export async function handleStaffApi(request, env) {
             AND id <> ?
             ORDER BY name
           `).bind(user.id)
-        )
+        ).then(people => user.id === "admin"
+          ? people
+          : [{ id: "admin", name: "Clay (Admin)" }, ...people])
       );
     }
 
@@ -997,7 +1010,7 @@ export async function handleStaffApi(request, env) {
         5000
       );
 
-      const target = await db.prepare(`
+      const target = recipient === "admin" || await db.prepare(`
         SELECT id
         FROM staff_users
         WHERE id = ?

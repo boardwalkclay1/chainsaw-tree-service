@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="/climb-logo.jpg" />
+  <link rel="icon" type="image/jpeg" href="/img/climb-logo.jpg" />
 
   <!-- Social Preview -->
   <meta property="og:title" content="Privacy Agreement — Tree Climbing Training" />
@@ -20,8 +20,6 @@
   <meta name="twitter:title" content="Privacy Agreement — Tree Climbing Training" />
   <meta name="twitter:description" content="Learn how your information is collected, used, and protected across the Tree Climbing Training website and app." />
   <meta name="twitter:image" content="/img/climb-index.jpg" />
-
-  <link rel="stylesheet" href="/styles.css" />
 
   <style>
     body {
@@ -60,45 +58,6 @@
     a {
       color: #00c853;
       text-decoration: none;
-    }
-
-    /* Squirrel */
-    #squirrelChatBtn {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      width: 160px;
-      cursor: pointer;
-      z-index: 9999;
-    }
-
-    #squirrelChatBox {
-      position: fixed;
-      bottom: 200px;
-      right: 20px;
-      width: 320px;
-      background: rgba(0,0,0,0.92);
-      border: 2px solid #00c853;
-      border-radius: 12px;
-      padding: 15px;
-      display: none;
-      z-index: 9999;
-      color: #fff;
-    }
-
-    #squirrelMessages {
-      height: 180px;
-      overflow-y: auto;
-      margin-bottom: 10px;
-      font-size: 14px;
-    }
-
-    #squirrelInput {
-      width: 100%;
-      padding: 10px;
-      border-radius: 8px;
-      border: none;
-      outline: none;
     }
   </style>
 </head>
@@ -145,7 +104,7 @@
     <ul>
       <li>Your progress is stored in <strong>localStorage</strong> on your device and synced to your account.</li>
       <li>Your email is stored securely in our authentication system.</li>
-      <li>No passwords are stored — login is email‑based only.</li>
+      <li>Account passwords are stored only as salted hashes, never as plain text.</li>
       <li>Payment information is handled by trusted third‑party processors.</li>
     </ul>
   </div>
@@ -207,18 +166,6 @@
 
 </div>
 
-<!-- SQUIRREL -->
-<img src="/app/img/squirell-img.jpg" id="squirrelChatBtn" alt="Helper Squirrel">
-
-<div id="squirrelChatBox">
-  <div style="font-weight:bold;margin-bottom:10px;font-size:18px;">🐿️ Helper Squirrel</div>
-  <div id="squirrelMessages">
-    <div>Hey! I can explain anything in this Privacy Agreement if you need help.</div>
-  </div>
-  <input id="squirrelInput" type="text" placeholder="Ask me something…">
-</div>
-
-<script src="/js/squirrel.js"></script>
-
+<script src="/climbing-class/public/js/squirrel.js" defer></script>
 </body>
 </html>

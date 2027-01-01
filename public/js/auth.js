@@ -20,13 +20,13 @@ const Auth = {
   userKey: "chainsaw_auth_user",
 
   loginPage:
-    "/climbing-class/public/app/pages/login.html",
+    "/climbing-class/public/student/index.html",
 
   staffLoginPage:
-    "/staff/pages/login.html",
+    "/staff/index.html",
 
   staffSignupPage:
-    "/staff/pages/signup.html",
+    "/pages/careers.html",
 
   staffDashboard:
     "/staff/",

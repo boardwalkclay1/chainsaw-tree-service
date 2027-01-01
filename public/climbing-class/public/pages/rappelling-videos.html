@@ -1,101 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
-<meta charset="UTF-8">
-
-<title>Rappelling Videos</title>
-
-<link rel="stylesheet"
-href="/climbing-class/public/css/climb-index.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training Videos | Chainsaw Clay</title>
+  <link rel="stylesheet" href="/climbing-class/admin/admin.css">
+  <link rel="stylesheet" href="/climbing-class/public/css/portal.css">
 </head>
 <body>
-
-<div class="overlay">
-
-<section class="section">
-
-<h2>Rappelling Video Library</h2>
-
-<div class="category-grid">
-
-<div class="category-card">
-
-<h3>Module 1 Videos</h3>
-
-<ul>
-
-<li>Gear Overview</li>
-
-<li>Safety Inspection</li>
-
-<li>Equipment Setup</li>
-
-</ul>
-
-<a href="#">
-Watch Videos
-</a>
-
-</div>
-
-<div class="category-card">
-
-<h3>Module 2 Videos</h3>
-
-<ul>
-
-<li>Figure 8 Devices</li>
-
-<li>Controlled Descents</li>
-
-<li>Backup Systems</li>
-
-</ul>
-
-</div>
-
-<div class="category-card">
-
-<h3>Module 3 Videos</h3>
-
-<ul>
-
-<li>Mechanical Devices</li>
-
-<li>Advanced Techniques</li>
-
-<li>Work Positioning</li>
-
-</ul>
-
-</div>
-
-<div class="category-card">
-
-<h3>Module 4 Videos</h3>
-
-<ul>
-
-<li>Emergency Procedures</li>
-
-<li>Rescue Systems</li>
-
-<li>Advanced Applications</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</section>
-
-</div>
-
-<script src="/climbing-class/public/js/climb-index.js"></script>
-<script src="/climbing-class/public/js/squirrel.js"></script>
-
+  <header class="admin-header">
+    <h1>Training Videos</h1>
+    <p>Climbing and rappelling instruction. Sign in as a student to see class videos.</p>
+    <nav class="portal-nav">
+      <a href="/climbing-class/public/index.html">Academy</a>
+      <a href="/climbing-class/public/student/index.html">Student Dashboard</a>
+    </nav>
+  </header>
+  <main id="videos"><p>Loading videos...</p></main>
+  <script type="module">
+    import { h, api, card } from '/climbing-class/public/js/portal-ui.js';
+    const root = document.getElementById('videos');
+    try {
+      const videos = await api('/videos');
+      const groups = Map.groupBy
+        ? Map.groupBy(videos, (v) => v.category || 'General')
+        : videos.reduce((m, v) => m.set(v.category || 'General', [...(m.get(v.category || 'General') || []), v]), new Map());
+      root.replaceChildren(...(videos.length
+        ? [...groups].map(([name, list]) => card(name, h('div', { class: 'video-grid' },
+            list.map((v) => h('figure', {},
+              h('video', { controls: true, preload: 'metadata', src: v.src }),
+              h('figcaption', {}, v.title))))))
+        : [h('p', {}, 'No videos yet. Check back soon.')]));
+    } catch (err) {
+      root.replaceChildren(h('p', {}, `Could not load videos: ${err.message}`));
+    }
+  </script>
+  <script src="/climbing-class/public/js/squirrel.js" defer></script>
 </body>
 </html>

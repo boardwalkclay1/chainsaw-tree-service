@@ -15,10 +15,10 @@ import * as certificates from "./modules/certificates.js";
 import * as equipment from "./modules/equipment.js";
 import * as forms from "./modules/forms-worker.js";
 
-import {
-  handleStaffApi,
-  authenticate
-} from "./modules/staff-worker.js";
+import { handleStaffApi } from "./modules/staff-worker.js";
+import { handleTeamApi } from "./modules/team.js";
+import { handleVideoApi } from "./modules/video-library.js";
+import { handleAssistantApi } from "./modules/assistant.js";
 
 import { handleAcademyApi, isAdmin } from "./modules/academy.js";
 import { ensureSchema } from "./modules/academy-db.js";
@@ -53,13 +53,14 @@ export default {
 
     try {
 
-      const academy = await handleAcademyApi(request, env);
-      if (academy) return academy;
+      for (const handler of [handleAcademyApi, handleTeamApi, handleVideoApi, handleAssistantApi]) {
+        const response = await handler(request, env);
+        if (response) return response;
+      }
 
-      if (PRIVATE_ROUTES.has(url.pathname)) {
-        if (!(await isAdmin(request, env)) && !(await authenticate(request, env))) {
-          return json({ success: false, error: "Sign in required" }, 401);
-        }
+      /* Company-wide records: staff and sales use their own scoped APIs instead. */
+      if (PRIVATE_ROUTES.has(url.pathname) && !(await isAdmin(request, env))) {
+        return json({ success: false, error: "Sign in required" }, 401);
       }
 
       /*

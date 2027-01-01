@@ -32,7 +32,7 @@ Boardwalk Woodworks
 </h1>
 
 <p>
-Secure Checkout
+Purchase Request (no online payment)
 </p>
 
 </header>
@@ -70,7 +70,8 @@ required>
 <input
 type="tel"
 name="phone"
-placeholder="Phone Number">
+placeholder="Phone Number"
+required>
 
 <h2>Shipping Information</h2>
 
@@ -119,10 +120,34 @@ Freight Shipping
 type="submit"
 class="wood-btn">
 
-Complete Purchase
+Send Purchase Request
 
 </button>
 
 </form>
 
 </div>
+<script>
+const piece = new URLSearchParams(location.search).get('id') || 'Not specified';
+document.getElementById('checkoutPiece').textContent = piece;
+document.getElementById('checkoutForm').addEventListener('submit', async (event) => {
+  event.preventDefault();
+  const f = Object.fromEntries(new FormData(event.target));
+  try {
+    const response = await fetch('/api/forms', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        formType: 'woodwork', fullName: f.name, email: f.email, phone: f.phone,
+        projectType: `Purchase request: ${piece}`,
+        projectDescription: `${f.shippingType}: ${f.address}, ${f.city}, ${f.state} ${f.zip}`
+      })
+    });
+    if (!response.ok || !(await response.json()).success) throw new Error();
+    location.href = '/woodworks/pages/thank-you.html';
+  } catch {
+    alert('Could not send. Please call (470) 695-2055.');
+  }
+});
+</script>
+<script src="/climbing-class/public/js/squirrel.js" defer></script>

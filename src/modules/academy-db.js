@@ -88,14 +88,81 @@ const SCHEMA = [
     registration_deadline TEXT, image_url TEXT, details_page TEXT, color TEXT, created_at TEXT)`,
   `CREATE TABLE IF NOT EXISTS staff_users (
     id TEXT PRIMARY KEY, name TEXT, email TEXT, phone TEXT, role TEXT, status TEXT, address TEXT)`,
-  `CREATE TABLE IF NOT EXISTS event_assignments (event_id TEXT, user_id TEXT)`
+  `CREATE TABLE IF NOT EXISTS event_assignments (event_id TEXT, user_id TEXT)`,
+
+  /* staff and sales portals */
+  `CREATE TABLE IF NOT EXISTS ac_team_logins (
+    user_id TEXT PRIMARY KEY, password_hash TEXT NOT NULL, salt TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS time_entries (
+    id TEXT PRIMARY KEY, user_id TEXT, event_id TEXT, date_worked TEXT, clock_in TEXT, clock_out TEXT,
+    total_hours REAL, notes TEXT, created_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS payroll (
+    id TEXT PRIMARY KEY, user_id TEXT, pay_period_start TEXT, pay_period_end TEXT, regular_hours REAL,
+    overtime_hours REAL, hourly_rate REAL, overtime_rate REAL, bonuses REAL, deductions REAL,
+    gross_pay REAL, net_pay REAL, payroll_status TEXT, created_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS equipment (
+    id TEXT PRIMARY KEY, equipment_name TEXT, equipment_type TEXT, serial_number TEXT, inspection_due TEXT,
+    status TEXT, location TEXT, notes TEXT, assigned_to TEXT, created_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS staff_equipment_reports (
+    id TEXT PRIMARY KEY, user_id TEXT, equipment_id TEXT, issue_type TEXT, description TEXT, created_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS staff_notifications (
+    id TEXT PRIMARY KEY, user_id TEXT, title TEXT, message TEXT, is_read INTEGER DEFAULT 0,
+    read_at TEXT, created_at TEXT)`,
+  `CREATE TABLE IF NOT EXISTS staff_messages (
+    id TEXT PRIMARY KEY, sender_id TEXT, recipient_id TEXT, subject TEXT, body TEXT, created_at TEXT)`,
+
+  /* video library and helper squirrel */
+  `CREATE TABLE IF NOT EXISTS ac_videos (
+    id TEXT PRIMARY KEY, title TEXT NOT NULL, description TEXT, category TEXT, course TEXT,
+    audience TEXT NOT NULL DEFAULT 'private', r2_key TEXT, url TEXT, mime TEXT, size INTEGER,
+    position INTEGER NOT NULL DEFAULT 0, upload_id TEXT, created_at TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS ac_knowledge (
+    id TEXT PRIMARY KEY, audience TEXT NOT NULL, keywords TEXT NOT NULL, answer TEXT NOT NULL,
+    link TEXT, created_at TEXT NOT NULL)`
 ];
+
+/* Columns added after a table first shipped. Adding one that exists fails harmlessly. */
+const COLUMNS = [
+  ["leads", "estimate_date TEXT"], ["leads", "follow_up_date TEXT"], ["leads", "quote_amount REAL"],
+  ["leads", "commission_amount REAL"], ["leads", "commission_paid INTEGER DEFAULT 0"],
+  ["leads", "commission_paid_date TEXT"], ["leads", "loss_reason TEXT"]
+];
+
+async function migrate(db) {
+  await db.batch(SCHEMA.map(sql => db.prepare(sql)));
+  for (const [table, column] of COLUMNS) {
+    try {
+      await db.prepare(`ALTER TABLE ${table} ADD COLUMN ${column}`).run();
+    } catch (error) {
+      if (!/duplicate column/i.test(error.message)) throw error;
+    }
+  }
+  await seedVideos(db);
+}
+
+/* The rappelling videos the site already showed, added once so they can be managed. */
+async function seedVideos(db) {
+  if (await db.prepare("SELECT 1 FROM ac_settings WHERE key = 'seeded_videos'").first()) return;
+  const release = "https://github.com/boardwalkclay1/chainsaw-tree-service/releases/download/Rappelling/";
+  const videos = [
+    ["Equipment & Safety Systems", "ScreenRecording_11-28-2026.20-27-04_1.mp4"],
+    ["Controlled Descents", "ScreenRecording_11-28-2026.20-28-13_1.mp4"],
+    ["Advanced Rope Movement", "ScreenRecording_11-28-2026.20-34-01_1.mp4"]
+  ];
+  await db.batch([
+    ...videos.map(([title, file], i) => db.prepare(`INSERT OR IGNORE INTO ac_videos
+      (id, title, category, course, audience, url, position, created_at)
+      VALUES (?, ?, 'Rappelling Fundamentals', 'rappelling', 'public', ?, ?, ?)`)
+      .bind(`seed-rappel-${i}`, title, release + file, i, new Date().toISOString())),
+    db.prepare("INSERT OR IGNORE INTO ac_settings (key, value) VALUES ('seeded_videos', '1')")
+  ]);
+}
 
 const ready = new WeakMap();
 
 export function ensureSchema(db) {
   if (!ready.has(db)) {
-    const pending = db.batch(SCHEMA.map(sql => db.prepare(sql))).catch(error => {
+    const pending = migrate(db).catch(error => {
       ready.delete(db);
       throw error;
     });
