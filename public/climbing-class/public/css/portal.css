@@ -1,5 +1,15 @@
 /* Shared by the admin and student portals */
 
+.video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.video-grid figure { margin: 0; text-align: left; }
+.video-grid video { width: 100%; border-radius: 10px; background: #000; max-height: 360px; }
+.video-grid figcaption { color: #eee; font: 14px system-ui, sans-serif; margin-top: 4px; }
+.dropzone { border: 2px dashed #00c853; border-radius: 12px; padding: 30px; text-align: center; color: #eee; cursor: pointer; }
+.dropzone.over { background: #0d2a18; }
+.video-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+.video-row video { width: 200px; max-height: 140px; background: #000; border-radius: 8px; }
+.video-row .portal-form { flex: 1 1 300px; margin: 0; }
+
 .portal-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin: 12px 0; }
 .portal-form label { display: flex; flex-direction: column; gap: 4px; flex: 1 1 180px; text-align: left; }
 .portal-form input, .portal-form select, .portal-form textarea, .portal-table select, .portal-table input {

@@ -62,6 +62,8 @@ async function dashboard(data) {
 
   document.getElementById("greeting").textContent = `Welcome, ${student.name} · Level: ${student.level}`;
 
+  const videos = (await api("/videos").catch(() => [])).filter(v => v.audience !== "public");
+
   main.replaceChildren(...[
     !waiver && h("p", { class: "warning" }, "You must sign a waiver before any climbing. ",
       h("a", { href: "/climbing-class/public/pages/waiver.html" }, "Sign it now"), " using this same email address."),
@@ -83,6 +85,10 @@ async function dashboard(data) {
           ? [booked.get(c.id), " ", h("button", { class: "btn-sm danger", type: "button", onclick: () => confirm("Cancel this booking?") && run("cancel", { classId: c.id }, "Booking cancelled") }, "Cancel")]
           : h("button", { class: "btn-sm", type: "button", onclick: () => run("book", { classId: c.id }, "Booking saved") }, c.booked < c.capacity ? "Book" : "Join waitlist")
       ]), "No upcoming classes yet.")),
+
+    videos.length > 0 && card("My Videos", h("div", { class: "video-grid" }, videos.map(v => h("figure", {},
+      h("video", { src: v.src, controls: true, preload: "metadata", playsinline: true }),
+      h("figcaption", {}, v.title))))),
 
     card("Certificates", table(["Course", "Issued"],
       certificates.map(c => [data.courses[c.course], date(c.issued_at)]), "Certificates appear here when your instructor issues them.")),

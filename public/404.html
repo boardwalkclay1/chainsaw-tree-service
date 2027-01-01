@@ -7,6 +7,16 @@
 <script>
 /* Older admin menus link to /admin/...; send those to where the pages live. */
 (() => {
+  /* pages that were merged into one dashboard */
+  const moved = [
+    [/^\/(staff|sales)\/pages\//, m => `/${m[1]}/index.html`],
+    [/^\/climbing-class\/admin\/pages\/staff\//, () => "/climbing-class/admin/pages/team.html"]
+  ];
+  for (const [pattern, target] of moved) {
+    const found = location.pathname.match(pattern);
+    if (found) return location.replace(target(found));
+  }
+
   const match = location.pathname.match(/^\/admin(?:\/pages)?(?:\/(.*))?$/);
   if (!match) return;
   const rest = (match[1] || "dashboard.html").replace(/^staff\/(?=.)(?!index)/, "staff/pages/");
@@ -17,5 +27,6 @@
 <body>
 <h1>Page not found</h1>
 <p><a href="/">Back to Chainsaw Clay</a></p>
+<script src="/climbing-class/public/js/squirrel.js" defer></script>
 </body>
 </html>

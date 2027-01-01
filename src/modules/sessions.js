@@ -5,7 +5,7 @@ const SESSION_SECONDS = 60 * 60 * 24 * 7;
 const MAX_ATTEMPTS = 10;
 const WINDOW_SECONDS = 15 * 60;
 
-const COOKIES = { admin: "cc_admin", student: "cc_student" };
+const COOKIES = { admin: "cc_admin", student: "cc_student", team: "cc_team" };
 
 const DEFAULT_ADMIN = { username: "chainsaw", password: "clay" };
 

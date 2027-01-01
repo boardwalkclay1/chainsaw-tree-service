@@ -1,168 +1,43 @@
 {
-  "systemMessages": {
-    "emergency": "If someone is hurt, bleeding, unconscious, or in danger, stop everything and call 911 immediately. Tree work is serious — safety comes first.",
-    "fallback": "I’m not fully sure about that one yet, but I can explain classes, pricing, knots, climbing techniques, business skills, the training app, or account setup. Try asking about one of those."
-  },
-
-  "pricing": {
-    "overview": "Here’s the full pricing breakdown:\n\n• Group Climbing Class: $80 per person\n• Personal 1-on-1 Training: $200/hr\n• $500 Beginner Gear + Climbing Package\n• $700 Intermediate Gear + Technique Package\n• $1000 Full Arborist Package\n\nDigital Training:\n• Single Video: $20\n• 2-Video Bundle: $30\n• 4-Video Bundle: $40\n\nDeposits are 50% of the package price, non-refundable, and reserve your spot.",
-    "groupClass": "Group Climbing Class is $80 per person. You’ll learn gear setup, safety, throwline and anchor setting, basic climbing techniques, movement and positioning, and get real-tree climbing practice.",
-    "personalTraining": "Personal 1-on-1 Training is $200/hr. It covers advanced climbing systems, rigging and lowering, chainsaw technique overview, business coaching, and real-world jobsite scenarios tailored to you.",
-    "package500": "The $500 Beginner Gear + Climbing Package includes harness, rope, and carabiners. You’ll learn body thrusting, rappelling, and how to use the gear safely in real trees.",
-    "package700": "The $700 Intermediate Gear + Technique Package includes harness, lifeline rope, 2 buckstraps, and carabiners. You get everything from the $500 package plus footlocking and alternate lanyard technique.",
-    "package1000": "The $1000 Full Arborist Package includes harness, lifeline rope, 2 buckstraps, carabiners, and spikes. You get everything from the $500 and $700 packages plus safe spiking technique, when to spike and when not to, how to land jobs, and business training.",
-    "digitalOverview": "Digital training has three main ways to pay:\n\n• Single Video: $20\n• 2-Video Bundle: $30\n• 4-Video Bundle: $40\n\nYou can mix and match videos to build your own training path.",
-    "digitalSingle": "Single digital training videos are $20 each. Great if you want to focus on one specific skill like a knot, a climbing technique, or a business lesson.",
-    "digitalTwoPack": "You can buy 2 videos for $30. This is a bundle deal that saves you money compared to buying them individually.",
-    "digitalFourPack": "You can buy 4 videos for $40. This is the best value if you know you want multiple lessons and want to stack skills quickly.",
-    "deposits": "Deposits are 50% of the class or package price. They are non-refundable and reserve your spot. The remaining 50% is due on the day of class."
-  },
-
-  "classes": {
-    "overview": "Classes are built around real arborist skills:\n\n• Group Class ($80): foundational safety and climbing\n• Personal 1-on-1 ($200/hr): advanced systems and business coaching\n• Premium packages ($500, $700, $1000): gear included and deeper training.\n\nYou can see openings on the Classes page and reserve your spot with a deposit.",
-    "groupClass": "Group Climbing Class ($80) covers gear setup and safety, throwline and anchor setting, basic climbing techniques, movement and positioning, and real-tree climbing practice with others.",
-    "personalTraining": "Personal 1-on-1 Training ($200/hr) is focused on you. We can go deep into advanced climbing systems, rigging, lowering, chainsaw technique, and business coaching based on your goals.",
-    "premiumPackages": "Premium packages:\n\n• $500 Beginner Gear + Climbing Package\n• $700 Intermediate Gear + Technique Package\n• $1000 Full Arborist Package\n\nEach package has a 50% non-refundable deposit to reserve your spot.",
-    "schedule": "The Classes page shows a calendar with upcoming dates and openings. You select a date, choose your class type or package, and then reserve your spot with a deposit.",
-    "whatYouLearn": "In classes you’ll learn safety basics, essential knots, gear setup, throwline and anchor setting, climbing techniques (body thrusting, footlocking, spiking), rigging, cutting, and business skills."
-  },
-
-  "digital": {
-    "overview": "Digital training is your on-demand library of videos covering knots, safety, gear, climbing styles, rigging, cutting, and business.",
-    "appInstall": "You can install the training app from the App page. On most phones, you’ll see an 'Add to Home Screen' or 'Install App' option.",
-    "rewards": "Every 5 videos you complete unlocks 10% off a live class, up to 20% max per class.",
-    "access": "Your digital training access does not expire. Once you own a video, you can return to it anytime.",
-    "categories": {
-      "knots": "Covers bowline, running bowline, figure-eight, friction hitches, and rigging knots.",
-      "climbing": "Covers body thrusting, footlocking, rope walking, SRS, MRS, and spiking.",
-      "rigging": "Covers basic rigging, negative rigging, speedlines, redirects, and load control.",
-      "cutting": "Covers chainsaw safety, basic cuts, advanced cuts, hinge control, and scenario-based cutting.",
-      "business": "Covers pricing jobs, customer communication, jobsite flow, liability, and marketing."
-    }
-  },
-
-  "knots": {
-    "overview": "Knots are the backbone of safe climbing and rigging.",
-    "basic": "Basic arborist knots include the bowline, running bowline, figure-eight, and half-hitches.",
-    "friction": "Friction hitches include the Blake’s hitch, Prusik, VT (Valdotain Tresse), Schwabisch, and Distel.",
-    "rigging": "Rigging knots include the timber hitch, cow hitch, running bowline, and knots for securing logs and branches.",
-    "advanced": "Advanced knots include the monkey’s fist, alpine butterfly, marlin spike, and directional figure-eight.",
-    "usage": {
-      "tieIn": "Knots used for tie-in include the running bowline, figure-eight, and anchor knots.",
-      "rigging": "Rigging knots are used to secure loads, control movement, and attach hardware.",
-      "rescue": "Rescue knots include the Munter hitch, mariner’s knot, and load-releasing hitches."
-    }
-  },
-
-  "climbing": {
-    "overview": "Climbing techniques include body thrusting, footlocking, rope walking, SRS, MRS, and spiking.",
-    "bodyThrust": "Body thrusting is a foundational climbing technique using your hips and legs to move up the rope.",
-    "footlock": "Footlocking is a technique where you lock the rope between your feet to ascend.",
-    "spiking": "Spiking involves using climbing spikes to ascend a tree. Must be used carefully.",
-    "srs": "SRS uses a single static rope with specialized devices or hitches.",
-    "mrs": "MRS is the classic doubled rope system.",
-    "ropeWalking": "Rope walking uses foot ascenders to move smoothly up the rope.",
-    "redirects": "Redirects change your climbing angle and reduce friction.",
-    "lanyard": "Lanyard techniques include double lanyard movement, flipline control, and positioning.",
-    "canopyMovement": "Canopy movement includes limb walking, balance, and controlled transitions."
-  },
-
-  "rigging": {
-    "overview": "Rigging is how you control wood when you cut it.",
-    "basic": "Basic rigging covers gear overview, setting up a rigging point, and controlled lowers.",
-    "negative": "Negative rigging is when you cut wood below your anchor point.",
-    "speedline": "Speedline techniques move branches or logs quickly from the tree to a landing zone.",
-    "cutting": "Cutting techniques include chainsaw safety, basic cuts, advanced cuts, and scenario-based cutting.",
-    "hardware": {
-      "blocks": "Rigging blocks reduce friction and allow smooth lowering.",
-      "pulleys": "Pulleys redirect loads and reduce strain.",
-      "slings": "Slings attach hardware to the tree safely.",
-      "ropes": "Rigging ropes must be strong, static, and rated for load."
-    },
-    "scenarios": {
-      "tightDropZone": "When space is limited, use negative rigging or speedlines.",
-      "overHouse": "Use controlled lowering, redirects, and friction devices.",
-      "stormDamage": "Storm-damaged wood is unpredictable — use extra caution."
-    }
-  },
-
-  "cutting": {
-    "overview": "Cutting techniques include chainsaw safety, basic cuts, advanced cuts, hinge control, and scenario-based cutting.",
-    "safety": "Always wear PPE: helmet, chaps, gloves, eye protection, and hearing protection.",
-    "basicCuts": "Basic cuts include the snap cut, bypass cut, and undercut.",
-    "advancedCuts": "Advanced cuts include the bore cut, hinge control, and step cuts.",
-    "stormCuts": "Storm-damaged wood is under tension — identify compression and tension sides.",
-    "sawCare": "Saw care includes sharpening, bar maintenance, cleaning, and fuel mix.",
-    "kickback": "Kickback happens when the upper bar tip contacts wood — avoid it by controlling your cuts."
-  },
-
-  "business": {
-    "overview": "Business and jobsite flow covers pricing jobs, setup, communication, and safety.",
-    "pricingJobs": "Pricing jobs involves time, difficulty, risk, gear, disposal, and travel.",
-    "customers": "Customer communication includes explaining what you’ll do and setting expectations.",
-    "jobsiteFlow": "Jobsite flow covers setup, gear placement, crew roles, and efficiency.",
-    "liability": "Liability includes safety, signage, barriers, and risk management.",
-    "marketing": "Marketing includes photos, videos, before/after shots, and customer reviews.",
-    "upsells": "Upsells include stump grinding, debris removal, and additional pruning.",
-    "quotes": "Quotes should be clear, written, and include scope, price, and timeline."
-  },
-
-  "policy": {
-    "overview": "Policy covers deposits, refunds, and cancellations.",
-    "refunds": "Deposits are non-refundable.",
-    "deposits": "Deposits are 50% of the class or package price.",
-    "cancellations": "If you need to cancel or reschedule, contact the instructor.",
-    "weather": "If weather is unsafe, class may be rescheduled.",
-    "late": "If you are late, your session time may be reduced."
-  },
-
-  "account": {
-    "overview": "Account and access covers login, unlocking content, and support.",
-    "login": "If the app uses login, sign in with your email.",
-    "access": "Purchases unlock content for your account or device.",
-    "contact": "For account issues, contact the instructor’s business email.",
-    "lostAccess": "If you lose access, provide your email and purchase details."
-  },
-
-  "faq": [
-    {
-      "keywords": ["what are the prices", "how much", "cost"],
-      "reply": "Prices:\n• Group Class: $80\n• Personal 1-on-1: $200/hr\n• $500 Beginner Package\n• $700 Intermediate Package\n• $1000 Full Arborist Package\n• Digital videos: $20 each, 2 for $30, 4 for $40."
-    },
-    {
-      "keywords": ["what do i learn", "learn", "skills"],
-      "reply": "You’ll learn safety basics, knots, gear setup, throwline and anchor setting, climbing techniques, rigging, cutting, and business skills."
-    },
-    {
-      "keywords": ["deposit", "refundable", "non refundable"],
-      "reply": "Deposits are 50% and non-refundable. They reserve your spot."
-    },
-    {
-      "keywords": ["access", "expire", "how long"],
-      "reply": "Digital training access never expires."
-    },
-    {
-      "keywords": ["gear included", "what gear"],
-      "reply": "Premium packages include gear:\n• $500: harness, rope, carabiners\n• $700: adds lifeline rope, 2 buckstraps\n• $1000: adds spikes"
-    }
+  "emergency": "If someone is hurt, bleeding, unconscious or in danger, stop everything and call 911 now. Safety comes first.",
+  "fallback": "I'm not sure about that one yet. Try asking about estimates, tree services, classes, prices, knots, climbing, woodwork or careers, or call (470) 695-2055.",
+  "links": [
+    ["Free Estimate", "/index.html#estimate-section"],
+    ["Tree Services", "/pages/services.html"],
+    ["Academy", "/climbing-class/public/index.html"],
+    ["Guides", "/climbing-class/public/guides/html/index.html"],
+    ["Woodwork", "/woodworks/index.html"],
+    ["Careers", "/pages/careers.html"],
+    ["Student Login", "/climbing-class/public/student/index.html"],
+    ["Team Login", "/staff/index.html"]
   ],
-
-  "smallTalk": [
-    {
-      "keywords": ["hi", "hello", "hey"],
-      "reply": "Hey! I’m your Helper Squirrel — your guide through classes, pricing, knots, climbing techniques, business lessons, and the training app."
-    },
-    {
-      "keywords": ["thank you", "thanks"],
-      "reply": "You’re welcome! Ask me anything else you want to know."
-    },
-    {
-      "keywords": ["who are you", "what are you"],
-      "reply": "I’m the Helper Squirrel. I live inside this site and app to explain how everything works and help you make smart moves in your training."
-    },
-    {
-      "keywords": ["you real"],
-      "reply": "I’m digital, but the skills I talk about are very real. The trees, ropes, and chainsaws don’t care if you’re ready or not — so we train for real."
-    }
+  "entries": [
+    { "keywords": "estimate quote free tree removal trimming pruning cut down", "answer": "Estimates are free. Fill in the form on the home page and we will contact you.", "link": "/index.html#estimate-section" },
+    { "keywords": "services storm cleanup grapple truck dingo loader hauling stump", "answer": "We do tree removal, pruning, storm cleanup, grapple truck hauling and Dingo compact loader work in Georgia.", "link": "/pages/services.html" },
+    { "keywords": "area city serve atlanta decatur marietta smyrna georgia", "answer": "We serve Georgia, including Atlanta, Decatur, Marietta and Smyrna.", "link": "/pages/service-area.html" },
+    { "keywords": "contact phone call text email reach clay", "answer": "Call or text (470) 695-2055, or email support@chainsawclay.com." },
+    { "keywords": "gallery photos pictures work", "answer": "See our work in the gallery.", "link": "/pages/gallery.html" },
+    { "keywords": "price prices cost how much fee pricing", "answer": "Class pricing:\n• Group class: $80 per person\n• Personal 1-on-1: $200/hr\n• Gear packages: $500, $700, $1000\n• Digital videos: $20 each, 2 for $30, 4 for $40\nTree work is priced with a free estimate." },
+    { "keywords": "group class 80", "answer": "The group climbing class is $80 per person: gear setup and safety, throwline and anchor setting, basic climbing, movement and positioning, and real tree practice." },
+    { "keywords": "personal private 1 on one training hourly 200", "answer": "Personal 1-on-1 training is $200/hr: advanced systems, rigging and lowering, chainsaw technique, business coaching and jobsite scenarios." },
+    { "keywords": "beginner package 500 $500 gear included", "answer": "The $500 beginner package includes harness, rope and carabiners, plus body thrusting, rappelling and safe gear use in real trees." },
+    { "keywords": "intermediate package 700 $700", "answer": "The $700 package includes harness, lifeline rope, 2 buckstraps and carabiners, and adds footlocking and alternate lanyard technique." },
+    { "keywords": "full arborist package 1000 $1000 spikes", "answer": "The $1000 package includes harness, lifeline rope, 2 buckstraps, carabiners and spikes, plus safe spiking, how to land jobs and business training." },
+    { "keywords": "class classes schedule date openings enroll sign up join learn academy", "answer": "Classes cover safety, knots, gear, climbing, rigging, cutting and business. Pick a program on the Academy page to enroll.", "link": "/climbing-class/public/index.html" },
+    { "keywords": "deposit refund refundable cancel cancellation reschedule policy", "answer": "Deposits are 50%, non-refundable, and reserve your spot. The rest is due on class day. To cancel or reschedule, contact Clay." },
+    { "keywords": "weather rain late", "answer": "If weather is unsafe the class may be rescheduled. If you are late your session may be shortened." },
+    { "keywords": "waiver sign release", "answer": "Everyone signs a waiver before climbing.", "link": "/climbing-class/public/pages/waiver.html" },
+    { "keywords": "video videos digital online access expire rewards discount", "answer": "Digital videos are $20 each, 2 for $30 or 4 for $40, and access never expires. Every 5 videos completed unlocks 10% off a live class, up to 20%.", "link": "/climbing-class/public/pages/rappelling-videos.html" },
+    { "keywords": "knot knots bowline hitch prusik blake vt friction", "answer": "Start with the bowline, running bowline, figure-eight and half hitches. Friction hitches include the Blake's hitch, Prusik, VT, Schwabisch and Distel.", "link": "/climbing-class/public/guides/html/index.html" },
+    { "keywords": "climb climbing srs mrs body thrust footlock rope walking spike spiking", "answer": "Techniques include body thrusting, footlocking, rope walking, SRS (single rope), MRS (moving rope) and spiking. The guides explain each; practice them only with an instructor.", "link": "/climbing-class/public/guides/html/index.html" },
+    { "keywords": "rigging lowering speedline negative block pulley", "answer": "Rigging controls wood as you cut it: lowering, negative rigging, speedlines, redirects, blocks and slings, all rated for the load.", "link": "/climbing-class/public/guides/html/index.html" },
+    { "keywords": "chainsaw saw cutting cuts kickback ppe safety", "answer": "Wear a helmet, chaps, gloves, eye and hearing protection. Keep the upper bar tip clear to avoid kickback, and get hands-on instruction before cutting aloft.", "link": "/climbing-class/public/guides/html/index.html" },
+    { "keywords": "woodwork wood furniture custom commission carving", "answer": "Boardwalk Woodwork makes handcrafted furniture and custom pieces.", "link": "/woodworks/index.html" },
+    { "keywords": "job jobs career careers hiring hire apply work employment sales position", "answer": "We take applications for the tree crew and the sales team, and new hires fill out their packet there too.", "link": "/pages/careers.html" },
+    { "keywords": "login log password account dashboard student", "answer": "Students sign in on the student dashboard. Crew and sales use the team login. Forgot your password? Ask Clay for a temporary one.", "link": "/climbing-class/public/student/index.html" },
+    { "keywords": "privacy terms data", "answer": "Read our privacy policy and terms.", "link": "/pages/privacy.html" },
+    { "keywords": "hi hello hey", "answer": "Hey! What can I help you find?" },
+    { "keywords": "thank thanks", "answer": "You're welcome!" },
+    { "keywords": "who are you squirrel", "answer": "I'm the Helper Squirrel. I explain how things work and point you to the right page." }
   ]
 }

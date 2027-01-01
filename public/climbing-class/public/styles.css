@@ -43,7 +43,6 @@ body {
   margin: 0;
   font-family: var(--font-main);
   background: radial-gradient(circle at top, #1a1a1a 0%, #050505 60%, #000 100%);
-  background-image: url('/img/textures/bark-dark.jpg');
   background-size: cover;
   background-attachment: fixed;
   color: var(--text);
@@ -170,7 +169,6 @@ h1, h2, h3, h4 {
   padding: 1.5rem;
   border: 1px solid rgba(255,255,255,0.08);
   box-shadow: var(--shadow);
-  background-image: url('/img/textures/bark-mid.jpg');
   background-size: cover;
   background-blend-mode: multiply;
   transition: 0.25s ease;
