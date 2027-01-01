@@ -1,0 +1,79 @@
+{
+  "id": "10",
+  "course": "Cutting & Saw Operations",
+  "title": "Review Questions",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 10,
+  "description": "Conservative instruction in course review of wood, loads, saw safety, pruning, removal planning, piece control, hazards, and responsible practice, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to course review of wood, loads, saw safety, pruning, removal planning, piece control, hazards, and responsible practice",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Connect the Concepts",
+      "content": "Safe cutting begins with understanding that wood and tree structure vary. Fibers, defects, moisture, and support affect behavior. Compression, tension, and movement can change as work proceeds. These ideas help recognize uncertainty; they are not a formula for predicting a release."
+    },
+    {
+      "heading": "Saw and PPE",
+      "content": "A chainsaw requires model-specific inspection, functioning safety features, appropriate PPE, training, and a controlled work zone. Kickback and contact hazards cannot be eliminated by attention alone. Follow the manual and instructor direction; defective equipment stays out of service."
+    },
+    {
+      "heading": "Pruning and Health",
+      "content": "Pruning starts with a clear objective and respect for tree structure. Unnecessary cuts can harm a tree. Attachment, condition, and movement need assessment. A guide or checklist does not establish competence for saw work in a tree."
+    },
+    {
+      "heading": "Removal and Control",
+      "content": "Removal requires an authorized site plan, target identification, boundaries, assigned roles, communication, and emergency readiness. Pieces may move in unexpected ways. Complex control methods require specific training and qualified direction."
+    },
+    {
+      "heading": "Hazard Recognition",
+      "content": "Hazards include tree, site, weather, equipment, people, and human factors. Verify controls and reassess as conditions change. Stop whenever a hazard is uncontrolled or the plan no longer fits."
+    },
+    {
+      "heading": "Avoid Common Errors",
+      "content": "Rushing, skipping inspection, assuming, standing in movement paths, poor communication, and improvising increase exposure. Pause, communicate, use approved equipment, and request qualified help."
+    },
+    {
+      "heading": "Final Field Review",
+      "content": "At ground level, review a scenario and identify hazards, unknowns, controls, communication needs, and stop triggers. State what you would report to the qualified lead. This review includes no live cutting and does not qualify a student for unsupervised work."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "09-common-mistakes",
+  "next_lesson": null
+}

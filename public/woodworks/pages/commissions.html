@@ -34,19 +34,23 @@ Custom One-Of-One Creations
 
 <input
 type="text"
+name="fullName"
 placeholder="Full Name"
 required>
 
 <input
 type="email"
+name="email"
 placeholder="Email"
 required>
 
 <input
 type="tel"
-placeholder="Phone">
+name="phone"
+placeholder="Phone"
+required>
 
-<select>
+<select name="projectType">
 
 <option>
 Dining Table
@@ -71,10 +75,12 @@ Custom
 </select>
 
 <textarea
+name="projectDescription"
 rows="8"
 placeholder="Describe Your Project"></textarea>
 
 <button
+type="submit"
 class="wood-btn">
 
 Request Consultation
@@ -104,6 +110,7 @@ placeholder="Ask me something…">
 
 </div>
 
+<script src="/climbing-class/public/js/public-forms.js"></script>
 <script src="/climbing-class/public/js/squirrel.js"></script>
 
 </body>

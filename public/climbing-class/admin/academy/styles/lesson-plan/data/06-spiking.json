@@ -1,0 +1,89 @@
+{
+  "id": "06",
+  "course": "Climbing Styles Academy",
+  "title": "Spiking",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Styles",
+  "order": 6,
+  "description": "Spiking uses climbing spurs to gain support on a trunk or pole. In tree work it is primarily associated with removals. Gaff punctures injure living trees, so spikes are generally inappropriate for trees being preserved.",
+  "objectives": [
+    "Explain spiking and its limitations",
+    "Recognize relevant equipment and intended functions",
+    "Assess the site, tree, anchors, and rope path",
+    "Identify common errors and stop-work conditions",
+    "Explain transitions, descent, communication, and rescue planning"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "content": "Spiking uses climbing spurs to gain support on a trunk or pole. In tree work it is primarily associated with removals. Gaff punctures injure living trees, so spikes are generally inappropriate for trees being preserved."
+    },
+    {
+      "heading": "When Spikes Are Appropriate",
+      "content": "Spikes may be considered for suitable removal work when the tree, task, and complete climbing plan allow it. They do not make a dead, decayed, storm-damaged, or unstable tree safe to climb. A competent assessment may determine that an aerial lift or another method is necessary. Avoid spikes on preservation trees unless a specific justified exception and applicable requirements permit their use."
+    },
+    {
+      "heading": "Components And Fit",
+      "content": "Identify the gaff, shank, pads, straps, buckles, and attachment hardware. Inspect for wear, cracks, deformation, loose parts, and damaged straps. Check gaff condition and maintenance against the manufacturer instructions. Fit spurs securely with suitable boots before climbing. Remove defective or questionable equipment from service."
+    },
+    {
+      "heading": "Life Support And Positioning",
+      "content": "Gaffs provide foothold, not life support. Maintain continuous attachment using an appropriate climbing system and work-positioning arrangement for the task. A positioning lanyard must be selected and used according to its instructions and the work plan. Plan transitions around limbs and obstacles before moving. Never rely on a spike alone."
+    },
+    {
+      "heading": "Controlled Movement",
+      "content": "Qualified instruction covers balanced stance, deliberate placement, and monitoring of footing and attachments. Bark, decay, loose material, and tree shape can affect support. A gaff can lose purchase unexpectedly. Avoid rushing or excessive kicking. Stop securely and reassess if footing or the tree is uncertain."
+    },
+    {
+      "heading": "Common Mistakes",
+      "content": "Spiking a tree intended for preservation Relying on gaffs as life support Ignoring damaged straps or gaffs Assuming a dead tree is climbable Losing attachment during a transition Ignoring the rescue plan"
+    },
+    {
+      "heading": "Before Leaving The Ground",
+      "content": "Complete a site assessment with the crew. Look for overhead electrical hazards, damaged or unstable wood, falling material, traffic, weather, and obstacles. Do not approach electrical hazards; stop and coordinate with the utility or qualified personnel. A dead, damaged, or suspect tree may not be suitable for climbing at all. Inspect the harness, rope, connectors, and every component of the selected system. Remove suspect equipment from service for evaluation. Confirm compatibility, intended use, and current manufacturer instructions. Check the anchor and entire rope path for defects, sharp edges, and interference."
+    },
+    {
+      "heading": "Communication And Rescue",
+      "content": "Identify the ground crew, the work area, and a clear stop-work signal before climbing. Establish a site-specific emergency response and aerial rescue plan, including who will call for help, the location, access for responders, and a rescuer able and equipped to carry out the plan. Emergency services alone are not a complete rescue plan. Keep people clear of the drop zone. Stop when communication, weather, equipment condition, tree condition, or the plan changes. Reassess before continuing."
+    },
+    {
+      "heading": "Training And Limitations",
+      "content": "This chapter introduces concepts. It does not replace hands-on instruction or authorize independent climbing. Practice first at ground level with a qualified instructor. Any elevated exercise requires direct supervision, a suitable training site, an instructor-verified complete life-support system, and an established rescue plan. Follow applicable requirements and manufacturer instructions for the exact equipment and configuration. If compatibility, anchor integrity, or a method is uncertain, stop and ask the instructor. Never improvise a life-support connection."
+    }
+  ],
+  "equipment": [
+    "Instructor-approved training rope and connectors",
+    "Climbing harness and manufacturer instructions",
+    "Site assessment and rescue plan",
+    "Chapter checklist",
+    "Equipment appropriate to the instructor-selected demonstration"
+  ],
+  "instructor_demonstration": [
+    "Identify the system and its intended use",
+    "Inspect components and explain compatibility",
+    "Discuss hazards, anchor assessment, and stop-work conditions",
+    "Demonstrate the approved ground-level exercise",
+    "Explain descent, transitions, and site-specific rescue"
+  ],
+  "student_activities": [
+    "Identify equipment and trace the system",
+    "Complete the chapter checklist",
+    "Discuss common errors and appropriate responses",
+    "Inspect an unloaded spur set with the instructor. Identify the components, check fit without climbing, and discuss whether a preservation tree is an appropriate application.",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Explains the method and its limitations",
+      "Identifies life-support components and compatibility requirements",
+      "Recognizes hazards and stop-work conditions",
+      "Explains continuous attachment, descent, and rescue planning",
+      "Completes the ground-level exercise to instructor satisfaction"
+    ]
+  },
+  "safety_note": "Ground-level exercises only until a qualified instructor verifies the complete system, site, and rescue plan. Elevated activity requires direct supervision and applicable manufacturer instructions. Course completion alone does not authorize independent climbing.",
+  "previous_lesson": "05-stationary-rope-systems",
+  "next_lesson": "07-work-positioning"
+}

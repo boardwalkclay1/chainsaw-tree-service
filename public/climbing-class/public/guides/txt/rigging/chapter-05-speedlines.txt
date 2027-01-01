@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 5
+SPEEDLINES
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+WHAT A SPEEDLINE DOES
+========================================================
+
+A speedline is a tensioned line used to guide or move material along a planned path, often away from an obstacle or toward a landing area. A speedline is not simply a slack rope between two points. The line and its anchors can experience significant forces as a load moves, especially when the line is highly tensioned or the load stops abruptly.
+
+========================================================
+
+CHOOSE THE PATH
+========================================================
+
+Plan the route from attachment to landing, including clearance from people, structures, utilities, and other tree parts. Check for branch stubs, bark, edges, and obstacles that could snag or damage the line. Consider whether the piece can swing, roll, rotate, or hit the line at an angle.
+
+========================================================
+
+ANCHOR AND LINE GEOMETRY
+========================================================
+
+The anchors must be assessed for the actual line direction and load. Tension in a line and force at its supports are influenced by geometry; for a two-support line, a wider included angle between supporting legs raises tension in each leg for a given supported load. Tighter geometry can increase force at anchors.
+
+========================================================
+
+ATTACHING THE PIECE
+========================================================
+
+A piece should be attached in a way that suits its shape, balance, and intended movement. The attachment must prevent unintended release and avoid creating a cut or pinch hazard. Uneven pieces may rotate or shift as they begin moving.
+
+========================================================
+
+TENSIONING AND MOVEMENT
+========================================================
+
+Tensioning a line changes the loads on both anchors and the line. Do not over-tension to make the setup look rigid. A moving piece can add dynamic force, and an abrupt stop can transmit a severe shock through the system.
+
+========================================================
+
+LOWERING OR GUIDING
+========================================================
+
+Some speedline arrangements guide a piece while a separate system controls lowering; others use different approved methods. Identify exactly what controls vertical movement, lateral movement, and stopping. Do not assume a speedline alone will arrest or lower a piece.
+
+========================================================
+
+INSPECTION AND STOP CONDITIONS
+========================================================
+
+Inspect the line, attachments, anchors, and contact surfaces before tensioning and after each movement. Watch for abrasion, unexpected sag, anchor movement, line damage, snagging, or changes in tree condition. Stop if the load begins to rotate unpredictably, the route becomes obstructed, or tension changes unexpectedly.
+
+========================================================
+
+TRAINING BOUNDARY
+========================================================
+
+Students should first use diagrams, mock anchors, and unloaded ground-level lines to understand path and force direction. Tensioned overhead systems and moving loads are not beginner exercises. Any practical operation requires qualified direct supervision, suitable equipment, an established exclusion zone, and an emergency plan.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Mark a mock route on the ground, identify both anchors, the line path, a separate means of load control, the travel zone, and the places where a snag or sudden stop could occur.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 5
+========================================================

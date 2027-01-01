@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - SPEEDLINES CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Mark intended route and both support locations.
+[ ] Check the complete path for clearance and possible snag points.
+[ ] Identify all exposed people, property, and utilities.
+[ ] Have a qualified person assess anchors for actual geometry.
+[ ] Verify line, attachments, and manufacturer instructions.
+[ ] Identify what controls vertical movement separately.
+[ ] Plan for rotation, swing, snag, and abrupt-stop possibilities.
+[ ] Do not over-tension to compensate for an uncertain plan.
+[ ] Establish a clear travel and recoil exclusion zone.
+[ ] Confirm commands, operator roles, and stop signal.
+[ ] Inspect line and anchors after each movement.
+[ ] Stop if tension or anchor behavior changes unexpectedly.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

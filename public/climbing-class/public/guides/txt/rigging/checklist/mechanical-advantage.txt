@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - MECHANICAL ADVANTAGE CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Draw or lay out the entire rope path.
+[ ] Mark fixed and moving components.
+[ ] Identify the actual load-supporting rope segments.
+[ ] Identify redirects that only change direction.
+[ ] Mark all force directions at anchors and attachments.
+[ ] Identify likely friction, pinch, and abrasion points.
+[ ] Check manufacturer-approved rope/device compatibility.
+[ ] Do not infer system capacity from a theoretical ratio.
+[ ] Have a qualified instructor verify the diagram.
+[ ] Use only unloaded ground-level practice for this exercise.
+[ ] Keep hands and body away from pinch points.
+[ ] State stop conditions before any supervised operation.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

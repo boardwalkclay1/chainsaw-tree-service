@@ -1,0 +1,83 @@
+{
+  "id": "11",
+  "course": "Climbing Styles Academy",
+  "title": "Final Climbing Styles Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Instructor assessment of climbing style selection, system awareness, site hazards, transitions, and emergency planning.",
+  "objectives": [
+    "Compare climbing styles and their limitations",
+    "Assess equipment, tree, and anchor suitability",
+    "Explain continuous attachment and planned transitions",
+    "Demonstrate sound stop-work and rescue decisions",
+    "Document instructor assessment and any required practice"
+  ],
+  "sections": [
+    {
+      "heading": "Evaluation Overview",
+      "content": "Review the final exam and ground-level exercises. A qualified instructor assesses knowledge and performance; a written score alone does not establish competence."
+    },
+    {
+      "heading": "Style Selection",
+      "content": "The student compares body thrusting, footlocking, rope walking, moving and stationary rope systems, and spiking for a given task."
+    },
+    {
+      "heading": "Site and Tree Assessment",
+      "content": "The student recognizes electrical hazards, weather, unstable wood, drop zones, and circumstances in which climbing should not proceed."
+    },
+    {
+      "heading": "Equipment and Anchors",
+      "content": "The student identifies life-support components, designated attachment points, compatibility, rope paths, and anchor assessment needs."
+    },
+    {
+      "heading": "Movement and Positioning",
+      "content": "The student identifies slack, swing, abrasion, overreaching, and cutting-path hazards and proposes appropriate controls."
+    },
+    {
+      "heading": "Transitions and Descent",
+      "content": "The student describes maintaining continuous appropriate attachment and explains the approved descent and retrieval plan."
+    },
+    {
+      "heading": "Emergency Response",
+      "content": "The student explains communication, stop-work, emergency contact, responder access, and a site-specific aerial rescue plan."
+    },
+    {
+      "heading": "Instructor Decision",
+      "content": "Record pass, needs practice, or not assessed. Correct critical safety errors and reassess after instructor-directed training. Any elevated practical assessment requires an approved system, direct supervision, and a rescue plan."
+    }
+  ],
+  "equipment": [
+    "Final exam and chapter checklists",
+    "Instructor-approved ground-level training equipment",
+    "Manufacturer instructions",
+    "Site assessment and rescue plan"
+  ],
+  "instructor_demonstration": [
+    "Explain assessment conditions and stop-work signals",
+    "Present equipment and scenario for inspection",
+    "Demonstrate the limits of the selected training setup",
+    "Review errors and required additional practice"
+  ],
+  "student_activities": [
+    "Complete the 20-question final exam",
+    "Inspect and identify selected equipment",
+    "Explain a system selection and rope path",
+    "Identify hazards and describe stop-work and rescue actions",
+    "Complete instructor-directed practical assessment"
+  ],
+  "evaluation": {
+    "type": "Instructor competency assessment",
+    "passing_requirements": [
+      "Complete all required lessons and final exam with answers reviewed by the instructor",
+      "Correctly identify critical equipment defects and stop-work conditions",
+      "Explain continuous attachment, descent, and site-specific rescue",
+      "Complete the required practical assessment under qualified supervision",
+      "Receive documented instructor approval; critical safety errors require correction and reassessment"
+    ]
+  },
+  "safety_note": "Practical evaluation is ground-level unless a qualified instructor approves and directly supervises an elevated exercise using a verified complete system and site-specific rescue plan. Completion documents this assessment only and does not independently authorize unsupervised climbing.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

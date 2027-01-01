@@ -1,0 +1,141 @@
+========================================================
+RIGGING FUNDAMENTALS KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What is the main purpose of a rigging plan?
+A. Make every cut faster
+B. Control expected movement while identifying hazards and system roles
+C. Replace equipment inspections
+D. Eliminate the need for communication
+
+Answer:
+
+B
+
+----
+
+QUESTION 2
+
+True or False: A piece’s static weight always equals the force experienced by the rigging system.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Name three parts or considerations in a basic rigging load path.
+Short answer.
+
+Answer:
+
+Piece attachment, rope, redirect, lowering device, anchor, supporting tree, or landing zone.
+
+----
+
+QUESTION 4
+
+Why can slack followed by a sudden catch be hazardous?
+A. It removes friction
+B. It can create dynamic force and shock loading
+C. It improves anchor strength
+D. It prevents movement
+
+Answer:
+
+B
+
+----
+
+QUESTION 5
+
+What generally happens to tension in each leg of a two-leg support as the included angle widens, for the same supported load?
+A. It increases
+B. It always becomes zero
+C. It cannot change
+D. The load transfers to the ground
+
+Answer:
+
+A
+
+----
+
+QUESTION 6
+
+Who may call an immediate stop when a hazard appears?
+A. Only the supervisor
+B. Only the ground operator
+C. Any crew member
+D. No one after the cut begins
+
+Answer:
+
+C
+
+----
+
+QUESTION 7
+
+True or False: A rigging attachment may automatically be used as a climber’s life-support point.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 8
+
+What should the crew do if the landing zone cannot be controlled?
+Short answer.
+
+Answer:
+
+Stop and choose a different method or revise the plan so people and property are protected.
+
+----
+
+QUESTION 9
+
+List two reasons a tree anchor may be unsuitable even if it looks large.
+Short answer.
+
+Answer:
+
+Decay, cracks, weak unions, dead wood, prior damage, or unsuitable force direction.
+
+----
+
+QUESTION 10
+
+What information should be used to verify equipment limits?
+A. A guess based on appearance
+B. A familiar setup from another job
+C. The manufacturer WLL and instructions for the exact item and configuration
+D. The piece’s estimated weight alone
+
+Answer:
+
+C
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

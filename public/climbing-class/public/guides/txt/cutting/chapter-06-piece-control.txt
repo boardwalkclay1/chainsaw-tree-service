@@ -1,0 +1,75 @@
+========================================================
+CHAPTER 6
+PIECE CONTROL
+========================================================
+
+OVERVIEW
+
+This chapter introduces movement prediction, ground conditions, control systems, crew roles, unstable material, and reassessment. It develops observation and sound decision-making while emphasizing the limits of classroom learning. Students must follow qualified instruction, manufacturer guidance, and site procedures. This material does not authorize unsupervised cutting.
+
+========================================================
+PREDICT MOVEMENT
+========================================================
+
+Consider length, weight, shape, center of mass, attachments, wind, slope, and obstacles. A piece may rotate around an attachment or change direction as fibers release. Estimates can be wrong, especially with irregular or damaged wood; keep people out of possible paths.
+
+========================================================
+GROUND CONDITIONS
+========================================================
+
+Slopes, wet surfaces, brush, structures, fences, and hidden objects may redirect a piece. Material reaching the ground can roll or bounce. Keep the landing area clear and account for secondary movement. Reassess after anything lands or becomes lodged.
+
+========================================================
+CONTROL SYSTEMS
+========================================================
+
+Ropes, lifts, and other controls require system-specific training, compatible equipment, and inspection. Loads and forces can change quickly. Do not improvise with climbing lines, personal gear, or unapproved anchors. A qualified person must plan and direct the system.
+
+========================================================
+ROLES AND SIGNALS
+========================================================
+
+Workers should know who directs the operation, manages the control system, and monitors the landing area. Use agreed signals and confirm critical instructions. Anyone may call stop. If a signal is missed, a line behaves unexpectedly, or a load shifts, stop and wait for direction.
+
+========================================================
+HUNG-UP MATERIAL
+========================================================
+
+Lodged or partly supported material can release without warning. Do not stand under it, climb onto it, shake it, or attempt an improvised release. Secure the area and have a qualified lead choose a response with suitable equipment.
+
+========================================================
+AFTER EACH PIECE
+========================================================
+
+Confirm stability before approaching. Check equipment, supports, cracks, and access for changes. Update the plan and communicate before continuing; the next piece may behave differently.
+
+========================================================
+FIELD PRACTICE
+========================================================
+
+On a ground-level model or diagram, mark fall, swing, roll, and bounce zones. Identify positions that must remain clear and practice stop signals. Do not suspend or release a real load.
+
+========================================================
+SAFE WORK HABITS
+========================================================
+
+Before work, confirm the objective, authorization, roles, hazards, boundaries, communication, equipment, and emergency response. Keep people outside exposure zones. Use inspected equipment only as intended and according to its instructions. Never let production pressure replace a safe plan.
+
+Stop if the tree or material moves unexpectedly, a tool behaves differently, a person enters a restricted area, communication is lost, conditions change, or you do not understand the hazard. Keep clear and report the concern to the qualified lead. Work resumes only after reassessment and clear direction.
+
+A checklist, quiz, or ground-level exercise supports learning but does not prove practical competence. Climbing, removal, rigging, and powered cutting require task-specific training, authorization, suitable equipment, and qualified supervision.
+
+========================================================
+CHAPTER 6 COMPLETION
+========================================================
+
+Upon completion the student should be able to:
+
+- Explain movement prediction, ground conditions, control systems, crew roles, unstable material, and reassessment.
+- Identify key hazards and uncertainties.
+- Describe appropriate stop-work responses.
+- Complete the field exercise at ground level.
+
+========================================================
+END OF CHAPTER 6
+========================================================

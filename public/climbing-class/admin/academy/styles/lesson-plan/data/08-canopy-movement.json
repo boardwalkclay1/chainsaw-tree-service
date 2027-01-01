@@ -1,0 +1,89 @@
+{
+  "id": "08",
+  "course": "Climbing Styles Academy",
+  "title": "Canopy Movement",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Styles",
+  "order": 8,
+  "description": "Canopy movement is the controlled transition between positions within a tree. It requires planning the rope path, anchor, body position, and return route before committing to movement.",
+  "objectives": [
+    "Explain canopy movement and its limitations",
+    "Recognize relevant equipment and intended functions",
+    "Assess the site, tree, anchors, and rope path",
+    "Identify common errors and stop-work conditions",
+    "Explain transitions, descent, communication, and rescue planning"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "content": "Canopy movement is the controlled transition between positions within a tree. It requires planning the rope path, anchor, body position, and return route before committing to movement."
+    },
+    {
+      "heading": "Plan The Route",
+      "content": "Identify the work location, suitable support, obstructions, rope path, and intended return. Evaluate branches for their actual role and loading. A branch that appears useful may be unsuitable because of decay, attachment, or direction of force. Reassess as the view and conditions change."
+    },
+    {
+      "heading": "Manage The Swing",
+      "content": "A climber moving away from the anchor can be exposed to a pendulum swing if footing is lost. Understand where the body would travel and what it could strike. Limit slack, select a suitable anchor and route, and use approved additional positioning when needed. Do not commit to a movement that cannot be controlled."
+    },
+    {
+      "heading": "Redirects And Transfers",
+      "content": "A redirect changes the rope path and can change loads, friction, and retrieval. The instructor assesses the support and demonstrates an approved configuration. A transfer to another anchor or system requires a deliberate sequence that maintains continuous appropriate attachment. Never detach a required connection before an approved replacement is established and verified."
+    },
+    {
+      "heading": "Communication And Tree Care",
+      "content": "Tell the ground crew where movement and work are planned. Keep the drop zone clear and account for moving rope and equipment. Avoid damaging bark or branches unnecessarily; choose appropriate friction management and rope routing. A preservation objective does not override the need for a suitable support and safe system."
+    },
+    {
+      "heading": "Common Mistakes",
+      "content": "Moving before planning the return Ignoring a pendulum hazard Treating any branch as a suitable redirect Allowing rope abrasion Losing attachment during a transfer Continuing after conditions change"
+    },
+    {
+      "heading": "Before Leaving The Ground",
+      "content": "Complete a site assessment with the crew. Look for overhead electrical hazards, damaged or unstable wood, falling material, traffic, weather, and obstacles. Do not approach electrical hazards; stop and coordinate with the utility or qualified personnel. A dead, damaged, or suspect tree may not be suitable for climbing at all. Inspect the harness, rope, connectors, and every component of the selected system. Remove suspect equipment from service for evaluation. Confirm compatibility, intended use, and current manufacturer instructions. Check the anchor and entire rope path for defects, sharp edges, and interference."
+    },
+    {
+      "heading": "Communication And Rescue",
+      "content": "Identify the ground crew, the work area, and a clear stop-work signal before climbing. Establish a site-specific emergency response and aerial rescue plan, including who will call for help, the location, access for responders, and a rescuer able and equipped to carry out the plan. Emergency services alone are not a complete rescue plan. Keep people clear of the drop zone. Stop when communication, weather, equipment condition, tree condition, or the plan changes. Reassess before continuing."
+    },
+    {
+      "heading": "Training And Limitations",
+      "content": "This chapter introduces concepts. It does not replace hands-on instruction or authorize independent climbing. Practice first at ground level with a qualified instructor. Any elevated exercise requires direct supervision, a suitable training site, an instructor-verified complete life-support system, and an established rescue plan. Follow applicable requirements and manufacturer instructions for the exact equipment and configuration. If compatibility, anchor integrity, or a method is uncertain, stop and ask the instructor. Never improvise a life-support connection."
+    }
+  ],
+  "equipment": [
+    "Instructor-approved training rope and connectors",
+    "Climbing harness and manufacturer instructions",
+    "Site assessment and rescue plan",
+    "Chapter checklist",
+    "Equipment appropriate to the instructor-selected demonstration"
+  ],
+  "instructor_demonstration": [
+    "Identify the system and its intended use",
+    "Inspect components and explain compatibility",
+    "Discuss hazards, anchor assessment, and stop-work conditions",
+    "Demonstrate the approved ground-level exercise",
+    "Explain descent, transitions, and site-specific rescue"
+  ],
+  "student_activities": [
+    "Identify equipment and trace the system",
+    "Complete the chapter checklist",
+    "Discuss common errors and appropriate responses",
+    "Using a ground-level tree diagram, mark an anchor, route, possible swing path, redirect, return, and drop zone. Explain one reason to change the route.",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Explains the method and its limitations",
+      "Identifies life-support components and compatibility requirements",
+      "Recognizes hazards and stop-work conditions",
+      "Explains continuous attachment, descent, and rescue planning",
+      "Completes the ground-level exercise to instructor satisfaction"
+    ]
+  },
+  "safety_note": "Ground-level exercises only until a qualified instructor verifies the complete system, site, and rescue plan. Elevated activity requires direct supervision and applicable manufacturer instructions. Course completion alone does not authorize independent climbing.",
+  "previous_lesson": "07-work-positioning",
+  "next_lesson": "09-advanced-systems"
+}

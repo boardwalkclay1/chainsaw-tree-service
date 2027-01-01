@@ -1,0 +1,78 @@
+{
+  "id": "07",
+  "course": "Arborist Business Academy",
+  "title": "Operations",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 7,
+  "description": "Practical instruction in operations for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain create a repeatable workflow",
+    "Explain plan the job",
+    "Explain verify resources",
+    "Explain control the scope",
+    "Explain maintain equipment",
+    "Explain close and learn"
+  ],
+  "sections": [
+    {
+      "heading": "Create A Repeatable Workflow",
+      "content": "Operations connect the signed scope to safe delivery and payment. Build a repeatable handoff from sales to the crew containing the tree locations, authorized work, access, customer requirements, and known hazards. A missing detail can create a costly mistake even when the crew works hard."
+    },
+    {
+      "heading": "Plan The Job",
+      "content": "Before work, conduct a site-specific hazard assessment and crew briefing. Identify roles, communication, work zone controls, emergency contacts, and an emergency response and aerial rescue plan appropriate to the work. Reassess whenever conditions or the scope change; anyone must be able to stop unsafe work."
+    },
+    {
+      "heading": "Verify Resources",
+      "content": "Confirm qualified personnel, required PPE, inspected tools, equipment, access, permits, and disposal arrangements. Follow applicable regulations, standards, and manufacturer instructions. For electrical hazards, maintain required clearances and involve the utility and appropriately qualified workers as required."
+    },
+    {
+      "heading": "Control The Scope",
+      "content": "The crew should know exactly which trees and work are authorized, what material stays, and what must be removed. If a tree, hazard, or customer request differs from the plan, stop affected work and escalate. Document and obtain approval before changing the scope or price."
+    },
+    {
+      "heading": "Maintain Equipment",
+      "content": "Inspect equipment before use and follow manufacturer maintenance requirements. Tag and remove damaged items from service until evaluated and repaired or replaced as appropriate. Record maintenance, recurring defects, and replacement needs; production targets do not override equipment condition."
+    },
+    {
+      "heading": "Close And Learn",
+      "content": "Complete a site check, account for tools, confirm cleanup, and report completed work and any incidents. Send accurate information for invoicing. Compare actual hours and costs with the estimate, record lessons, and correct process gaps before the next job."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Use a fictional job to conduct a ground-level briefing. Identify roles, two hazards, a stop-work trigger, the emergency contact process, and the information needed for invoicing."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain create a repeatable workflow using a fictional tree service.",
+    "Work through the field exercise: Use a fictional job to conduct a ground-level briefing. Identify roles, two hazards, a stop-work trigger, the emergency contact process, and the information needed for invoicing.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Use a fictional job to conduct a ground-level briefing. Identify roles, two hazards, a stop-work trigger, the emergency contact process, and the information needed for invoicing.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "06-scheduling",
+  "next_lesson": "08-growth-systems"
+}

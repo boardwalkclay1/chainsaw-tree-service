@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 8
+ADVANCED TECHNIQUES
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+ADVANCED MEANS MORE VARIABLES
+========================================================
+
+Advanced rigging techniques combine multiple lines, redirects, controlled movement, or specialized equipment. Complexity does not automatically improve safety or productivity. Each additional component introduces another interaction, possible failure mode, and force path.
+
+========================================================
+
+DEFINE THE OBJECTIVE
+========================================================
+
+State what the technique must accomplish: limit swing, move material laterally, lower without striking a target, or control a particular sequence. Separate the desired outcome from a preferred device or familiar setup. A clear objective helps identify whether the technique is appropriate.
+
+========================================================
+
+MAP THE COMPLETE SYSTEM
+========================================================
+
+Sketch every piece, line, attachment, redirect, device, anchor, and direction of movement. Trace the load path and note which parts move and which remain fixed. Mark likely contact, pinch, and recoil points.
+
+========================================================
+
+MULTIPLE LINES AND INTERACTIONS
+========================================================
+
+When two or more lines affect a piece, one line may take load before another or movement may transfer force unexpectedly. Do not assume the lines share load equally or that one system will safely back up another. Identify which line controls each direction, when it becomes loaded, and how the crew will prevent entanglement or conflicting commands.
+
+========================================================
+
+CONTROLLED MOVEMENT
+========================================================
+
+Advanced techniques can involve swing, lateral travel, or staged lowering. Predict the piece’s path and the energy associated with its movement. A line that guides motion may not be designed to arrest it.
+
+========================================================
+
+DEVICE AND TREE COMPATIBILITY
+========================================================
+
+Specialized devices and complex configurations require careful compatibility checks. Review allowable rope sizes, attachment methods, loading directions, inspection intervals, and manufacturer WLL. Check the tree and anchor for the actual force directions, including redirected or combined loads.
+
+========================================================
+
+PRACTICE AND AUTHORIZATION
+========================================================
+
+Practice new techniques first through drawings, tabletop models, or unloaded ground-level setups. A qualified instructor should verify the setup and explain the intended load path before any operational use. Elevated, tensioned, or loaded practice requires an approved training plan, suitable environment, exclusion zone, and rescue readiness.
+
+========================================================
+
+DECISION TO SIMPLIFY
+========================================================
+
+An advanced method should be abandoned if the crew cannot identify all anchors, verify the equipment, predict movement, maintain communication, and protect people from the line of fire. Simplifying may mean making smaller pieces, choosing another attachment, using a different access method, or stopping work. Professional judgment includes recognizing when a method exceeds the team’s competence or the site’s safe limits.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Use a tabletop or ground mock-up to map a multi-line concept. Identify every component and movement, then have the instructor challenge the plan with a snag, lost communication, or shifted-anchor scenario.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 8
+========================================================

@@ -1,0 +1,138 @@
+========================================================
+COMMUNICATION KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What confirms that a critical command was understood?
+A. Silence
+B. Closed-loop acknowledgment and confirmation
+C. A guess
+D. The saw starting
+
+Answer:
+
+B
+
+----
+
+QUESTION 2
+
+True or False: Only the supervisor may call stop.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Name three topics for a pre-job rigging briefing.
+Short answer.
+
+Answer:
+
+Roles, sequence, equipment, anchor/rope path, landing area, exclusion zones, commands, hazards, or emergency plan.
+
+----
+
+QUESTION 4
+
+What should happen if communication is lost during movement?
+A. Continue with the last instruction
+B. Stop movement and clarify using the backup plan
+C. Pull harder
+D. Assume the load is clear
+
+Answer:
+
+B
+
+----
+
+QUESTION 5
+
+True or False: A lack of response is permission to proceed.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 6
+
+Why establish a backup communication method?
+Short answer.
+
+Answer:
+
+Radios, voice, or signals can fail or be blocked; safe coordination must remain possible.
+
+----
+
+QUESTION 7
+
+Who should be able to call an immediate stop?
+A. Any crew member
+B. Only the person on the rope
+C. Only the climber
+D. Only the client
+
+Answer:
+
+A
+
+----
+
+QUESTION 8
+
+What should be done when conditions no longer match the briefing?
+Short answer.
+
+Answer:
+
+Stop, report the changed condition, reassess, and revise/reconfirm the plan before resuming.
+
+----
+
+QUESTION 9
+
+True or False: A ground worker and climber may have different views of the same hazard.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 10
+
+What is the purpose of a ground-level command drill?
+A. Practice clear commands, confirmation, stop calls, and backup communication without a suspended load
+B. Test gear capacity
+C. Replace qualified instruction
+D. Practice cutting under load
+
+Answer:
+
+A
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

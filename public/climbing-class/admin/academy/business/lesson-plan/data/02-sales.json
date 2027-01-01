@@ -1,0 +1,78 @@
+{
+  "id": "02",
+  "course": "Arborist Business Academy",
+  "title": "Sales",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 2,
+  "description": "Practical instruction in sales for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain listen first",
+    "Explain qualify the request",
+    "Explain inspect and educate",
+    "Explain present a clear proposal",
+    "Explain handle questions honestly",
+    "Explain follow up with respect"
+  ],
+  "sections": [
+    {
+      "heading": "Listen First",
+      "content": "A sales conversation begins with understanding the customer, not pressuring them. Ask what prompted the call, what result they want, and when they need it. Listen for concerns about access, pets, property, and neighboring trees. Repeat the request back before discussing a solution."
+    },
+    {
+      "heading": "Qualify The Request",
+      "content": "Confirm the address, contact details, service requested, ownership or authority, and access constraints. Ask about urgency and known hazards. Do not promise a price or schedule based on incomplete information. Decide whether the work fits your service area, qualifications, equipment, and insurance."
+    },
+    {
+      "heading": "Inspect And Educate",
+      "content": "Visit or otherwise assess the site using an appropriate process before making commitments. Identify trees and requested work, visible hazards, targets, utilities, and cleanup expectations. Explain options and limitations in plain language. Avoid diagnosing tree health or promising outcomes beyond your competence."
+    },
+    {
+      "heading": "Present A Clear Proposal",
+      "content": "Describe the exact trees and work, exclusions, debris handling, access arrangements, price, payment terms, and expected timing. Include any conditions requiring revision, such as concealed hazards. Use written authorization and a change process. Have a qualified professional review contract language for local requirements."
+    },
+    {
+      "heading": "Handle Questions Honestly",
+      "content": "A customer may ask why your proposal costs more. Explain the scope, preparation, equipment, trained labor, and cleanup included without criticizing competitors. Never claim a job is safe or a tree is healthy simply to close a sale. If the scope changes, revise the proposal and obtain authorization."
+    },
+    {
+      "heading": "Follow Up With Respect",
+      "content": "Agree on a reasonable follow-up time and contact method. Record the outcome and next step. A no can be useful feedback, not permission to pressure someone. Protect customer information, honor communication preferences, and close the loop when a proposal expires or a customer declines."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Role-play an initial call and site visit. Write five discovery questions and a short proposal for one tree, including cleanup and one exclusion."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain listen first using a fictional tree service.",
+    "Work through the field exercise: Role-play an initial call and site visit. Write five discovery questions and a short proposal for one tree, including cleanup and one exclusion.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Role-play an initial call and site visit. Write five discovery questions and a short proposal for one tree, including cleanup and one exclusion.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "01-business-foundations",
+  "next_lesson": "03-estimating"
+}

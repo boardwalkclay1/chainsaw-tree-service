@@ -384,9 +384,9 @@ async function handleWoodwork(
         payload.fullName,
         payload.email,
         payload.phone,
-        payload.projectType,
-        payload.budget,
-        payload.projectDescription
+        payload.projectType || "",
+        payload.budget || "",
+        payload.projectDescription || ""
 
     )
 

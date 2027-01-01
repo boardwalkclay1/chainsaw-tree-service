@@ -1,0 +1,79 @@
+{
+  "id": "01",
+  "course": "Cutting & Saw Operations",
+  "title": "Wood Fiber Basics",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 1,
+  "description": "Conservative instruction in wood fibers, grain direction, growth defects, and the limits of visual assessment, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to wood fibers, grain direction, growth defects, and the limits of visual assessment",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Wood Is Variable",
+      "content": "Wood is a biological material, not a uniform block. Fiber arrangement, moisture, growth, damage, and support differ throughout a tree. A saw operator must expect variation and avoid assuming that an intact outer surface proves sound interior wood."
+    },
+    {
+      "heading": "Fiber Direction",
+      "content": "Fibers run mostly along a stem or branch, but knots, unions, reaction growth, and wounds alter their pattern. Cutting across fibers differs from following them; a split can travel beyond the intended area. Grain direction is useful evidence, not a complete prediction."
+    },
+    {
+      "heading": "Growth Interruptions",
+      "content": "Knots, included bark, cracks, cavities, wounds, and decay interrupt normal fiber continuity. They may change strength or how a piece responds. Observe from a safe position, record concerns, and refer uncertain structure to a qualified person."
+    },
+    {
+      "heading": "Moisture and Condition",
+      "content": "Fresh, dry, frozen, weathered, and decayed wood may respond differently. Weight, friction, and fiber separation can vary. Hidden decay may exist beneath intact bark, so no single visual cue should be treated as proof of strength."
+    },
+    {
+      "heading": "Reading a Cut Face",
+      "content": "A cut face may reveal rings, grain, discoloration, checks, or changes in density. These observations can inform reassessment but cannot certify a piece as safe. Stop if a cut exposes unexpected defects or the material behaves differently from the approved plan."
+    },
+    {
+      "heading": "Safe Observation",
+      "content": "Before authorized work, clarify the objective, identify who could be exposed, and consider what may change. Never make a cut to test uncertain wood. If climbing, rigging, removal, or loaded material is involved, the task requires a trained and authorized crew."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "At ground level, study instructor-prepared samples or photographs. Identify grain, knots, cracks, checks, cavities, and visible decay. Describe what each might mean and what remains unknown. No powered saw, loaded material, or live tree is used in this exercise."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": null,
+  "next_lesson": "02-compression-tension"
+}

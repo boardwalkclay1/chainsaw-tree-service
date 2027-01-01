@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 4
+MECHANICAL ADVANTAGE
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+WHAT MECHANICAL ADVANTAGE MEANS
+========================================================
+
+Mechanical advantage is a way a system changes the relationship between input effort and output force or movement. In rigging, pulley arrangements can help reposition a load or provide a controlled pull. The apparent benefit depends on the actual rope path and the system’s friction.
+
+========================================================
+
+IDEAL AND REAL SYSTEMS
+========================================================
+
+An idealized system may show a theoretical force ratio, but real equipment has friction, rope bending, deflection, and losses. The operator’s effort is not a direct measurement of load at the anchor. Rope stretch and the movement of tree parts can alter behavior.
+
+========================================================
+
+TRACE EVERY ROPE PART
+========================================================
+
+Draw or point to the standing and moving parts of the line, each pulley or redirect, each attachment, and the direction of pull. Count only after you know which segments support or move the load; do not infer advantage from the number of visible pulleys. A redirect may change direction without providing the expected mechanical advantage.
+
+========================================================
+
+ANCHOR FORCES
+========================================================
+
+Mechanical advantage systems can apply substantial force to anchors and attachments, even when the operator’s hand force feels modest. Multiple line segments and direction changes matter. If a pulley is attached to a moving load, forces differ from a fixed redirect attached to a support.
+
+========================================================
+
+MOVEMENT AND CONTROL
+========================================================
+
+Mechanical advantage trades travel for effort in a way that depends on the system, while friction and elasticity affect actual motion. Pulling harder or faster can increase dynamic effects and reduce control. Establish a controlled pace, use the device as designed, and keep workers away from the loaded line and pinch points.
+
+========================================================
+
+EQUIPMENT LIMITATIONS
+========================================================
+
+Each pulley, rope, sling, connector, and anchor has manufacturer-defined limitations. Check compatibility, loading direction, rope diameter, attachment method, and any inspection or retirement criteria. Do not calculate a system rating by simply adding component labels or dividing one number by a theoretical ratio.
+
+========================================================
+
+COMMON MISREADINGS
+========================================================
+
+Common errors include counting pulleys instead of tracing rope segments, confusing a redirect with a moving pulley, assuming all line parts share load equally, and overlooking friction. Another error is treating the crew’s pulling effort as the force at the piece or tree anchor. Sketch the system and ask an experienced instructor to verify the interpretation before a loaded application.
+
+========================================================
+
+GROUND PRACTICE
+========================================================
+
+Use unloaded practice rope and training pulleys to map a simple arrangement. Have each student trace the load path, identify which components move, describe likely anchor directions, and explain where friction occurs. Do not load a training setup unless the instructor has verified all equipment and the exercise conditions.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Build a paper or ground-level diagram for a proposed pull. Mark moving parts, fixed redirects, direction changes, likely force paths, and unresolved manufacturer or anchor questions.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 4
+========================================================

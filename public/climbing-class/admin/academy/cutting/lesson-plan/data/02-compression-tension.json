@@ -1,0 +1,79 @@
+{
+  "id": "02",
+  "course": "Cutting & Saw Operations",
+  "title": "Compression & Tension",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 2,
+  "description": "Conservative instruction in bending loads, compression, tension, binding, movement paths, and changing support, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to bending loads, compression, tension, binding, movement paths, and changing support",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Bending Loads",
+      "content": "A branch or stem may bend under its own weight, wind, supports, or other applied forces. Bending commonly compresses fibers on one side and pulls fibers apart on the other. The force can change as a cut progresses or support is lost."
+    },
+    {
+      "heading": "Compression",
+      "content": "Compression presses fibers together. A loaded section may close a kerf, bind a saw, or move suddenly. The closing direction may not be obvious from one viewpoint. Keep people and escape paths clear of possible movement."
+    },
+    {
+      "heading": "Tension",
+      "content": "Tension pulls fibers apart. A tensioned section can split, spring, or release force as fibers separate. A visible bend gives information but does not reveal every support or hidden defect. Never stand in line with a suspected release path."
+    },
+    {
+      "heading": "Supports Change",
+      "content": "A branch supported at its base and tip behaves differently from one supported at a single point or entangled in nearby growth. Supports can shift during work. Treat every change as a reason to pause and have the qualified lead reassess."
+    },
+    {
+      "heading": "Binding Is a Warning",
+      "content": "A narrowing cut or trapped saw indicates forces are acting. Do not force, twist, or pull a trapped saw from loaded wood. Stop, keep others back, and follow the established procedure under competent supervision."
+    },
+    {
+      "heading": "Movement and Rebound",
+      "content": "Released material may fall, rotate, swing, roll, slide, or rebound; movement can continue after separation. Account for the full travel path, including below and behind the work. If the load path is not understood, do not improvise a release."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Use instructor diagrams or unloaded ground samples to mark suspected compression, tension, support points, and movement zones. Explain what remains uncertain and identify a stop-work trigger. Do not load, bend, suspend, or cut samples."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "01-wood-fiber-basics",
+  "next_lesson": "03-chainsaw-fundamentals"
+}

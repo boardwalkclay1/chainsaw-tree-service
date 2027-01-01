@@ -1,0 +1,78 @@
+{
+  "id": "01",
+  "course": "Arborist Business Academy",
+  "title": "Business Foundations",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 1,
+  "description": "Practical instruction in business foundations for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain build the foundation",
+    "Explain legal and financial setup",
+    "Explain separate business money",
+    "Explain know your costs",
+    "Explain risk and protection",
+    "Explain measure and improve"
+  ],
+  "sections": [
+    {
+      "heading": "Build The Foundation",
+      "content": "A sustainable tree service needs more than a saw and a truck. Define the customers you serve, the work you can perform competently, and the geographic area you can reach reliably. Write down what you will not offer until you have the training, people, equipment, and coverage to do it safely."
+    },
+    {
+      "heading": "Legal And Financial Setup",
+      "content": "Choose a business structure with qualified legal and tax advice. Check registration, local licensing, permits, insurance, employment rules, and tax obligations where you operate. Requirements vary by location and services; filing a name or forming a company does not replace professional advice or required approvals."
+    },
+    {
+      "heading": "Separate Business Money",
+      "content": "Open a separate business account and keep receipts, invoices, and bank records organized. Record income and expenses consistently and reconcile transactions to statements. Set aside funds for taxes with help from a tax professional instead of treating every deposit as money available to spend."
+    },
+    {
+      "heading": "Know Your Costs",
+      "content": "List recurring overhead such as insurance, rent, software, and administrative time. Add job-specific labor, payroll burden, fuel, equipment, disposal, and subcontractor costs. Include maintenance and replacement reserves. A busy calendar does not guarantee a profitable business if the price does not cover the full cost."
+    },
+    {
+      "heading": "Risk And Protection",
+      "content": "Discuss the actual scope of your tree work with an insurance professional. Ask about general liability, commercial auto, workers compensation where required, exclusions, limits, and subcontractor coverage. Verify current coverage and keep certificates accessible; a certificate alone does not change policy terms."
+    },
+    {
+      "heading": "Measure And Improve",
+      "content": "Review cash available, upcoming bills, quoted work, completed work, and unpaid invoices regularly. Compare actual costs with estimates and investigate differences. Start with a simple written plan and revise it as your experience and financial records improve. Never purchase equipment solely because another company owns it."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Build a one-page business outline for a sample tree service. List three startup decisions, five recurring costs, and two questions for local legal, insurance, or tax professionals."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain build the foundation using a fictional tree service.",
+    "Work through the field exercise: Build a one-page business outline for a sample tree service. List three startup decisions, five recurring costs, and two questions for local legal, insurance, or tax professionals.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Build a one-page business outline for a sample tree service. List three startup decisions, five recurring costs, and two questions for local legal, insurance, or tax professionals.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": null,
+  "next_lesson": "02-sales"
+}

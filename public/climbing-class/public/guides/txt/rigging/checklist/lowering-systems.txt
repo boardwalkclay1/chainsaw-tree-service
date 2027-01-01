@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - LOWERING SYSTEMS CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Trace every point in the planned load path.
+[ ] Verify the attachment and rope path are clear of sharp edges.
+[ ] Confirm anchor evaluation is for the actual force direction.
+[ ] Mount device per manufacturer instructions.
+[ ] Verify rope and device compatibility.
+[ ] Assign a trained operator and a separate safe position.
+[ ] Confirm landing zone and exclusion area are clear.
+[ ] Agree on commands and closed-loop acknowledgment.
+[ ] Plan to avoid slack, free fall, and abrupt catching.
+[ ] Keep workers clear of load, bights, and recoil paths.
+[ ] Reassess equipment and tree after each piece.
+[ ] Stop if rope travel or device behavior changes.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

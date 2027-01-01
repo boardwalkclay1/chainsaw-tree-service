@@ -6,6 +6,8 @@ src/modules/staff-worker.js
 =================================================
 */
 
+import { isAdmin } from "./academy.js";
+
 /*
 =================================================
 RESPONSE HELPERS
@@ -96,7 +98,7 @@ STAFF AUTHENTICATION
 =================================================
 */
 
-async function authenticate(request, env) {
+export async function authenticate(request, env) {
   const token = request.headers.get(
     "Cf-Access-Jwt-Assertion"
   );
@@ -318,7 +320,9 @@ export async function handleStaffApi(request, env) {
   let user;
 
   try {
-    user = await authenticate(request, env);
+    user = await isAdmin(request, env)
+      ? { id: "admin", name: "Admin", email: "", role: "admin", status: "active" }
+      : await authenticate(request, env);
   } catch (authError) {
     console.error("Staff authentication:", authError);
 

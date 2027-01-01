@@ -1,0 +1,99 @@
+{
+  "id": "11",
+  "course": "Knots & Hitches Academy",
+  "title": "Final Knots & Hitches Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of rope vocabulary, knot recognition, friction hitches, rigging awareness, inspection, field judgment, and ground-level competency.",
+  "objectives": [
+    "Evaluate rope fundamentals",
+    "Assess bowline and running bowline knowledge",
+    "Evaluate Blake\u2019s hitch, Prusik, and Distel hitch awareness",
+    "Assess rigging knot understanding",
+    "Evaluate inspection and compatibility knowledge",
+    "Observe ground-level practice using unloaded rope",
+    "Evaluate stop-work decisions and communication",
+    "Document instructor observations and progress"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students demonstrate course knowledge through instructor questions, rope identification, ground-level exercise, inspection, and safe decision-making."
+    },
+    {
+      "heading": "Rope Fundamentals",
+      "content": "Identify rope parts, vocabulary, and visible condition concerns."
+    },
+    {
+      "heading": "Bowline Knowledge",
+      "content": "Explain fixed and running bowline structure, limits, and approved finishing requirements."
+    },
+    {
+      "heading": "Friction Hitch Knowledge",
+      "content": "Identify Blake\u2019s hitch, Prusik, and Distel hitch; explain compatibility and approved configurations."
+    },
+    {
+      "heading": "Rigging Knot Awareness",
+      "content": "Explain that a knot is one element in a complete rigging system requiring planning and qualified supervision."
+    },
+    {
+      "heading": "Inspection Assessment",
+      "content": "Trace structure and check dressing, finish, rope condition, connectors, and compatibility; state action for questionable equipment."
+    },
+    {
+      "heading": "Ground-Level Practical",
+      "content": "Demonstrate assigned configurations only on unloaded practice rope using an approved reference."
+    },
+    {
+      "heading": "Field Judgment",
+      "content": "Respond to changed conditions, damage, unclear configuration, unexpected hitch behavior, and stop-work direction."
+    },
+    {
+      "heading": "Emergency Awareness",
+      "content": "Explain site-specific communication and rescue planning."
+    },
+    {
+      "heading": "Final Instructor Review",
+      "content": "Instructor records result, directs further practice, and confirms completion is not independent authorization."
+    }
+  ],
+  "equipment": [
+    "Clean unloaded practice rope",
+    "Instructor-approved references",
+    "Correct and incorrect practice examples",
+    "Manufacturer documentation",
+    "Inspection checklist",
+    "Evaluation record"
+  ],
+  "instructor_demonstration": [
+    "Explain evaluation expectations",
+    "Present approved and incorrect examples",
+    "Demonstrate structured inspection",
+    "Explain stop-work and verification requirements",
+    "Review errors"
+  ],
+  "student_activities": [
+    "Answer course questions",
+    "Identify rope parts and knots",
+    "Complete assigned ground-level practice",
+    "Inspect example and report concerns",
+    "Respond to judgment scenarios"
+  ],
+  "evaluation": {
+    "type": "Instructor competency assessment",
+    "passing_requirements": [
+      "Required lessons completed",
+      "Knowledge assessment passed at instructor-set threshold",
+      "Identifies common knot and rope defects",
+      "Completes required ground-level exercises",
+      "Explains compatibility, finish, and inspection requirements",
+      "Follows stop-work instructions and communicates uncertainty",
+      "Instructor approval recorded"
+    ]
+  },
+  "safety_note": "Evaluation is ground-level with unloaded rope unless a qualified instructor separately approves an appropriate supervised activity. Course completion does not establish certification or authorize unsupervised climbing, life-support use, or live rigging.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 3
+LOWERING SYSTEMS
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+PURPOSE OF A LOWERING SYSTEM
+========================================================
+
+A lowering system provides controlled movement of a cut piece toward a planned landing area. It may use a rigging point, a line, and a ground-level device operated by a trained worker. The exact configuration depends on the tree, piece, target, rope path, and equipment instructions. A lowering device is only one part of a larger load path.
+
+========================================================
+
+LOAD PATH
+========================================================
+
+Trace the load from the piece through its attachment, rope, redirects, device, anchor, and supporting tree or structure. Include the ground worker and the direction in which the anchor may be pulled. Every contact point can introduce friction, abrasion, heat, or a change in direction. A valid plan accounts for all of these points rather than focusing only on the device.
+
+========================================================
+
+SELECTING A CONTROL POINT
+========================================================
+
+Choose an attachment point based on tree condition, expected force direction, rope path, and the intended movement of the piece. Consider whether the point can resist the resulting load and whether its failure could create a second hazard. Defects, weak unions, damaged bark, and dead or decayed material require caution. An experienced qualified person must assess the anchor and configuration.
+
+========================================================
+
+DEVICE SETUP
+========================================================
+
+Mount the lowering device exactly as specified by its manufacturer. Confirm it is secure, correctly oriented, compatible with the line, and positioned where the operator can work without entering the load path. Keep the line from contacting sharp edges or interfering with the climber’s life-support system. Before use, inspect the device and verify that the planned line path is clear.
+
+========================================================
+
+FRICTION AND CONTROL
+========================================================
+
+Friction resists rope movement and can help the operator manage a load. It is affected by the device, rope, contact surface, wraps or configuration, and the speed and amount of movement. Too little control can allow a piece to accelerate; excessive or poorly managed friction can create heat, wear, or abrupt loading. Do not use a generic number of wraps as a substitute for the manufacturer’s instructions.
+
+========================================================
+
+AVOIDING SHOCK LOAD
+========================================================
+
+A slack line followed by a sudden catch can sharply increase force in the system. Keep slack and fall distance within the planned method, and avoid allowing a piece to free-fall into the line. A moving piece may swing, rotate, or snag before it is lowered. Revise the cut and control plan to reduce sudden movement.
+
+========================================================
+
+WORK ZONES AND PERSONNEL
+========================================================
+
+Keep the landing zone clear and establish a separate safe position for the lowering operator. No worker should stand below a suspended piece, between the line and an obstacle, or in a foreseeable recoil path. The climber must maintain an appropriate independent life-support system; rigging lines are not substitutes. Make sure workers know who controls the line, who gives commands, and how to stop the operation.
+
+========================================================
+
+VERIFY BEFORE EACH CYCLE
+========================================================
+
+After each piece, check for equipment movement, heating, abrasion, anchor changes, line damage, and altered tree condition. Reassess the next piece; do not assume the previous setup remains appropriate. Stop if the rope does not run as expected or communication is lost. Record and communicate hazards so the whole crew can adapt safely.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+On the ground, trace a sample line from mock piece to anchor and device. Name each possible contact, exposure, and stop condition before rehearsing a controlled, unloaded signal sequence.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 3
+========================================================

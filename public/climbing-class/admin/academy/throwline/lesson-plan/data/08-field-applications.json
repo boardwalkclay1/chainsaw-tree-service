@@ -1,0 +1,80 @@
+{
+  "id": "08",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Field Applications",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Operational Use",
+  "order": 8,
+  "description": "Throwline work belongs inside a site-specific crew plan, with clear roles, controlled zones, and independent climber assessment.",
+  "objectives": [
+    "Explain the purpose and limits of field applications",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "Throwline is one element of a planned tree-work operation. Ground placement must fit site controls, crew roles, tree assessment, and communication. A technically neat throw can still be inappropriate if the work zone is uncontrolled or the route has not been verified.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "Clear field procedures prevent repeated attempts, accidental entanglement, and confusion about who controls the area. They help the crew adapt to changing site conditions and protect people, property, and trees. Throwline can support access but cannot bypass qualifications, inspection, or rescue planning.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Use only within an established work plan with a designated operator, controlled zone, clear communication, and observable route. Check utilities, traffic, public access, equipment movement, weather, and the emergency plan. Stop if the crew loses control, the operation changes, or an uncontrolled hazard appears.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Brief roles, objective, exclusion zone, communication, and stop signal. Inspect and set up kit, check route and landing zone, and wait for clearance. After placement, report actual route, ball location, snag, and uncertainty. The qualified climber independently inspects tree and system; only that person decides whether and how to proceed. Keep throwline separate from life-support components during transfer and storage.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Check equipment, boundaries, communication, and environmental conditions throughout work. Recheck after any snag or unusual contact. Before system use, the qualified climber inspects the actual route and components under training and manufacturer instructions. Ground observations support but never replace this assessment.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "Mistakes include skipping briefing, throwing while equipment is moving, leaving public in the zone, failing to report a snag, and assuming the climber saw the same route. Time pressure must never override stop-work authority. Restore controls before resuming.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "========================================================\n\nOVERVIEW\n\nThrowline is one element of a planned tree-work operation. Ground placement must fit site controls, crew roles, tree assessment, and communication. A technically neat throw can still be inappropriate if the work zone is uncontrolled or the route has not been verified.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Use a site-specific crew plan. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nDefine roles, zone, and stop signal.\nReport facts, not anchor approval.\nSeparate placement gear from life support.\nStop when control is lost."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: Throwline work belongs inside a site-specific crew plan, with clear roles, controlled zones, and independent climber assessment.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "07-advanced-throwing",
+  "next_lesson": "09-common-mistakes"
+}

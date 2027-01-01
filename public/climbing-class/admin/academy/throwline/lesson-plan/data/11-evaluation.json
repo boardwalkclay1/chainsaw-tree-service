@@ -1,0 +1,87 @@
+{
+  "id": "11",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Final Throwline & Throwball Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of student knowledge, equipment awareness, ground-level placement technique, line management, field communication, and supervised safety judgment.",
+  "objectives": [
+    "Evaluate understanding of throwline fundamentals",
+    "Verify throwline and throwball inspection knowledge",
+    "Assess route planning and hazard recognition",
+    "Evaluate ground-level placement and line-management awareness",
+    "Assess field communication and equipment separation",
+    "Document instructor observations and student progress"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students demonstrate course knowledge through instructor questioning, equipment identification, scenario discussion, and supervised ground-level practice. Evaluation focuses on process, communication, and judgment rather than distance or height."
+    },
+    {
+      "heading": "Equipment Knowledge",
+      "content": "Students identify throwline, throwball, storage, and connection components; describe compatibility and manufacturer instructions; and distinguish throwline from life-support rope."
+    },
+    {
+      "heading": "Equipment Inspection",
+      "content": "Students inspect line, ball covering, seams, connections, and storage. They identify cuts, abrasion, glazing, contamination, damage, or uncertain condition and explain removal from use pending appropriate evaluation."
+    },
+    {
+      "heading": "Route and Landing-Zone Planning",
+      "content": "Students identify visible route, likely ball travel and landing zone, people and property exposure, utility conflicts, and route uncertainties. They explain why successful placement does not verify a branch or anchor."
+    },
+    {
+      "heading": "Controlled Throwing Technique",
+      "content": "Students prepare clear feed, stable ground position, instructor-approved target, and controlled zone. They demonstrate an approved method only after the instructor confirms the area is clear."
+    },
+    {
+      "heading": "Isolation and Line Management",
+      "content": "Students locate line ends, keep line clear of their bodies, and describe a stop-and-assess response to resistance. They do not jerk a snag, climb the line, or use body weight or machinery to recover it."
+    },
+    {
+      "heading": "Field Communication",
+      "content": "Students brief roles, use a stop signal, report what actually happened, and communicate uncertainty to the qualified climber. They accept route rejection and stop when site control is lost."
+    },
+    {
+      "heading": "Final Instructor Review",
+      "content": "The instructor reviews knowledge and practical observations, identifies critical errors or additional practice needs, and records the result. Completion does not authorize climbing or replace qualifications, rescue planning, or employer approval."
+    }
+  ],
+  "equipment": [
+    "Serviceable throwline and compatible throwball",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Inspection checklist and scenario prompts",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review controlled area and emergency plan",
+    "Present equipment examples and inspection concerns",
+    "Demonstrate approved ground-level placement process",
+    "Introduce a stop-work scenario and model response",
+    "Explain assessment and reassessment process"
+  ],
+  "student_activities": [
+    "Complete course-wide knowledge review",
+    "Inspect and identify throwline system",
+    "Brief and perform a supervised ground-level scenario",
+    "Respond to instructor-introduced hazard using stop-work communication",
+    "Explain limits of placement and course completion"
+  ],
+  "evaluation": {
+    "type": "Instructor competency assessment",
+    "passing_requirements": [
+      "All lessons and knowledge checks completed",
+      "Identifies equipment and recognizes critical defects",
+      "Plans controlled route and landing zone with hazards identified",
+      "Demonstrates approved ground-level technique under direct supervision",
+      "Communicates accurately and follows stop-work instructions",
+      "Explains that throwline does not certify an anchor or authorize unsupervised climbing"
+    ]
+  },
+  "safety_note": "All practical evaluation is ground-level, under qualified supervision, and conducted in a controlled area with an established emergency plan. Do not use throwline as life support or to test a branch. Follow manufacturer guidance and applicable site procedures.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

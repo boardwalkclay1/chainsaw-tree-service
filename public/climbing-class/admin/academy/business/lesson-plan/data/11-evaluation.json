@@ -1,0 +1,80 @@
+{
+  "id": "11",
+  "course": "Arborist Business Academy",
+  "title": "Final Business Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of business knowledge and a practical fictional arborist job from inquiry through closeout.",
+  "objectives": [
+    "Evaluate business foundations and local compliance awareness",
+    "Assess sales, estimating, and marketing decisions",
+    "Assess customer service, scheduling, and operations",
+    "Review growth systems and leadership",
+    "Document a practical improvement plan"
+  ],
+  "sections": [
+    {
+      "heading": "Evaluation Overview",
+      "content": "Review completed chapters, checklists, the 20-question final exam, and a fictional job exercise. Provide feedback and reassessment when needed."
+    },
+    {
+      "heading": "Foundations and Compliance",
+      "content": "Explain the business scope, recordkeeping, insurance review, and the need to verify licensing, employment, and tax rules locally."
+    },
+    {
+      "heading": "Sales and Marketing",
+      "content": "Identify a qualified lead, record its source, and demonstrate a respectful discovery conversation and clear written scope."
+    },
+    {
+      "heading": "Estimating",
+      "content": "Calculate complete costs, a stated markup, and the resulting margin. Explain assumptions and a change authorization."
+    },
+    {
+      "heading": "Customer Service and Scheduling",
+      "content": "Prepare a realistic schedule with travel and a buffer, communicate a delay, and respond professionally to a customer concern."
+    },
+    {
+      "heading": "Operations and Safety",
+      "content": "Present a crew handoff, site hazard briefing, stop-work trigger, and appropriate emergency response and aerial rescue planning."
+    },
+    {
+      "heading": "Growth and Leadership",
+      "content": "Explain cash forecasting, one meaningful measure, a process improvement, role assignment, and a non-retaliatory response to a safety concern."
+    },
+    {
+      "heading": "Instructor Review",
+      "content": "Review the final exam and exercise, document results and needed practice, and reassess after targeted instruction when necessary."
+    }
+  ],
+  "equipment": [
+    "Final exam and answer key",
+    "Fictional customer and job scenario",
+    "Estimate and schedule worksheets",
+    "Checklist and instructor evaluation notes"
+  ],
+  "instructor_demonstration": [
+    "Present the fictional scenario and assessment criteria.",
+    "Demonstrate the estimate and markup-versus-margin calculation.",
+    "Explain how a scope change and safety concern are escalated."
+  ],
+  "student_activities": [
+    "Complete the 20-question final exam.",
+    "Prepare a fictional proposal, estimate, schedule, job briefing, and closeout plan.",
+    "Explain a cash-flow risk and one measurable improvement."
+  ],
+  "evaluation": {
+    "type": "Written final exam and instructor-reviewed practical assessment",
+    "passing_requirements": [
+      "Complete all required lessons and checklists.",
+      "Answer at least 14 of 20 final exam questions correctly.",
+      "Complete the fictional job exercise and explain costs, customer communication, and change authorization.",
+      "Identify stop-work and emergency planning responsibilities and the need for local professional advice.",
+      "Correct missed concepts and obtain instructor approval; reassess after additional practice when needed."
+    ]
+  },
+  "safety_note": "Exercises use fictional records and do not authorize hazardous tree work. Verify local licensing, insurance, employment, and tax requirements with qualified professionals.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

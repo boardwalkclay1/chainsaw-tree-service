@@ -1,0 +1,85 @@
+{
+  "id": "03",
+  "course": "Rigging Academy",
+  "title": "Lowering Systems",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Lowering Systems",
+  "order": 3,
+  "description": "Instruction in lowering systems, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain lowering systems in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Purpose Of A Lowering System",
+      "content": "A lowering system provides controlled movement of a cut piece toward a planned landing area. It may use a rigging point, a line, and a ground-level device operated by a trained worker. The exact configuration depends on the tree, piece, target, rope path, and equipment instructions. The system should be understood by everyone involved before the cut begins. A lowering device is only one part of a larger load path."
+    },
+    {
+      "heading": "Load Path",
+      "content": "Trace the load from the piece through its attachment, rope, redirects, device, anchor, and supporting tree or structure. Include the ground worker and the direction in which the anchor may be pulled. Every contact point can introduce friction, abrasion, heat, or a change in direction. An unexpected bend around bark or hardware may change control and load. A valid plan accounts for all of these points rather than focusing only on the device."
+    },
+    {
+      "heading": "Selecting A Control Point",
+      "content": "Choose an attachment point based on tree condition, expected force direction, rope path, and the intended movement of the piece. Consider whether the point can resist the resulting load and whether its failure could create a second hazard. Defects, weak unions, damaged bark, and dead or decayed material require caution. Never infer capacity from branch size alone. An experienced qualified person must assess the anchor and configuration."
+    },
+    {
+      "heading": "Device Setup",
+      "content": "Mount the lowering device exactly as specified by its manufacturer. Confirm it is secure, correctly oriented, compatible with the line, and positioned where the operator can work without entering the load path. Keep the line from contacting sharp edges or interfering with the climber’s life-support system. Do not improvise wraps or attachments beyond approved instructions. Before use, inspect the device and verify that the planned line path is clear."
+    },
+    {
+      "heading": "Friction And Control",
+      "content": "Friction resists rope movement and can help the operator manage a load. It is affected by the device, rope, contact surface, wraps or configuration, and the speed and amount of movement. Too little control can allow a piece to accelerate; excessive or poorly managed friction can create heat, wear, or abrupt loading. Operators must know the device-specific method and maintain communication. Do not use a generic number of wraps as a substitute for the manufacturer’s instructions."
+    },
+    {
+      "heading": "Avoiding Shock Load",
+      "content": "A slack line followed by a sudden catch can sharply increase force in the system. Keep slack and fall distance within the planned method, and avoid allowing a piece to free-fall into the line. A moving piece may swing, rotate, or snag before it is lowered. The operator should not attempt to arrest an unplanned event by standing in a dangerous position or wrapping a line around the body. Revise the cut and control plan to reduce sudden movement."
+    },
+    {
+      "heading": "Work Zones And Personnel",
+      "content": "Keep the landing zone clear and establish a separate safe position for the lowering operator. No worker should stand below a suspended piece, between the line and an obstacle, or in a foreseeable recoil path. The climber must maintain an appropriate independent life-support system; rigging lines are not substitutes. Make sure workers know who controls the line, who gives commands, and how to stop the operation."
+    },
+    {
+      "heading": "Verify Before Each Cycle",
+      "content": "After each piece, check for equipment movement, heating, abrasion, anchor changes, line damage, and altered tree condition. Reassess the next piece; do not assume the previous setup remains appropriate. Stop if the rope does not run as expected or communication is lost. After a significant load or unusual event, inspect and quarantine suspect gear. Record and communicate hazards so the whole crew can adapt safely."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "02-equipment",
+  "next_lesson": "04-mechanical-advantage"
+}

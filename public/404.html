@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found | Chainsaw Clay</title>
+<script>
+/* Older admin menus link to /admin/...; send those to where the pages live. */
+(() => {
+  const match = location.pathname.match(/^\/admin(?:\/pages)?(?:\/(.*))?$/);
+  if (!match) return;
+  const rest = (match[1] || "dashboard.html").replace(/^staff\/(?=.)(?!index)/, "staff/pages/");
+  location.replace("/climbing-class/admin/pages/" + (rest === "staff/" ? "staff/index.html" : rest) + location.search);
+})();
+</script>
+</head>
+<body>
+<h1>Page not found</h1>
+<p><a href="/">Back to Chainsaw Clay</a></p>
+</body>
+</html>

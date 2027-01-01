@@ -9,47 +9,17 @@ MAIN LESSON CONTROLLER
 
 const ACADEMY = "/climbing-class/admin/academy";
 
-const COURSES = {
-  rappelling: {
-    title: "Rappelling Fundamentals",
-    path: `${ACADEMY}/rappelling/lesson-plan`,
-    lessons: [
-      ["01-introduction", "Introduction to Rappelling"],
-      ["02-throwball", "Throwball & Throwline"],
-      ["03-harnesses", "Climbing Harnesses"],
-      ["04-lifeline", "Your Lifeline"],
-      ["05-carabiners", "Carabiners & Connections"],
-      ["06-bowline", "The Bowline Knot"],
-      ["07-blakes-hitch", "Blake's Hitch"],
-      ["08-friction", "Friction & Knot Dressing"],
-      ["09-body-position", "Body Position & Center of Gravity"],
-      ["10-descent", "Controlled Descent"],
-      ["11-evaluation", "Final Evaluation"]
-    ]
-  },
+let COURSES = {};
 
-  "gear-and-safety": {
-    title: "Tree Work Safety & Equipment",
-    path: `${ACADEMY}/gear-and-safety/lesson-plan`,
-    lessons: [
-      ["01-fall-prevention", "Fall Prevention"],
-      ["02-rappelling-equipment", "Rappelling Equipment"],
-      ["03-chainsaw-anatomy", "Chainsaw Anatomy"],
-      ["04-bars-and-chains", "Chainsaw Bars & Chains"],
-      ["05-chainsaw-maintenance", "Chainsaw Maintenance"],
-      ["06-chainsaw-safety", "Chainsaw Safety"],
-      ["07-chain-sharpening-introduction", "Chain Sharpening"],
-      ["08-ropes-and-lifelines", "Ropes & Lifelines"],
-      ["09-carabiners-and-connectors", "Carabiners & Connectors"],
-      ["10-osha-tree-work-safety", "OSHA Tree Work Safety"],
-      ["11-hard-hats-and-ppe", "Hard Hats & PPE"],
-      ["12-falling-limbs", "Falling Limbs"],
-      ["13-jobsite-distractions", "Jobsite Distractions"],
-      ["14-final-evaluation", "Final Evaluation"],
-      ["15-safety-review", "Safety Review"]
-    ]
-  }
-};
+async function loadManifest() {
+  const response = await fetch("/climbing-class/public/json/courses.json", { cache: "no-cache" });
+  const { courses } = await response.json();
+  COURSES = Object.fromEntries(courses.map(course => [course.key, {
+    title: course.title,
+    path: `${ACADEMY}/${course.key}/lesson-plan`,
+    lessons: course.lessons.map(lesson => [lesson.id, lesson.title])
+  }]));
+}
 
 const $ = id => document.getElementById(id);
 const params = new URLSearchParams(window.location.search);
@@ -61,17 +31,8 @@ function getCourseId() {
     return requested;
   }
 
-  const path = window.location.pathname;
-
-  if (path.includes("/gear-and-safety/")) {
-    return "gear-and-safety";
-  }
-
-  if (path.includes("/rappelling/")) {
-    return "rappelling";
-  }
-
-  return null;
+  return Object.keys(COURSES)
+    .find(id => window.location.pathname.includes(`/${id}/`)) || null;
 }
 
 function element(tag, className = "", text = "") {
@@ -309,6 +270,8 @@ function renderNavigation(courseId, lessonId) {
 }
 
 async function initializeLessons() {
+  if (!$("lessonList") && !$("lessonContent")) return;
+  await loadManifest();
   const courseId = getCourseId();
 
   if (!courseId) {

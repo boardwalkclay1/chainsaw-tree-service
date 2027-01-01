@@ -1,0 +1,86 @@
+{
+  "id": "15",
+  "course": "Tree Work Safety & Equipment",
+  "title": "Safety Review and Continuing Education",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Safety Review",
+  "order": 15,
+  "description": "Reviewing essential safety practices, reinforcing hazard awareness, and encouraging continued learning after completion of the Tree Work Safety and Equipment course.",
+  "objectives": [
+    "Review essential safety principles",
+    "Reinforce fall prevention awareness",
+    "Review chainsaw safety",
+    "Reinforce equipment inspection habits",
+    "Review protective equipment requirements",
+    "Understand the importance of communication",
+    "Recognize changing workplace hazards",
+    "Understand continuing education",
+    "Develop a personal safety improvement plan"
+  ],
+  "sections": [
+    {
+      "heading": "Safety Review Overview",
+      "content": "Students review course principles supporting hazard recognition, careful preparation, appropriate equipment use, and responsible stop-work decisions."
+    },
+    {
+      "heading": "Fall Prevention and Climbing",
+      "content": "Review fall hazards, climbing-system compatibility, harness and rope inspection, qualified supervision, and the limits of written instruction."
+    },
+    {
+      "heading": "Chainsaw and Equipment Safety",
+      "content": "Review task-appropriate protective equipment, equipment condition, manufacturer instructions, safe work procedures, and conditions requiring equipment to be removed from use."
+    },
+    {
+      "heading": "Worksite and Environmental Hazards",
+      "content": "Reassess overhead hazards, tree and anchor concerns, electrical exposure, weather, changing site conditions, and unauthorized people."
+    },
+    {
+      "heading": "Communication and Emergency Awareness",
+      "content": "Confirm roles, communication methods, stop-work expectations, and emergency arrangements before work. Pause when essential communication is unavailable."
+    },
+    {
+      "heading": "Continuing Education",
+      "content": "Maintain task-specific training, seek qualified instruction, and review applicable procedures and manufacturer information as equipment or work changes."
+    },
+    {
+      "heading": "Personal Safety Improvement Plan",
+      "content": "Students identify an area for further learning, a qualified resource or instructor, and a next step that does not exceed their current training."
+    },
+    {
+      "heading": "Instructor Review",
+      "content": "The instructor reviews unresolved questions, identifies additional training needs, and documents the review. This lesson does not authorize hazardous work."
+    }
+  ],
+  "equipment": [
+    "Course materials",
+    "Jobsite hazard review checklist",
+    "Equipment inspection examples",
+    "Emergency communication plan"
+  ],
+  "instructor_demonstration": [
+    "Review fall-prevention and climbing hazards",
+    "Demonstrate equipment inspection decision-making using examples",
+    "Discuss changing worksite conditions and communication",
+    "Review stop-work and emergency awareness"
+  ],
+  "student_activities": [
+    "Identify hazards in sample worksite scenarios",
+    "Explain when questionable equipment should be removed from use",
+    "Describe appropriate communication and stop-work responses",
+    "Identify a personal continuing-education goal"
+  ],
+  "evaluation": {
+    "type": "Knowledge and safety observation",
+    "passing_requirements": [
+      "Recognizes hazards and changing conditions",
+      "Explains equipment inspection and manufacturer-instruction responsibilities",
+      "Understands communication and emergency planning",
+      "Identifies when work should stop",
+      "Recognizes the need for task-specific qualified training"
+    ]
+  },
+  "safety_note": "Practical activities require qualified supervision, appropriate equipment, a suitable environment, and task-specific safety procedures. Stop work when conditions, instructions, or equipment are uncertain.",
+  "previous_lesson": "14-final-evaluation",
+  "next_lesson": null
+}

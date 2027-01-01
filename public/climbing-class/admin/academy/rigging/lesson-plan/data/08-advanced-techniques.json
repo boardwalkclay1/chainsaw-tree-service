@@ -1,0 +1,85 @@
+{
+  "id": "08",
+  "course": "Rigging Academy",
+  "title": "Advanced Techniques",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Advanced Techniques",
+  "order": 8,
+  "description": "Instruction in advanced techniques, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain advanced techniques in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Advanced Means More Variables",
+      "content": "Advanced rigging techniques combine multiple lines, redirects, controlled movement, or specialized equipment. Complexity does not automatically improve safety or productivity. Each additional component introduces another interaction, possible failure mode, and force path. Before considering a complex technique, verify that the simpler methods are unsuitable and that the crew has the knowledge, equipment, and supervision to manage the added variables."
+    },
+    {
+      "heading": "Define The Objective",
+      "content": "State what the technique must accomplish: limit swing, move material laterally, lower without striking a target, or control a particular sequence. Separate the desired outcome from a preferred device or familiar setup. A clear objective helps identify whether the technique is appropriate. If the objective is vague or the plan depends on an unverified assumption, stop and seek a simpler, more controllable approach."
+    },
+    {
+      "heading": "Map The Complete System",
+      "content": "Sketch every piece, line, attachment, redirect, device, anchor, and direction of movement. Trace the load path and note which parts move and which remain fixed. Mark likely contact, pinch, and recoil points. Consider what happens if a line stretches, a piece rotates, or one component shifts. An advanced system should be understandable to the whole crew before it is installed; if it cannot be explained clearly, it is not ready to use."
+    },
+    {
+      "heading": "Multiple Lines And Interactions",
+      "content": "When two or more lines affect a piece, one line may take load before another or movement may transfer force unexpectedly. Do not assume the lines share load equally or that one system will safely back up another. Identify which line controls each direction, when it becomes loaded, and how the crew will prevent entanglement or conflicting commands. Use only a configuration verified by a qualified person and consistent with manufacturer instructions."
+    },
+    {
+      "heading": "Controlled Movement",
+      "content": "Advanced techniques can involve swing, lateral travel, or staged lowering. Predict the piece’s path and the energy associated with its movement. A line that guides motion may not be designed to arrest it. Sudden tension, collision, snagging, or a hard stop can create dynamic loads and damage equipment or anchors. Keep workers outside the likely path and use a conservative plan with defined stop conditions."
+    },
+    {
+      "heading": "Device And Tree Compatibility",
+      "content": "Specialized devices and complex configurations require careful compatibility checks. Review allowable rope sizes, attachment methods, loading directions, inspection intervals, and manufacturer WLL. Check the tree and anchor for the actual force directions, including redirected or combined loads. The same component may behave differently in a different configuration. Do not modify, substitute, or combine equipment based on appearance or informal advice."
+    },
+    {
+      "heading": "Practice And Authorization",
+      "content": "Practice new techniques first through drawings, tabletop models, or unloaded ground-level setups. A qualified instructor should verify the setup and explain the intended load path before any operational use. Elevated, tensioned, or loaded practice requires an approved training plan, suitable environment, exclusion zone, and rescue readiness. Students should not independently trial a technique on a job because it looks similar to a demonstration."
+    },
+    {
+      "heading": "Decision To Simplify",
+      "content": "An advanced method should be abandoned if the crew cannot identify all anchors, verify the equipment, predict movement, maintain communication, and protect people from the line of fire. Simplifying may mean making smaller pieces, choosing another attachment, using a different access method, or stopping work. Professional judgment includes recognizing when a method exceeds the team’s competence or the site’s safe limits."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "07-load-analysis",
+  "next_lesson": "09-common-mistakes"
+}

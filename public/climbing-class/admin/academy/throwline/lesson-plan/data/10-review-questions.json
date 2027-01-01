@@ -1,0 +1,82 @@
+{
+  "id": "10",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Final Review: Throwline & Throwball Mastery",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Review",
+  "order": 10,
+  "description": "Integrate inspection, planning, communication, controlled throwing, observation, and factual reporting; course completion does not authorize climbing.",
+  "objectives": [
+    "Explain the purpose and limits of review questions",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "This final review connects equipment inspection, route planning, controlled throwing, isolation, field communication, and conservative judgment. Students should explain both what a throwline can do and what it cannot establish. Knowledge does not itself authorize elevated or independent climbing.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "Mastery is shown by a safe repeatable process: inspect, plan, communicate, throw only when controlled, observe, and report. It also means recognizing hazards, respecting manufacturer limits, and choosing to stop when conditions exceed the crew’s control or the student’s training.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Complete this review after the previous chapters and supervised ground exercises. The instructor may use written questions, equipment identification, scenarios, and ground-level observation. Any practical assessment is controlled and supervised. Do not treat this review as climbing authorization.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Integrate the full sequence: check equipment and zone; identify the visible route and landing area; state roles and stop signal; confirm clearance; make the approved controlled placement; watch and manage line; then report what happened. The qualified climber separately assesses the tree and system. If conditions change or gear is questionable, stop and reset.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Students describe checks for line, ball, attachments, storage, and the practice area. Recognize cuts, abrasion, glazing, contamination, damaged seams, insecure connections, and unknown condition. Follow manufacturer care and retirement direction; do not invent load ratings. Instructor evaluates communication and stop-work response.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "Assessment does not reward speed. Critical errors include treating a throw as anchor proof, pulling a snag by force, throwing toward people or utilities, ignoring damaged equipment, or continuing after loss of control. Stop and provide directed practice before reassessment.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "A course-wide scenario can include inspection, briefing, route selection, controlled placement, factual handoff, and an introduced stop hazard. The instructor evaluates process and judgment, not height or distance. Completion records academy assessment only and does not replace professional qualifications or rescue planning.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Inspect, plan, communicate, throw, observe, report. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nThrowline is not life support.\nNever infer anchor strength from appearance or tension.\nFollow manufacturer guidance and supervision.\nStop whenever control or safety is uncertain."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: Integrate inspection, planning, communication, controlled throwing, observation, and factual reporting; course completion does not authorize climbing.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Instructor competency assessment",
+    "passing_requirements": [
+      "Completes required course lessons and knowledge checks",
+      "Identifies serviceable equipment and critical defects",
+      "Plans route and landing area with hazards and unknowns identified",
+      "Demonstrates controlled ground-level technique under supervision",
+      "Communicates accurately and follows stop-work direction",
+      "Explains that placement does not establish anchor suitability or authorize climbing"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "09-common-mistakes",
+  "next_lesson": "11-evaluation"
+}

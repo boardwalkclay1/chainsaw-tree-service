@@ -1,0 +1,85 @@
+{
+  "id": "06",
+  "course": "Rigging Academy",
+  "title": "Communication",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Crew Communication",
+  "order": 6,
+  "description": "Instruction in communication, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain communication in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Communication Is A Safety Control",
+      "content": "Rigging depends on coordinated actions by the climber, ground operator, and crew. A clear plan can fail if a command is missed or assumed. Agree on concise commands, who may issue them, and what response confirms understanding. Radios, voice, or agreed signals may be used, but the crew needs a backup when noise, distance, or obstruction makes the primary method unreliable. Communication is part of the system, not an afterthought."
+    },
+    {
+      "heading": "Pre-Job Briefing",
+      "content": "Before work begins, identify roles, the planned sequence, equipment, anchor and rope path, landing area, exclusion zones, and stop-work procedure. Discuss tree and site hazards, changing conditions, emergency communication, and rescue arrangements. Make sure each person can explain their role and the intended movement of the piece. Invite questions and resolve uncertainty before anyone commits to a cut. A briefing is not complete if a worker cannot hear or understand it."
+    },
+    {
+      "heading": "Standardized Commands",
+      "content": "Use commands that are short, distinct, and specific to the task. Avoid vague phrases that can mean different things to different people. Decide what phrase means prepare, take up slack, hold, lower, and stop, and confirm the crew shares the meaning. Do not begin a cut or movement on an unconfirmed command. Only the designated operator should act on movement instructions, while anyone can call an immediate stop."
+    },
+    {
+      "heading": "Closed-Loop Confirmation",
+      "content": "The sender gives a command, the receiver repeats or acknowledges it, and the sender confirms before the action proceeds. For a critical movement, the operator should state the current status and wait for an explicit next instruction. If the message is incomplete or contradictory, stop and clarify. A lack of response is not permission. Keep the line still and workers clear until everyone agrees on the next step."
+    },
+    {
+      "heading": "Stop-Work Authority",
+      "content": "Every crew member must be able to call stop for a hazard, uncertainty, or lost communication. Stop commands should be treated as immediate and unconditional. Work resumes only after the hazard is understood, the plan is revised if needed, and the crew confirms readiness. Do not punish a good-faith stop. A worker who feels pressured to continue may be the only person who sees a developing hazard."
+    },
+    {
+      "heading": "Radio And Signal Limits",
+      "content": "Radios can fail, batteries can run low, and background noise can mask words. Hand signals may be blocked by a tree or line. Establish a backup method before entering a position where normal communication might be lost. Test equipment and confirm channels or signals. Never use an ambiguous gesture or infer movement from silence. If the climber and ground worker cannot reliably communicate, pause the operation."
+    },
+    {
+      "heading": "Communicate Changing Conditions",
+      "content": "Report rope movement, device heat, anchor shifts, unexpected cracks, changing weather, a person entering the zone, or any mismatch between the plan and reality. State what was observed and where. Reassess before continuing. Keep messages factual and concise; avoid assumptions about what another worker can see. A ground worker may have a better view of the landing area while the climber sees the attachment point, so both perspectives matter."
+    },
+    {
+      "heading": "Practice The Sequence",
+      "content": "At ground level, rehearse a briefing and a mock lowering cycle with no suspended load. Practice commands, acknowledgments, stop calls, and backup communications. Include a lost-contact scenario in which the correct response is to hold position and clarify. The purpose is to make safe habits familiar before work conditions are demanding. Do not turn a communication drill into an unapproved loaded exercise."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "05-speedlines",
+  "next_lesson": "07-load-analysis"
+}

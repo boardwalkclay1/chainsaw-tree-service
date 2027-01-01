@@ -1,0 +1,133 @@
+========================================================
+THROWLINE EQUIPMENT KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+Name the basic parts of a throwline setup.
+
+Answer:
+
+Throwline, compatible throwball and connection, and line storage or management.
+
+----
+
+QUESTION 2
+
+Why keep throwline separate from climbing rope?
+
+Answer:
+
+To prevent confusion and unintended life-support use.
+
+----
+
+QUESTION 3
+
+Name two line defects to check.
+
+Answer:
+
+Cuts, abrasion, glazing, knots, stiffness, or contamination.
+
+----
+
+QUESTION 4
+
+What if compatibility is uncertain?
+
+Answer:
+
+Do not use the combination; consult manufacturer guidance or qualified instruction.
+
+----
+
+QUESTION 5
+
+What should be inspected on a throwball?
+
+Answer:
+
+Covering, seams, attachment point, and connector.
+
+----
+
+QUESTION 6
+
+What can cause irregular feed?
+
+Answer:
+
+Crossed loops, tangles, or an obstructed container.
+
+----
+
+QUESTION 7
+
+How correct irregular feed?
+
+Answer:
+
+Stop and untangle from the ground without forcing it.
+
+----
+
+QUESTION 8
+
+Can you invent a safe numeric gear rating?
+
+Answer:
+
+No. Follow manufacturer guidance and do not invent ratings.
+
+----
+
+QUESTION 9
+
+When should gear be rechecked?
+
+Answer:
+
+After a snag, impact, unusual friction, contamination, or other event.
+
+----
+
+QUESTION 10
+
+What if equipment is questionable?
+
+Answer:
+
+Remove it from use pending proper evaluation.
+
+----
+
+========================================================
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+7-8 Correct
+
+Good Understanding
+
+5-6 Correct
+
+Review Recommended
+
+Below 5 Correct
+
+Repeat Chapter Before Continuing
+
+========================================================
+CHAPTER 2 COMPLETION
+========================================================
+
+Review objectives and complete the field exercise before continuing.
+
+========================================================
+END OF QUIZ
+========================================================

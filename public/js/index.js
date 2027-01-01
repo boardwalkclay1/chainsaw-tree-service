@@ -394,6 +394,10 @@ function initEstimateForm(){
    REVIEWS
 ================================================== */
 
+function escapeHtml(value){
+    return String(value).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+}
+
 async function loadReviews(){
 
     const container =
@@ -442,15 +446,15 @@ async function loadReviews(){
                 <div class="review-card">
 
                     <h3>
-                        ${review.name || "Customer"}
+                        ${escapeHtml(review.name || "Customer")}
                     </h3>
 
                     <p>
-                        ${review.stars || "★★★★★"}
+                        ${"★".repeat(Math.min(5, Math.max(1, Number(review.stars) || 5)))}
                     </p>
 
                     <p>
-                        ${review.text || ""}
+                        ${escapeHtml(review.text || "")}
                     </p>
 
                 </div>

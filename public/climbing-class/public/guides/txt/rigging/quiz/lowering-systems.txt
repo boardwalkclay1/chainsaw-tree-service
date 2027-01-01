@@ -1,0 +1,138 @@
+========================================================
+LOWERING SYSTEMS KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What does a lowering system primarily do?
+A. Control movement toward a planned landing area
+B. Replace a climber’s life support
+C. Determine tree health
+D. Eliminate dynamic force
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+When tracing a load path, what should be included?
+A. The rope only
+B. Piece, attachment, rope, redirects, device, anchor, and supporting structure
+C. The saw only
+D. The landing area only
+
+Answer:
+
+B
+
+----
+
+QUESTION 3
+
+True or False: A generic number of wraps is appropriate for every lowering device.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 4
+
+Name two factors that can change friction and control.
+Short answer.
+
+Answer:
+
+Device, rope, contact surface, configuration, rope condition, or speed of movement.
+
+----
+
+QUESTION 5
+
+What is a safe response if a rope does not run as expected?
+A. Pull harder
+B. Move closer to the load
+C. Stop and reassess from a safe position
+D. Ignore the change
+
+Answer:
+
+C
+
+----
+
+QUESTION 6
+
+True or False: A rigging line replaces the climber’s independent life-support system.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 7
+
+Why should free fall into a line be avoided?
+Short answer.
+
+Answer:
+
+A sudden catch can create dynamic force and shock loading.
+
+----
+
+QUESTION 8
+
+Where should workers stay during a lowering operation?
+A. Under the piece
+B. In the expected travel and recoil path
+C. Outside the drop, travel, pinch, and line-of-fire zones
+D. Directly beside the loaded line
+
+Answer:
+
+C
+
+----
+
+QUESTION 9
+
+What should be checked after a lowering cycle?
+Short answer.
+
+Answer:
+
+Equipment movement, heating, abrasion, anchor changes, line damage, and changes in tree condition.
+
+----
+
+QUESTION 10
+
+True or False: The same setup should automatically be used for the next piece.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

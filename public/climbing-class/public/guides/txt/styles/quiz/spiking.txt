@@ -1,0 +1,151 @@
+========================================================
+SPIKING KNOWLEDGE CHECK
+========================================================
+
+Question 1
+
+When are spikes commonly considered in tree work?
+
+A. On every preservation prune
+
+B. During suitable tree removals
+
+C. Whenever the tree is valuable
+
+D. Instead of inspecting the tree
+
+Answer:
+
+B
+
+During suitable tree removals
+
+--------------------------------------------------------
+
+Question 2
+
+Why are spikes generally avoided on preservation
+trees?
+
+A. They improve pruning cuts
+
+B. Gaff punctures damage living tissue
+
+C. They replace the climbing line
+
+D. They prevent rope abrasion
+
+Answer:
+
+B
+
+Gaff punctures damage living tissue
+
+--------------------------------------------------------
+
+Question 3
+
+Are gaffs a life-support system?
+
+A. Yes, spurs are life support
+
+B. No, gaffs provide foothold rather than life support
+
+C. Yes, if straps are tight
+
+D. Only on dead trees
+
+Answer:
+
+B
+
+No, gaffs provide foothold rather than life support
+
+--------------------------------------------------------
+
+Question 4
+
+What must be maintained while spiking?
+
+Answer:
+
+Continuous appropriate attachment using a verified
+climbing and positioning system.
+
+--------------------------------------------------------
+
+Question 5
+
+Name two spur components to inspect.
+
+Answer:
+
+Gaffs and straps; shanks, pads, buckles, and
+hardware also require inspection.
+
+--------------------------------------------------------
+
+Question 6
+
+Does a spur make an unstable tree safe to climb?
+
+Answer:
+
+No.
+
+--------------------------------------------------------
+
+Question 7
+
+What can affect gaff purchase?
+
+Answer:
+
+Bark, decay, loose material, and tree shape.
+
+--------------------------------------------------------
+
+Question 8
+
+What should happen to a questionable spur?
+
+Answer:
+
+Remove it from service until properly evaluated.
+
+--------------------------------------------------------
+
+Question 9
+
+What should be planned around limbs and obstacles?
+
+Answer:
+
+A transition that maintains continuous appropriate
+attachment.
+
+--------------------------------------------------------
+
+Question 10
+
+What alternative might a tree assessment identify?
+
+Answer:
+
+An aerial lift or another suitable method instead of
+climbing.
+
+--------------------------------------------------------
+
+========================================================
+ASSESSMENT
+========================================================
+
+Review every answer with the instructor. A written
+result alone does not establish practical
+competence. Critical safety errors require
+correction and reassessment before progression.
+
+========================================================
+END OF QUIZ
+========================================================

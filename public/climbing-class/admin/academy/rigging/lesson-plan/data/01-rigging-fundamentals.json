@@ -1,0 +1,85 @@
+{
+  "id": "01",
+  "course": "Rigging Academy",
+  "title": "Rigging Fundamentals",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Rigging Fundamentals",
+  "order": 1,
+  "description": "Instruction in rigging fundamentals, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain rigging fundamentals in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "What Rigging Does",
+      "content": "Rigging is the planned control of a tree part as it is cut, supported, moved, or lowered. The goal is not simply to make wood descend. A safe rigging plan identifies the piece, its likely movement, the supporting tree and anchor, the rope path, the control device, the landing area, and the people who may be exposed. Every part of the system has a role, and a failure in one part can affect the whole operation. Rigging is a work method that needs judgment, preparation, communication, and ongoing reassessment."
+    },
+    {
+      "heading": "Rigging Is A System",
+      "content": "A typical system may include the piece being cut, a suitable attachment in the tree, rigging line, connectors, a friction or lowering device, an anchor, and a trained ground worker. Some operations use fewer or different components. Each component must be appropriate for its intended role and compatible with the others. Never assume that a climbing attachment, gear loop, or life-support component is automatically suitable for rigging loads. Follow the equipment maker’s instructions and the work plan."
+    },
+    {
+      "heading": "Static And Dynamic Loading",
+      "content": "A slowly applied load is different from a moving piece that drops, swings, or abruptly stops. Movement can create dynamic forces that are substantially greater than the piece’s static weight. Slack, fall distance, stiffness, rope stretch, branch movement, friction, and the way a piece is caught all affect the event. Do not equate an estimated piece weight with the force a rigging system will experience. Avoid uncontrolled free fall and sudden shock loading."
+    },
+    {
+      "heading": "Plan Before The Cut",
+      "content": "Before a cut, describe what is expected to move and where it should go. Check the piece for weight distribution, defects, attached limbs, and possible binding or rotation. Identify a suitable attachment point and a clear rope path. Confirm that the anchor and tree structure can be evaluated by a competent person. Establish a landing zone, keep people clear, and agree on the signals and stop-work word. If the plan depends on an assumption that cannot be checked, pause and revise it."
+    },
+    {
+      "heading": "Forces Travel Through The Tree",
+      "content": "Loads do not stop at the rigging point. Rope direction, redirects, anchor location, and the movement of the piece can place forces into limbs, unions, stem sections, and the base of the tree. A redirect changes rope direction and can increase the force carried by the supporting structure. Tree condition is variable; decay, cracks, included unions, dead wood, and prior damage matter. No visual impression alone makes a tree anchor safe. Use qualified assessment and a conservative plan."
+    },
+    {
+      "heading": "Angle And Force Awareness",
+      "content": "In a multi-leg support, widening the angle between legs increases tension in each leg for the same supported load. Rope direction at an anchor also changes the load that anchor receives. Geometry therefore matters, even when the object being handled seems modest. Do not choose an anchor, sling, or connector by looking only at the piece’s weight. Use a competent person’s load analysis and the actual manufacturer WLL for the exact equipment configuration; do not invent or transfer ratings between setups."
+    },
+    {
+      "heading": "Control The Landing",
+      "content": "A good rigging plan includes where the piece will land and what it could strike, roll into, or pull with it. Clear and protect the drop zone. Account for uneven ground, slopes, obstacles, structures, utilities, people, and the possibility that a piece will bounce or rotate. Keep the line and workers out of likely recoil or travel paths. Ground personnel should not handle a moving load or stand beneath it. If the landing zone cannot be controlled, choose another method."
+    },
+    {
+      "heading": "Stop-Work And Learning",
+      "content": "Stop when the anchor, rope path, piece, communication, or landing area differs from the plan. Stop for unexpected movement, a damaged component, a changing weather condition, or uncertainty about who is clear. The crew should be able to call a stop without debate. Beginners should first learn with unloaded practice lines, mock pieces, and ground-level demonstrations. Elevated or loaded work belongs under qualified direct supervision and a site-specific rescue plan."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "00-course-introduction",
+  "next_lesson": "02-equipment"
+}

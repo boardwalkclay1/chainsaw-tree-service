@@ -1,0 +1,78 @@
+{
+  "id": "08",
+  "course": "Arborist Business Academy",
+  "title": "Growth Systems",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 8,
+  "description": "Practical instruction in growth systems for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain grow with a purpose",
+    "Explain document the process",
+    "Explain track the right numbers",
+    "Explain protect cash flow",
+    "Explain test before expanding",
+    "Explain delegate and review"
+  ],
+  "sections": [
+    {
+      "heading": "Grow With A Purpose",
+      "content": "Growth can mean more revenue, better margins, improved reliability, or a manageable owner workload. Choose the outcome before adding people or equipment. A larger business can also carry larger payroll, debt, and risk if the underlying work is not consistently profitable."
+    },
+    {
+      "heading": "Document The Process",
+      "content": "Write simple procedures for intake, estimating, scheduling, crew handoff, safety, invoicing, and follow-up. Assign an owner to each process and make current documents accessible. A written procedure supports training, but it does not replace judgment or qualified supervision."
+    },
+    {
+      "heading": "Track The Right Numbers",
+      "content": "Use a small dashboard: qualified leads, proposals sent, booking rate, estimated versus actual job cost, receivables, and available cash. Define each measure and review it on a consistent schedule. A booking rate is booked proposals divided by proposals sent for the same cohort and period."
+    },
+    {
+      "heading": "Protect Cash Flow",
+      "content": "Revenue is not the same as cash in the bank. Plan for payroll, tax obligations, insurance, repairs, and delayed customer payments. Monitor receivable age and follow up according to agreed terms. Build a cash forecast before taking on new fixed payments or a large project."
+    },
+    {
+      "heading": "Test Before Expanding",
+      "content": "Pilot one improvement, establish a baseline, and compare the result after a defined period. For example, test a new handoff checklist on several jobs and measure missed information. Check for unintended effects on quality, workload, customer experience, and safety."
+    },
+    {
+      "heading": "Delegate And Review",
+      "content": "Assign clear authority, expected outcomes, resources, and a review date. Train the person and provide a way to escalate decisions outside their authority. Keep accountability for compliance and customer commitments with the business; revisit the system when circumstances change."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Choose a handoff improvement for three sample jobs. Define a baseline, one measure, the person responsible, and a review date; then outline a four-week cash forecast."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain grow with a purpose using a fictional tree service.",
+    "Work through the field exercise: Choose a handoff improvement for three sample jobs. Define a baseline, one measure, the person responsible, and a review date; then outline a four-week cash forecast.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Choose a handoff improvement for three sample jobs. Define a baseline, one measure, the person responsible, and a review date; then outline a four-week cash forecast.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "07-operations",
+  "next_lesson": "09-leadership"
+}

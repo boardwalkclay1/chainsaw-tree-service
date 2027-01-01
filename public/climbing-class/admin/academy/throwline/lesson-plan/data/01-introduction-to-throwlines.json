@@ -1,0 +1,80 @@
+{
+  "id": "01",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Introduction To Throwlines",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Throwline Fundamentals",
+  "order": 1,
+  "description": "A lightweight line carries a throwball through a selected canopy route from the ground. It is a placement tool, never life support.",
+  "objectives": [
+    "Explain the purpose and limits of introduction to throwlines",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "A throwline is a lightweight placement line used from the ground to carry a throwball through a selected canopy route. It can help establish a possible route for later climbing-line placement and let a crew compare access options before anyone climbs. It is not a climbing line, rescue line, or means of supporting a person.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "The skill combines planning, equipment care, accurate observation, and communication. A clean placement is useful only when the route is understood and the qualified climber independently assesses the tree and complete system. Success is not measured by height or distance; a safe decision not to throw is a valid outcome.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Use only where the operator can observe the path, control the landing area, and keep people clear. Check utilities, traffic, property, weather, visibility, and line feed before each attempt. Stop if the zone is uncontrolled or the line could contact energized conductors.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Identify the target route and likely landing area; organize line for smooth feed; check that the ball and line are compatible; announce the attempt and wait for clearance; make an instructor-approved, controlled delivery; watch the ball; then report exactly where line traveled and any snag or uncertainty. Never wrap line around the body or jerk an unseen snag.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Do not mistake placement for anchor approval, use throwline to test a branch, or recover by climbing the line. Distinguish observed facts from unknown tree conditions. Keep throwline identifiable and separate from life-support rope.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "Line, ball, seams, attachment, storage, and the work zone all need checks. Look for cuts, glazing, contamination, knots, damaged seams, and insecure connections. Follow manufacturer guidance, remove questionable gear from use, and reassess after snags, hard impacts, or unusual friction.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "A controlled training zone can be marked on the ground. Students identify the route, landing area, hazards, and stop signal, then practice line organization and a supervised placement. Debrief the process and have the student explain why the placement does not establish a safe anchor.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Placement tool only; never life support. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nPlan the whole path and landing zone.\nKeep people clear and communicate.\nA throw does not certify a branch.\nStop when visibility or control is inadequate."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: A lightweight line carries a throwball through a selected canopy route from the ground. It is a placement tool, never life support.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": null,
+  "next_lesson": "02-throwline-equipment"
+}

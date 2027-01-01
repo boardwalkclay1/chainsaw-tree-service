@@ -1,0 +1,138 @@
+========================================================
+COMMON MISTAKES KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+Why is a previously successful setup not proof for a new piece?
+A. Conditions, load, anchor, path, and movement may differ
+B. Rope color changes
+C. It always is proof
+D. It removes inspection needs
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+True or False: A slack line catching a falling piece can cause shock loading.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 3
+
+Name two possible anchor concerns besides apparent size.
+Short answer.
+
+Answer:
+
+Decay, cracks, weak unions, dead wood, prior damage, or force direction.
+
+----
+
+QUESTION 4
+
+Which is a rating mistake?
+A. Consult manufacturer instructions
+B. Treat breaking strength as WLL
+C. Quarantine uncertain gear
+D. Check compatibility
+
+Answer:
+
+B
+
+----
+
+QUESTION 5
+
+True or False: A worker should reach into a pinch point to fix a moving system.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 6
+
+What should a crew do when a message is not understood?
+A. Proceed on assumption
+B. Hold position and clarify
+C. Pull harder
+D. Continue without a signal
+
+Answer:
+
+B
+
+----
+
+QUESTION 7
+
+Name two line-of-fire hazards.
+Short answer.
+
+Answer:
+
+Suspended load, drop/travel path, loaded-line recoil path, bight, or pinch point.
+
+----
+
+QUESTION 8
+
+What is the safe first action when an anchor shifts?
+A. Continue with smaller cuts
+B. Stop movement and keep clear
+C. Approach it under load
+D. Retie the line immediately
+
+Answer:
+
+B
+
+----
+
+QUESTION 9
+
+True or False: Equipment should be quarantined if a damaging event may have occurred.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 10
+
+What is a professional response to an uncertain or changed condition?
+Short answer.
+
+Answer:
+
+Stop, communicate the facts, reassess with qualified personnel, and revise or abandon the plan.
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================
