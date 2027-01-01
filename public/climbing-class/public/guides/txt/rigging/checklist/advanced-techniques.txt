@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - ADVANCED TECHNIQUES CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] State the objective the technique must achieve.
+[ ] Confirm simpler methods have been considered.
+[ ] Draw every line, attachment, device, and anchor.
+[ ] Identify movement and load sequence for each line.
+[ ] Do not assume multiple lines share load equally.
+[ ] Identify possible entanglement, snag, and pinch points.
+[ ] Verify all component instructions and compatibility.
+[ ] Have a qualified person review the complete configuration.
+[ ] Practice only with a diagram or unloaded mock-up first.
+[ ] Define exclusion zones and stop conditions.
+[ ] Confirm direct supervision and rescue readiness before operational use.
+[ ] Simplify or stop if the load path cannot be explained.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

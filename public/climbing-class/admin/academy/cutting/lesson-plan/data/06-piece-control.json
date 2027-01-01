@@ -1,0 +1,79 @@
+{
+  "id": "06",
+  "course": "Cutting & Saw Operations",
+  "title": "Piece Control",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 6,
+  "description": "Conservative instruction in movement prediction, ground conditions, control systems, crew roles, unstable material, and reassessment, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to movement prediction, ground conditions, control systems, crew roles, unstable material, and reassessment",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Predict Movement",
+      "content": "Consider length, weight, shape, center of mass, attachments, wind, slope, and obstacles. A piece may rotate around an attachment or change direction as fibers release. Estimates can be wrong, especially with irregular or damaged wood; keep people out of possible paths."
+    },
+    {
+      "heading": "Ground Conditions",
+      "content": "Slopes, wet surfaces, brush, structures, fences, and hidden objects may redirect a piece. Material reaching the ground can roll or bounce. Keep the landing area clear and account for secondary movement. Reassess after anything lands or becomes lodged."
+    },
+    {
+      "heading": "Control Systems",
+      "content": "Ropes, lifts, and other controls require system-specific training, compatible equipment, and inspection. Loads and forces can change quickly. Do not improvise with climbing lines, personal gear, or unapproved anchors. A qualified person must plan and direct the system."
+    },
+    {
+      "heading": "Roles and Signals",
+      "content": "Workers should know who directs the operation, manages the control system, and monitors the landing area. Use agreed signals and confirm critical instructions. Anyone may call stop. If a signal is missed, a line behaves unexpectedly, or a load shifts, stop and wait for direction."
+    },
+    {
+      "heading": "Hung-Up Material",
+      "content": "Lodged or partly supported material can release without warning. Do not stand under it, climb onto it, shake it, or attempt an improvised release. Secure the area and have a qualified lead choose a response with suitable equipment."
+    },
+    {
+      "heading": "After Each Piece",
+      "content": "Confirm stability before approaching. Check equipment, supports, cracks, and access for changes. Update the plan and communicate before continuing; the next piece may behave differently."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "On a ground-level model or diagram, mark fall, swing, roll, and bounce zones. Identify positions that must remain clear and practice stop signals. Do not suspend or release a real load."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "05-removal-cuts",
+  "next_lesson": "07-hazard-recognition"
+}

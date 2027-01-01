@@ -1,0 +1,135 @@
+========================================================
+EQUIPMENT KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What should determine whether a component is used in rigging?
+A. Similar appearance to other gear
+B. Manufacturer intended use, condition, compatibility, and configuration
+C. Color
+D. Whether it fits in a gear bag
+
+Answer:
+
+B
+
+----
+
+QUESTION 2
+
+True or False: Breaking strength is the same as an allowable working load.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Name two defects to look for on a rigging line.
+Short answer.
+
+Answer:
+
+Cuts, abrasion, glazing, flattening, contamination, or damaged terminations.
+
+----
+
+QUESTION 4
+
+What is a safe response to unreadable equipment markings when suitability is uncertain?
+A. Estimate from size
+B. Use it only for a small piece
+C. Remove it from the proposed system until identity and suitability are established
+D. Ask the ground worker to monitor it
+
+Answer:
+
+C
+
+----
+
+QUESTION 5
+
+True or False: A redirect can change the force direction and load its attachment.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 6
+
+Why must connectors be checked for loading orientation?
+Short answer.
+
+Answer:
+
+Improper side or cross loading can be outside the manufacturer-approved use and affect safe performance.
+
+----
+
+QUESTION 7
+
+What should be done with suspect gear?
+A. Quarantine it from service pending evaluation
+B. Hide the defect with tape
+C. Use it for one last job
+D. Loan it out
+
+Answer:
+
+A
+
+----
+
+QUESTION 8
+
+Name two compatibility checks for a rope and device.
+Short answer.
+
+Answer:
+
+Approved rope diameter/construction and device manufacturer compatibility or intended use.
+
+----
+
+QUESTION 9
+
+True or False: A lowering device makes an unsuitable tree anchor safe.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 10
+
+How should equipment be stored?
+Short answer.
+
+Answer:
+
+As directed by the manufacturer, protected from damaging heat, chemicals, sharp tools, contamination, and other harmful exposure.
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

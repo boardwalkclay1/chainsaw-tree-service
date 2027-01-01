@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - REVIEW QUESTIONS CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Explain rigging as a complete system.
+[ ] Trace a sample load path and name every component.
+[ ] Explain the difference between static weight and dynamic force.
+[ ] Describe how slack and sudden catching affect a system.
+[ ] Explain how angle can affect support-leg tension.
+[ ] Explain why a redirect changes attachment forces.
+[ ] Identify manufacturer information needed for equipment limits.
+[ ] State why tree anchor appearance alone is insufficient.
+[ ] Name communication and stop-work expectations.
+[ ] Identify drop, travel, recoil, and pinch zones.
+[ ] Explain why speedlines do not automatically control lowering.
+[ ] Describe a safe response to unexpected movement.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

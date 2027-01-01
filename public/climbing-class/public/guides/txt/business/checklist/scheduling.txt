@@ -1,0 +1,28 @@
+========================================================
+SCHEDULING CHECKLIST
+========================================================
+
+[ ] Estimate travel, setup, work, cleanup, and disposal.
+
+[ ] Confirm qualified crew and serviceable equipment.
+
+[ ] Check permits, access, and subcontractor availability.
+
+[ ] Leave reasonable time for delays.
+
+[ ] Confirm the customer arrival window.
+
+[ ] Update all affected people when plans change.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Build a one-day schedule for two sample jobs.
+Include travel, setup, cleanup, a delay buffer,
+and a customer update if the first job runs
+late.
+
+========================================================
+END OF CHECKLIST
+========================================================

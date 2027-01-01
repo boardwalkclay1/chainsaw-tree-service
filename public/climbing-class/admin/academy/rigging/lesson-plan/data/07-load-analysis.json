@@ -1,0 +1,85 @@
+{
+  "id": "07",
+  "course": "Rigging Academy",
+  "title": "Load Analysis",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Load Analysis",
+  "order": 7,
+  "description": "Instruction in load analysis, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain load analysis in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Why Analyze The Load",
+      "content": "Load analysis asks what may move, how it may move, and what forces the rigging system may experience. It is broader than estimating a piece’s weight. Shape, species, moisture, defects, attachment, cut location, movement, rope angle, friction, and stopping behavior all matter. A useful analysis identifies uncertainty and selects a method that keeps the system within known manufacturer limits and the crew’s competence."
+    },
+    {
+      "heading": "Estimating A Piece",
+      "content": "A piece’s apparent size can be misleading. Branches may be hollow, waterlogged, irregular, or attached to other material. A cut may release stored bending or compression, and the piece may rotate or catch. Consider dimensions and material condition, but do not claim a precise weight without a reliable method. If the estimate is uncertain, reduce piece size, change the method, or obtain qualified assistance rather than relying on a guess."
+    },
+    {
+      "heading": "Static Weight Is Not Peak Force",
+      "content": "Even a well-estimated piece weight does not tell the whole story. Slack, drop distance, rope stretch, system stiffness, friction, a sudden stop, and branch movement can create dynamic force. A piece that swings into a line or snags then releases may create an abrupt load. Avoid free fall and shock loading. Plan a controlled cut and movement with no sudden catch, and reassess if actual behavior differs from expectation."
+    },
+    {
+      "heading": "Angle And Redirection",
+      "content": "Force direction matters. A redirect changes the direction of rope force and can load its attachment in more than one direction. In a two-leg support, a wider angle between legs increases tension in each leg for the same supported load. Geometry can therefore increase anchor demand even when the piece itself is unchanged. Do not invent a multiplier or assume that a diagram represents the actual site. Qualified analysis must account for the actual configuration."
+    },
+    {
+      "heading": "Tree Condition And Anchors",
+      "content": "Assess the tree and every proposed anchor for cracks, decay, dead wood, weak unions, movement, prior damage, and relevant environmental factors. A branch’s diameter does not establish its capacity. Consider how the load will act through the tree and whether the support can fail toward a worker, target, or escape route. Anchor assessment is a competent-person task; if condition or loading is uncertain, use an alternate plan."
+    },
+    {
+      "heading": "Who And What Is Exposed",
+      "content": "Map people, property, traffic, utilities, and equipment against the anticipated path, drop zone, and possible recoil area. A safe plan does not put a worker under a suspended piece or in a bight, pinch point, or line-of-fire zone. Establish barriers or spotters where appropriate. Account for where the load may end up if it swings, rolls, or releases unexpectedly. If exposure cannot be controlled, stop or choose a different method."
+    },
+    {
+      "heading": "Use Real Equipment Information",
+      "content": "Check the manufacturer’s WLL and instructions for each component and exact use. Ratings are not interchangeable, and system capacity cannot be derived by casually combining labels. Knots, angles, edge contact, wear, shock loading, and device configuration may alter suitability. Do not use breaking strength as a working limit. Missing or unreadable data, an unknown component, or an unusual setup requires the work to pause for competent evaluation."
+    },
+    {
+      "heading": "Reassess Throughout The Job",
+      "content": "Analysis is repeated as the tree changes. After removing a limb, the remaining structure and loading may be different. Weather, saw cut behavior, rope movement, or a shifted anchor may change the plan. Before each piece, check that the size, attachment, movement, line path, equipment, and landing area still match the briefing. Any unexpected event means stop, secure the situation through a safe method, and reassess before continuing."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "06-communication",
+  "next_lesson": "08-advanced-techniques"
+}

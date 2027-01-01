@@ -1,0 +1,88 @@
+{
+  "id": "11",
+  "course": "Cutting & Saw Operations",
+  "title": "Final Cutting & Saw Operations Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of course knowledge, hazard awareness, equipment inspection, planning, communication, and supervised ground-level competency.",
+  "objectives": [
+    "Evaluate understanding of wood fiber and load behavior",
+    "Verify chainsaw inspection and safety awareness",
+    "Assess pruning and removal planning knowledge",
+    "Evaluate piece movement and hazard recognition",
+    "Verify stop-work communication and supervision limits",
+    "Document instructor observations and further training needs"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students review course material through instructor questioning, equipment identification, scenario analysis, and ground-level exercises. This assessment is not permission for unsupervised work."
+    },
+    {
+      "heading": "Wood and Load Awareness",
+      "content": "Students explain fiber variation, compression, tension, changing support, binding, and uncertainty. They identify when qualified assessment is needed rather than predicting a release."
+    },
+    {
+      "heading": "Chainsaw and PPE Knowledge",
+      "content": "Students identify controls and inspection points using the applicable manual, describe defect reporting, explain kickback awareness, and recognize PPE limits."
+    },
+    {
+      "heading": "Pruning and Tree Health",
+      "content": "Students state a clear objective, identify attachment and condition concerns, and explain why unnecessary or unplanned cuts should be avoided."
+    },
+    {
+      "heading": "Removal Planning",
+      "content": "Students identify authorization, targets, boundaries, roles, communication, and emergency considerations in an instructor scenario."
+    },
+    {
+      "heading": "Piece Movement and Control",
+      "content": "Students identify possible fall, swing, roll, and bounce zones and explain that control systems require qualified planning and compatible inspected equipment."
+    },
+    {
+      "heading": "Hazards and Stop Work",
+      "content": "Students identify changing site, tree, weather, equipment, and human-factor hazards. They demonstrate a clear stop-work call and explain when reassessment is required."
+    },
+    {
+      "heading": "Final Instructor Review",
+      "content": "The instructor records demonstrated knowledge, identifies required review or practical training, and confirms that no lesson or score independently authorizes unsupervised work."
+    }
+  ],
+  "equipment": [
+    "Course knowledge checks",
+    "Instructor-provided site and wood diagrams",
+    "Training saw secured and powered off for identification",
+    "Applicable operator manual",
+    "Inspection and hazard-assessment checklists"
+  ],
+  "instructor_demonstration": [
+    "Explain evaluation scope and safety boundaries",
+    "Present scenarios and ask students to identify hazards",
+    "Verify saw control identification with the saw powered off",
+    "Model a stop-work call and reassessment discussion",
+    "Document outcome and required follow-up"
+  ],
+  "student_activities": [
+    "Complete the 20-question final exam",
+    "Identify hazards and uncertainties in scenarios",
+    "Explain inspection and PPE principles",
+    "Demonstrate clear stop-work communication",
+    "Complete ground-level review without cutting, climbing, or handling loads"
+  ],
+  "evaluation": {
+    "type": "Final knowledge examination and instructor competency assessment",
+    "passing_requirements": [
+      "At least 18 of 20 final-exam questions correct, or instructor-directed review and reassessment",
+      "Correctly identifies critical stop-work conditions",
+      "Demonstrates equipment inspection awareness",
+      "Explains that load behavior can be uncertain",
+      "Completes ground-level scenarios without unsafe action",
+      "Instructor records any required further training",
+      "Understands course completion is not authorization for unsupervised saw operation"
+    ]
+  },
+  "safety_note": "Evaluation activities are ground-level and non-cutting unless a separate qualified practical assessment is explicitly planned and authorized. Any practical saw assessment must follow the manufacturer’s instructions and site requirements, with trained direct supervision, appropriate PPE, inspected equipment, controlled access, and an emergency plan. Stop immediately for uncertainty or unsafe behavior.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

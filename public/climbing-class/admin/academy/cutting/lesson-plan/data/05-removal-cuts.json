@@ -1,0 +1,79 @@
+{
+  "id": "05",
+  "course": "Cutting & Saw Operations",
+  "title": "Removal Cuts",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 5,
+  "description": "Conservative instruction in authorization, site targets, tree condition, method selection, crew communication, and cutting authority, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to authorization, site targets, tree condition, method selection, crew communication, and cutting authority",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Authorization and Scope",
+      "content": "Confirm permission, work scope, boundaries, and who leads. Identify utilities and other restricted hazards through required local procedures before work. A qualified person must determine whether the crew, equipment, and conditions are adequate. Stop if authority or scope is unclear."
+    },
+    {
+      "heading": "Targets and Exposure",
+      "content": "Identify people, buildings, roads, vehicles, neighboring trees, slopes, and access constraints. Establish and enforce exclusion zones based on competent assessment and applicable requirements. Warning tape alone does not control exposure; keep the public and nonessential personnel out."
+    },
+    {
+      "heading": "Tree Condition",
+      "content": "Observe lean, crown balance, deadwood, cracks, cavities, decay, root condition, damage, and entanglement from a safe location. Defects can hide or change load paths. Do not climb or cut a questionable tree unless a qualified arborist has assessed and approved a method."
+    },
+    {
+      "heading": "Method Selection",
+      "content": "Removal methods vary with structure, location, access, and hazards. A qualified lead selects a method that matches crew competence and equipment. Climbing, rigging, aerial lifts, and ground methods have different exposures; prior use elsewhere does not prove suitability here."
+    },
+    {
+      "heading": "Crew Plan",
+      "content": "Assign roles, define commands and stop signals, identify restricted and movement areas, and confirm the emergency plan. Everyone must understand the plan and be able to stop work. If communication fails or conditions change, pause and reset."
+    },
+    {
+      "heading": "Cutting Authority",
+      "content": "Only a trained and authorized operator may perform a removal cut within the approved plan. The operator needs a safe position, suitable PPE, functioning equipment, and a clear retreat plan where applicable. Keep people outside expected movement paths."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Review a site sketch and identify targets, access issues, communication needs, unknowns, and stop conditions. Propose questions for the qualified lead. Do not fell a tree or enter an active removal zone."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "04-pruning-cuts",
+  "next_lesson": "06-piece-control"
+}

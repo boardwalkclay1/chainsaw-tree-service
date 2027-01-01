@@ -1,0 +1,78 @@
+{
+  "id": "06",
+  "course": "Arborist Business Academy",
+  "title": "Scheduling",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 6,
+  "description": "Practical instruction in scheduling for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain plan real capacity",
+    "Explain prioritize responsibly",
+    "Explain assign people and equipment",
+    "Explain build a buffer",
+    "Explain communicate changes",
+    "Explain review the week"
+  ],
+  "sections": [
+    {
+      "heading": "Plan Real Capacity",
+      "content": "A schedule is a commitment built around available people, equipment, travel, and safe working conditions. Estimate job duration using previous actual results and allow time for loading, travel, setup, cleanup, and disposal. Do not schedule every minute as productive cutting time."
+    },
+    {
+      "heading": "Prioritize Responsibly",
+      "content": "Review agreed dates, urgency, location, customer access, and the resources required. A hazardous tree report does not automatically make a site safe to enter; assess it and use qualified help. Explain priorities honestly and avoid promising emergency response that your team cannot provide."
+    },
+    {
+      "heading": "Assign People And Equipment",
+      "content": "Match the crew and equipment to the scope and competence required. Confirm availability, training, permits, subcontractors, and equipment service status before assigning a date. No schedule should depend on operating damaged equipment or asking unqualified people to perform specialized work."
+    },
+    {
+      "heading": "Build A Buffer",
+      "content": "Weather, traffic, breakdowns, and changed site conditions disrupt even a good plan. Leave reasonable capacity for uncertainty and establish criteria for postponement. Track the reason for delays so future schedules improve rather than hiding repeated underestimates."
+    },
+    {
+      "heading": "Communicate Changes",
+      "content": "Confirm an arrival window and the customer preparations needed. When plans change, notify the customer as soon as practical, explain the next step, and update the crew and subcontractors. Keep one current schedule so everyone works from the same information."
+    },
+    {
+      "heading": "Review The Week",
+      "content": "Compare planned and actual start, finish, travel, and disposal times. Record incomplete work, follow-up, and invoice status. Look for patterns in delays and adjust future estimates and capacity. Protect rest and training time rather than filling all gaps with more work."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Build a one-day schedule for two sample jobs. Include travel, setup, cleanup, a delay buffer, and a customer update if the first job runs late."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain plan real capacity using a fictional tree service.",
+    "Work through the field exercise: Build a one-day schedule for two sample jobs. Include travel, setup, cleanup, a delay buffer, and a customer update if the first job runs late.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Build a one-day schedule for two sample jobs. Include travel, setup, cleanup, a delay buffer, and a customer update if the first job runs late.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "05-customer-service",
+  "next_lesson": "07-operations"
+}

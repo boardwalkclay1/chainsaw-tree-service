@@ -1,0 +1,78 @@
+{
+  "id": "09",
+  "course": "Arborist Business Academy",
+  "title": "Leadership",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 9,
+  "description": "Practical instruction in leadership for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain set the example",
+    "Explain define roles",
+    "Explain train and coach",
+    "Explain invite speaking up",
+    "Explain give useful feedback",
+    "Explain build the team"
+  ],
+  "sections": [
+    {
+      "heading": "Set The Example",
+      "content": "Leadership is what the crew sees repeated, especially when work is difficult. Arrive prepared, follow the same safety expectations you require of others, and communicate the day’s priorities. A leader who rewards shortcuts teaches the crew that production matters more than people."
+    },
+    {
+      "heading": "Define Roles",
+      "content": "Explain who is leading the job, who communicates with the customer, and who can approve changes. Match tasks to demonstrated competence and applicable qualification requirements. Make sure a new employee knows whom to ask for help and what decisions require escalation."
+    },
+    {
+      "heading": "Train And Coach",
+      "content": "Use clear demonstrations, supervised practice, and feedback appropriate to the task. Confirm understanding by asking the learner to explain or demonstrate, not merely nod. Keep training records and arrange qualified instruction for technical, electrical, rescue, or other specialized work."
+    },
+    {
+      "heading": "Invite Speaking Up",
+      "content": "Make it clear that anyone can stop work when conditions appear unsafe. Listen without retaliation, investigate the concern, and resolve it before resuming the affected work. Encourage reports of near misses and changing conditions so the team can learn before someone is hurt."
+    },
+    {
+      "heading": "Give Useful Feedback",
+      "content": "Describe the observed behavior and its effect, then agree on a specific improvement and follow-up. Recognize sound decisions as well as correcting mistakes. Address performance and conduct consistently; do not criticize a person publicly or ignore a repeated problem."
+    },
+    {
+      "heading": "Build The Team",
+      "content": "Plan staffing and succession around actual capacity and competence. Hold regular briefings and individual check-ins, clarify pay and employment terms with qualified advice, and follow local employment rules. Protect rest, training, and respectful treatment as the business grows."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Lead a five-minute mock briefing. Assign roles, invite a stop-work concern, and give one example of specific coaching feedback and a follow-up date."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain set the example using a fictional tree service.",
+    "Work through the field exercise: Lead a five-minute mock briefing. Assign roles, invite a stop-work concern, and give one example of specific coaching feedback and a follow-up date.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Lead a five-minute mock briefing. Assign roles, invite a stop-work concern, and give one example of specific coaching feedback and a follow-up date.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "08-growth-systems",
+  "next_lesson": "10-review-questions"
+}

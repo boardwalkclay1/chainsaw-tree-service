@@ -1,0 +1,80 @@
+{
+  "id": "06",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Isolation Techniques",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Line Management",
+  "order": 6,
+  "description": "Isolation manages throwline path and snags; it does not certify an anchor or justify forceful pulling.",
+  "objectives": [
+    "Explain the purpose and limits of isolation techniques",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "Isolation means managing throwline through the intended route without unintended catches or crossings. A clear path can simplify transfer and retrieval, but it does not establish that the target is suitable for life support. Branches and foliage create complex routes that may look different from different ground viewpoints.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "Careful isolation makes the line’s path easier to understand, reduces avoidable friction, and allows the climber to inspect the proposed route. It is a control skill, not a guarantee: a catch may remain hidden or appear when tension changes. Communication and independent verification remain necessary.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Use only where the line path can be managed, the work zone is controlled, and no people, utilities, or property are exposed. Avoid dead, cracked, moving, or hazardous limbs. Do not force the line past a branch or reach into the canopy; stop when route or snag cannot be assessed safely.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Locate both line ends and identify the intended route before adjusting. Keep slack organized, communicate each movement, and make small adjustments from a stable ground position. Watch the line. If resistance increases, stop immediately; more force can tighten a snag or produce a sudden release. Once apparently clear, report remaining uncertainty and have the qualified climber verify the actual route.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Check for abrasion, glazing, cuts, contamination, knots, and damage at connections, especially after contact with an edge or snag. An unknown edge may have damaged the line even if it looks smooth. Follow product instructions and remove suspect gear for evaluation.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "Errors include pulling before locating the snag, several people pulling different ways, losing track of line ends, wrapping line around the body, and assuming a path is clear because the ball passed once. Never use body weight, a vehicle, a mechanical device, or climbing to free it.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Use a low-risk instructor-prepared route. Students trace line, identify a crossing, stop, communicate, and reorganize without yanking. In field work, report snags before transfer, keep people clear during adjustment, and abandon a route if isolation cannot be confirmed safely.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Isolation manages line path, not anchor strength. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nObserve before adjusting.\nStop when resistance rises.\nKeep line clear of people and bodies.\nInspect after snagging or unusual friction."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: Isolation manages throwline path and snags; it does not certify an anchor or justify forceful pulling.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "05-throwing-techniques",
+  "next_lesson": "07-advanced-throwing"
+}

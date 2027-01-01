@@ -1,0 +1,79 @@
+{
+  "id": "09",
+  "course": "Cutting & Saw Operations",
+  "title": "Common Mistakes",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 9,
+  "description": "Conservative instruction in rushing, skipped inspections, assumptions, unsafe positioning, weak communication, and improvisation, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to rushing, skipped inspections, assumptions, unsafe positioning, weak communication, and improvisation",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Rushing the Plan",
+      "content": "Starting before roles, hazards, boundaries, and emergency response are clear can expose a whole crew. Pause to confirm; do not try to recover from an incomplete plan after work begins."
+    },
+    {
+      "heading": "Skipping Inspection",
+      "content": "A damaged saw, worn PPE, or unsuitable component may fail when needed. Inspect as required and follow the manual. Remove questionable equipment from service and report it; never assume someone else checked it."
+    },
+    {
+      "heading": "Misreading Wood",
+      "content": "A branch that looks simple may be cracked, loaded, or attached differently than expected. Appearance is not a guarantee. Reassess when movement or a cut face reveals new information. No one should be pressured to continue through uncertainty."
+    },
+    {
+      "heading": "Poor Position",
+      "content": "Standing where a piece could fall, swing, roll, or spring toward you is avoidable exposure. Keep clear of projected movement and do not overreach. If there is no safe position, the task needs a different qualified plan."
+    },
+    {
+      "heading": "Weak Communication",
+      "content": "Unclear commands and missed signals can put workers at risk. Agree on terms, confirm critical directions, and stop if communication is lost. Every crew member has responsibility to speak up."
+    },
+    {
+      "heading": "Improvisation",
+      "content": "Unapproved equipment combinations, makeshift repairs, and unplanned release attempts create hazards. Follow manufacturer guidance and site procedures. Withdraw and ask for help when the task exceeds training or equipment limits."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Use scenario cards to identify a shortcut and practice a respectful stop-work statement. Explain the safe immediate response and who should be notified. No tool operation is involved."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "08-advanced-cutting",
+  "next_lesson": "10-review-questions"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "04",
+  "course": "Cutting & Saw Operations",
+  "title": "Pruning Cuts",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 4,
+  "description": "Conservative instruction in pruning objectives, branch attachment, tree health, movement, and tool selection, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to pruning objectives, branch attachment, tree health, movement, and tool selection",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Start With an Objective",
+      "content": "Clarify why a branch is considered for removal: a defined tree-care need, clearance, or another approved objective. Do not cut simply because a branch is reachable. Consider species, tree condition, site use, and owner goals; ask the responsible arborist when unclear."
+    },
+    {
+      "heading": "Branch Attachment",
+      "content": "Branch collars, unions, included bark, and branch angles influence attachment and response. A union can be weak, damaged, or loaded. Learn to identify structures on safe examples; avoid flush cuts and bark tears. A lesson is not a standalone instruction for saw work aloft."
+    },
+    {
+      "heading": "Protect Tree Health",
+      "content": "Each pruning cut creates a wound. Unnecessary removal can reduce foliage, expose sensitive tissue, or alter structure. Limit removal to the stated objective, considering species and condition. Do not leave damaging stubs or harm the parent stem to make access easier."
+    },
+    {
+      "heading": "Assess the Whole Branch",
+      "content": "Consider branch weight, support, nearby targets, condition, and likely movement. A limb may be tensioned, entangled, or supported by other growth. Do not assume it will fall straight down or stay in place after separation."
+    },
+    {
+      "heading": "Select the Right Tool",
+      "content": "Use tools suited to the branch and task; a chainsaw is not appropriate for every pruning cut. Saw use from a tree requires separate competency, approved work positioning, and a verified system. Never cut overhead or from an unstable position."
+    },
+    {
+      "heading": "After the Work",
+      "content": "From a safe position, review whether the objective was met and whether there is torn bark, unnecessary damage, or a remaining hazard. Report concerns rather than making unplanned extra cuts. A fresh cut’s appearance cannot guarantee future tree response."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Use photographs or instructor-marked branches at ground level. State the objective, identify attachment and condition, and explain whether more assessment is needed. No live branch is cut in this exercise."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "03-chainsaw-fundamentals",
+  "next_lesson": "05-removal-cuts"
+}

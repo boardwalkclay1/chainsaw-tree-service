@@ -1,0 +1,37 @@
+========================================================
+CHAPTER CHECKLIST: DESCENT CONTROL
+========================================================
+
+Use this checklist to review course concepts. It does not replace
+manufacturer instructions, qualified supervision, or practical assessment.
+
+========================================================
+KNOWLEDGE AND SAFETY REVIEW
+========================================================
+
+[ ] Review the approved system and task plan with the supervisor.
+
+[ ] Confirm compatibility and complete a pre-use inspection.
+
+[ ] Verify communication with the ground team before activity.
+
+[ ] Account for obstacles, changing conditions, and the planned work area.
+
+[ ] Use only control methods taught and authorized for the installed system.
+
+[ ] Communicate unexpected equipment behavior promptly.
+
+[ ] Stop if control, communication, equipment, or surroundings become uncertain.
+
+[ ] Keep emergency arrangements available throughout the task.
+
+========================================================
+
+STOP-WORK REMINDER
+
+Stop and seek qualified guidance if equipment, conditions, communication,
+or the planned system is uncertain. Do not improvise life-support methods.
+
+========================================================
+END OF CHECKLIST
+========================================================

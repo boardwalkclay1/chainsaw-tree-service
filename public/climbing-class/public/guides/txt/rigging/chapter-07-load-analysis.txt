@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 7
+LOAD ANALYSIS
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+WHY ANALYZE THE LOAD
+========================================================
+
+Load analysis asks what may move, how it may move, and what forces the rigging system may experience. It is broader than estimating a piece’s weight. Shape, species, moisture, defects, attachment, cut location, movement, rope angle, friction, and stopping behavior all matter. A useful analysis identifies uncertainty and selects a method that keeps the system within known manufacturer limits and the crew’s competence.
+
+========================================================
+
+ESTIMATING A PIECE
+========================================================
+
+A piece’s apparent size can be misleading. Branches may be hollow, waterlogged, irregular, or attached to other material. A cut may release stored bending or compression, and the piece may rotate or catch. If the estimate is uncertain, reduce piece size, change the method, or obtain qualified assistance rather than relying on a guess.
+
+========================================================
+
+STATIC WEIGHT IS NOT PEAK FORCE
+========================================================
+
+Even a well-estimated piece weight does not tell the whole story. Slack, drop distance, rope stretch, system stiffness, friction, a sudden stop, and branch movement can create dynamic force. A piece that swings into a line or snags then releases may create an abrupt load. Plan a controlled cut and movement with no sudden catch, and reassess if actual behavior differs from expectation.
+
+========================================================
+
+ANGLE AND REDIRECTION
+========================================================
+
+Force direction matters. A redirect changes the direction of rope force and can load its attachment in more than one direction. In a two-leg support, a wider angle between legs increases tension in each leg for the same supported load. Qualified analysis must account for the actual configuration.
+
+========================================================
+
+TREE CONDITION AND ANCHORS
+========================================================
+
+Assess the tree and every proposed anchor for cracks, decay, dead wood, weak unions, movement, prior damage, and relevant environmental factors. A branch’s diameter does not establish its capacity. Consider how the load will act through the tree and whether the support can fail toward a worker, target, or escape route. Anchor assessment is a competent-person task; if condition or loading is uncertain, use an alternate plan.
+
+========================================================
+
+WHO AND WHAT IS EXPOSED
+========================================================
+
+Map people, property, traffic, utilities, and equipment against the anticipated path, drop zone, and possible recoil area. A safe plan does not put a worker under a suspended piece or in a bight, pinch point, or line-of-fire zone. Establish barriers or spotters where appropriate. If exposure cannot be controlled, stop or choose a different method.
+
+========================================================
+
+USE REAL EQUIPMENT INFORMATION
+========================================================
+
+Check the manufacturer’s WLL and instructions for each component and exact use. Ratings are not interchangeable, and system capacity cannot be derived by casually combining labels. Knots, angles, edge contact, wear, shock loading, and device configuration may alter suitability. Missing or unreadable data, an unknown component, or an unusual setup requires the work to pause for competent evaluation.
+
+========================================================
+
+REASSESS THROUGHOUT THE JOB
+========================================================
+
+Analysis is repeated as the tree changes. After removing a limb, the remaining structure and loading may be different. Weather, saw cut behavior, rope movement, or a shifted anchor may change the plan. Any unexpected event means stop, secure the situation through a safe method, and reassess before continuing.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Review a mock piece and site sketch. List unknowns, possible movement, force directions, exposed people, and information needed from manufacturers or a qualified person before selecting a method.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 7
+========================================================

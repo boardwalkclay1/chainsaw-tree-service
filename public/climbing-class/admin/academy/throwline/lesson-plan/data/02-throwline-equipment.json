@@ -1,0 +1,80 @@
+{
+  "id": "02",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Throwline Equipment",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Equipment and Inspection",
+  "order": 2,
+  "description": "Throwline, throwball, connection, and storage must be compatible and serviceable. Manufacturer instructions govern use and care.",
+  "objectives": [
+    "Explain the purpose and limits of throwline equipment",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "The basic kit includes throwline, throwball, their compatible connection, and a storage or line-management method. These parts must feed and move together as intended. No color, appearance, or assumed numeric rating can establish compatibility; use product instructions and qualified guidance.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "A clean, serviceable setup improves control and prevents avoidable snags. Inspection also prevents throwline from being confused with climbing or rigging rope. Equipment that is compromised or poorly organized can move unpredictably through the canopy or create a ground-level trip and entanglement hazard.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Select the system for the route, site, operator experience, and conditions. Check product compatibility, intended use, and the operator’s training. Do not improvise connections, alter components, add weight, or use damaged gear. When condition or compatibility is uncertain, set the item aside for qualified evaluation.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Lay the line out or feed it from its intended container without crossed loops. Examine the ball and connection, attach only as directed, and keep the line clear of sharp edges, machinery, feet, and the body. During use, control slack without wrapping it around fingers or limbs. Stop if payout becomes irregular; untangle on the ground before continuing.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Check the full accessible line for cuts, abrasion, glazing, stiffness, knots, and contamination. Examine ball covering, seams, attachment point, and connector for wear or damage. Inspect the container for obstructions. Follow manufacturer instructions for cleaning, storage, and retirement; never assume visual inspection can rule out all damage.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "Common failures are crossed loops in the container, an insecure or incompatible attachment, ignoring contamination, confusing throwline with life-support rope, and forcing the line when it snags. A temporary repair or improvised alteration is not an acceptable substitute for serviceable equipment.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Set up a gear station on a clean ground sheet. Students identify every part, inspect line and connections, explain separation from climbing gear, and organize the line to feed smoothly without throwing. Crew procedures should assign responsibility for pre-use checks, defect reporting, and post-use storage.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Use compatible components as instructed. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nInspect line, ball, connection, and storage.\nKeep throwline separate from life-support gear.\nDo not improvise repairs or alterations.\nStop when feed or condition is uncertain."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: Throwline, throwball, connection, and storage must be compatible and serviceable. Manufacturer instructions govern use and care.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "01-introduction-to-throwlines",
+  "next_lesson": "03-throwball-selection"
+}

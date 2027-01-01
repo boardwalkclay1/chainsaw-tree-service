@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - COMMON MISTAKES CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Challenge assumptions about piece weight and movement.
+[ ] Verify the anchor rather than judging by size alone.
+[ ] Distinguish WLL from breaking strength.
+[ ] Quarantine unknown, damaged, or questionable equipment.
+[ ] Check rope path for abrasion, snagging, and entanglement.
+[ ] Use closed-loop commands instead of assuming silence.
+[ ] Keep workers out of all line-of-fire zones.
+[ ] Stop before attempting a loaded correction.
+[ ] Report changes in tree, device, rope, or weather conditions.
+[ ] Reassess the plan after a near miss or unexpected event.
+[ ] Record equipment removal from service as required.
+[ ] Confirm everyone knows the revised plan before resuming.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

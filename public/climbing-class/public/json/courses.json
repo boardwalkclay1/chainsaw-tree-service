@@ -1,0 +1,1120 @@
+{
+ "courses": [
+  {
+   "key": "gear-and-safety",
+   "title": "Gear & Safety Fundamentals",
+   "chapters": [
+    {
+     "id": "chapter-01-spikes",
+     "title": "Spikes",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-01-spikes.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/spike.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/spike.txt"
+    },
+    {
+     "id": "chapter-02-harness",
+     "title": "Harness",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-02-harness.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/harness.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/harness.txt"
+    },
+    {
+     "id": "chapter-03-buckstrap",
+     "title": "Buckstrap",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-03-buckstrap.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/buckstrap.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/buckstrap.txt"
+    },
+    {
+     "id": "chapter-04-lifeline",
+     "title": "Lifeline",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-04-lifeline.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/lifeline.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/lifeline.txt"
+    },
+    {
+     "id": "chapter-05-carabiners",
+     "title": "Carabiners",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-05-carabiners.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/carabiners.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/carabiners.txt"
+    },
+    {
+     "id": "chapter-06-rigging-rope",
+     "title": "Rigging Rope",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-06-rigging-rope.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/rigging-rope.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/rigging-rope.txt"
+    },
+    {
+     "id": "chapter-07-equipment-inspection",
+     "title": "Equipment Inspection",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-07-equipment-inspection.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/equipment.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/equipment.txt"
+    },
+    {
+     "id": "chapter-08-field-applications",
+     "title": "Field Applications",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-08-field-applications.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/field-applications.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/field-applications.txt"
+    },
+    {
+     "id": "chapter-09-common-mistakes",
+     "title": "Common Mistakes",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-09-common-mistakes.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/common-mistakes.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/common-mistakes.txt"
+    },
+    {
+     "id": "chapter-10-final-review",
+     "title": "Final Review",
+     "text": "/climbing-class/public/guides/txt/gear/chapter-10-final-review.txt",
+     "quiz": "/climbing-class/public/guides/txt/gear/quiz/final-exam.txt",
+     "checklist": "/climbing-class/public/guides/txt/gear/checklist/final-review.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-fall-prevention",
+     "title": "Fall Prevention in Tree Work",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=01-fall-prevention"
+    },
+    {
+     "id": "02-rappelling-equipment",
+     "title": "Rappelling Equipment and Safety",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=02-rappelling-equipment"
+    },
+    {
+     "id": "03-chainsaw-anatomy",
+     "title": "Chainsaw Anatomy and Fundamentals",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=03-chainsaw-anatomy"
+    },
+    {
+     "id": "04-bars-and-chains",
+     "title": "Chainsaw Bars and Chains",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=04-bars-and-chains"
+    },
+    {
+     "id": "05-chainsaw-maintenance",
+     "title": "Chainsaw Maintenance and Inspection",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=05-chainsaw-maintenance"
+    },
+    {
+     "id": "06-chainsaw-safety",
+     "title": "Chainsaw Safety and Hazard Awareness",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=06-chainsaw-safety"
+    },
+    {
+     "id": "07-chain-sharpening-introduction",
+     "title": "Introduction to Chainsaw Chain Sharpening",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=07-chain-sharpening-introduction"
+    },
+    {
+     "id": "08-ropes-and-lifelines",
+     "title": "Climbing Ropes and Lifelines",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=08-ropes-and-lifelines"
+    },
+    {
+     "id": "09-carabiners-and-connectors",
+     "title": "Carabiners and Climbing Connectors",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=09-carabiners-and-connectors"
+    },
+    {
+     "id": "10-osha-tree-work-safety",
+     "title": "OSHA and Tree Work Safety",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=10-osha-tree-work-safety"
+    },
+    {
+     "id": "11-hard-hats-and-ppe",
+     "title": "Hard Hats, Climbing Helmets and PPE",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=11-hard-hats-and-ppe"
+    },
+    {
+     "id": "12-falling-limbs",
+     "title": "Falling Limbs and Overhead Hazards",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=12-falling-limbs"
+    },
+    {
+     "id": "13-jobsite-distractions",
+     "title": "Jobsite Distractions and Situational Awareness",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=13-jobsite-distractions"
+    },
+    {
+     "id": "14-final-evaluation",
+     "title": "Final Safety and Equipment Evaluation",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=14-final-evaluation"
+    },
+    {
+     "id": "15-safety-review",
+     "title": "Safety Review and Continuing Education",
+     "page": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/pages/lesson.html?course=gear-and-safety&lesson=15-safety-review"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/gear/index.txt",
+   "completion": "/climbing-class/public/guides/txt/gear/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=gear-and-safety",
+   "planPage": "/climbing-class/admin/academy/gear-and-safety/lesson-plan/index.html"
+  },
+  {
+   "key": "throwline",
+   "title": "Throwline & Throwball Mastery",
+   "chapters": [
+    {
+     "id": "chapter-01-introduction-to-throwlines",
+     "title": "Introduction to Throwlines",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-01-introduction-to-throwlines.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/introduction-to-throwlines.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/introduction-to-throwlines.txt"
+    },
+    {
+     "id": "chapter-02-throwline-equipment",
+     "title": "Throwline Equipment",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-02-throwline-equipment.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/throwline-equipment.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/throwline-equipment.txt"
+    },
+    {
+     "id": "chapter-03-throwball-selection",
+     "title": "Throwball Selection",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-03-throwball-selection.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/throwball-selection.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/throwball-selection.txt"
+    },
+    {
+     "id": "chapter-04-anchor-point-selection",
+     "title": "Anchor Point Selection",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-04-anchor-point-selection.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/anchor-point-selection.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/anchor-point-selection.txt"
+    },
+    {
+     "id": "chapter-05-throwing-techniques",
+     "title": "Throwing Techniques",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-05-throwing-techniques.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/throwing-techniques.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/throwing-techniques.txt"
+    },
+    {
+     "id": "chapter-06-isolation-techniques",
+     "title": "Isolation Techniques",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-06-isolation-techniques.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/isolation-techniques.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/isolation-techniques.txt"
+    },
+    {
+     "id": "chapter-07-advanced-throwing",
+     "title": "Advanced Throwing",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-07-advanced-throwing.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/advanced-throwing.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/advanced-throwing.txt"
+    },
+    {
+     "id": "chapter-08-field-applications",
+     "title": "Field Applications",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-08-field-applications.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/field-applications.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/field-applications.txt"
+    },
+    {
+     "id": "chapter-09-common-mistakes",
+     "title": "Common Mistakes",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-09-common-mistakes.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/common-mistakes.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/common-mistakes.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/throwline/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/throwline/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/throwline/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-introduction-to-throwlines",
+     "title": "Introduction To Throwlines",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=01-introduction-to-throwlines"
+    },
+    {
+     "id": "02-throwline-equipment",
+     "title": "Throwline Equipment",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=02-throwline-equipment"
+    },
+    {
+     "id": "03-throwball-selection",
+     "title": "Throwball Selection",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=03-throwball-selection"
+    },
+    {
+     "id": "04-anchor-point-selection",
+     "title": "Anchor Point Selection",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=04-anchor-point-selection"
+    },
+    {
+     "id": "05-throwing-techniques",
+     "title": "Throwing Techniques",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=05-throwing-techniques"
+    },
+    {
+     "id": "06-isolation-techniques",
+     "title": "Isolation Techniques",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=06-isolation-techniques"
+    },
+    {
+     "id": "07-advanced-throwing",
+     "title": "Advanced Throwing",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=07-advanced-throwing"
+    },
+    {
+     "id": "08-field-applications",
+     "title": "Field Applications",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=08-field-applications"
+    },
+    {
+     "id": "09-common-mistakes",
+     "title": "Common Mistakes",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=09-common-mistakes"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Final Review: Throwline & Throwball Mastery",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Throwline & Throwball Evaluation",
+     "page": "/climbing-class/admin/academy/throwline/lesson-plan/pages/lesson.html?course=throwline&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/throwline/index.txt",
+   "completion": "/climbing-class/public/guides/txt/throwline/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=throwline",
+   "planPage": "/climbing-class/admin/academy/throwline/lesson-plan/index.html"
+  },
+  {
+   "key": "knots",
+   "title": "Knots & Hitches Academy",
+   "chapters": [
+    {
+     "id": "chapter-01-rope-fundamentals",
+     "title": "Rope Fundamentals",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-01-rope-fundamentals.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/rope-fundamentals.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/rope-fundamentals.txt"
+    },
+    {
+     "id": "chapter-02-bowline",
+     "title": "Bowline",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-02-bowline.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/bowline.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/bowline.txt"
+    },
+    {
+     "id": "chapter-03-running-bowline",
+     "title": "Running Bowline",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-03-running-bowline.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/running-bowline.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/running-bowline.txt"
+    },
+    {
+     "id": "chapter-04-blakes-hitch",
+     "title": "Blakes Hitch",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-04-blakes-hitch.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/blakes-hitch.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/blakes-hitch.txt"
+    },
+    {
+     "id": "chapter-05-prusik",
+     "title": "Prusik",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-05-prusik.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/prusik.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/prusik.txt"
+    },
+    {
+     "id": "chapter-06-distel-hitch",
+     "title": "Distel Hitch",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-06-distel-hitch.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/distel-hitch.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/distel-hitch.txt"
+    },
+    {
+     "id": "chapter-07-rigging-knots",
+     "title": "Rigging Knots",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-07-rigging-knots.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/rigging-knots.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/rigging-knots.txt"
+    },
+    {
+     "id": "chapter-08-inspection",
+     "title": "Inspection",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-08-inspection.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/inspection.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/inspection.txt"
+    },
+    {
+     "id": "chapter-09-field-applications",
+     "title": "Field Applications",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-09-field-applications.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/field-applications.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/field-applications.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/knots/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/knots/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/knots/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-rope-fundamentals",
+     "title": "Rope Fundamentals",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=01-rope-fundamentals"
+    },
+    {
+     "id": "02-bowline",
+     "title": "Bowline",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=02-bowline"
+    },
+    {
+     "id": "03-running-bowline",
+     "title": "Running Bowline",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=03-running-bowline"
+    },
+    {
+     "id": "04-blakes-hitch",
+     "title": "Blake's Hitch",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=04-blakes-hitch"
+    },
+    {
+     "id": "05-prusik",
+     "title": "Prusik",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=05-prusik"
+    },
+    {
+     "id": "06-distel-hitch",
+     "title": "Distel Hitch",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=06-distel-hitch"
+    },
+    {
+     "id": "07-rigging-knots",
+     "title": "Rigging Knots",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=07-rigging-knots"
+    },
+    {
+     "id": "08-inspection",
+     "title": "Inspection",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=08-inspection"
+    },
+    {
+     "id": "09-field-applications",
+     "title": "Field Applications",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=09-field-applications"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Review Questions",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Knots & Hitches Evaluation",
+     "page": "/climbing-class/admin/academy/knots/lesson-plan/pages/lesson.html?course=knots&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/knots/index.txt",
+   "completion": "/climbing-class/public/guides/txt/knots/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=knots",
+   "planPage": "/climbing-class/admin/academy/knots/lesson-plan/index.html"
+  },
+  {
+   "key": "styles",
+   "title": "Climbing Styles Academy",
+   "chapters": [
+    {
+     "id": "chapter-01-body-thrusting",
+     "title": "Body Thrusting",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-01-body-thrusting.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/body-thrusting.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/body-thrusting.txt"
+    },
+    {
+     "id": "chapter-02-footlocking",
+     "title": "Footlocking",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-02-footlocking.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/footlocking.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/footlocking.txt"
+    },
+    {
+     "id": "chapter-03-rope-walking",
+     "title": "Rope Walking",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-03-rope-walking.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/rope-walking.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/rope-walking.txt"
+    },
+    {
+     "id": "chapter-04-moving-rope-systems",
+     "title": "Moving Rope Systems",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-04-moving-rope-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/moving-rope-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/moving-rope-systems.txt"
+    },
+    {
+     "id": "chapter-05-stationary-rope-systems",
+     "title": "Stationary Rope Systems",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-05-stationary-rope-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/stationary-rope-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/stationary-rope-systems.txt"
+    },
+    {
+     "id": "chapter-06-spiking",
+     "title": "Spiking",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-06-spiking.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/spiking.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/spiking.txt"
+    },
+    {
+     "id": "chapter-07-work-positioning",
+     "title": "Work Positioning",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-07-work-positioning.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/work-positioning.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/work-positioning.txt"
+    },
+    {
+     "id": "chapter-08-canopy-movement",
+     "title": "Canopy Movement",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-08-canopy-movement.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/canopy-movement.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/canopy-movement.txt"
+    },
+    {
+     "id": "chapter-09-advanced-systems",
+     "title": "Advanced Systems",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-09-advanced-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/advanced-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/advanced-systems.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/styles/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/styles/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/styles/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-body-thrusting",
+     "title": "Body Thrusting",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=01-body-thrusting"
+    },
+    {
+     "id": "02-footlocking",
+     "title": "Footlocking",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=02-footlocking"
+    },
+    {
+     "id": "03-rope-walking",
+     "title": "Rope Walking",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=03-rope-walking"
+    },
+    {
+     "id": "04-moving-rope-systems",
+     "title": "Moving Rope Systems",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=04-moving-rope-systems"
+    },
+    {
+     "id": "05-stationary-rope-systems",
+     "title": "Stationary Rope Systems",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=05-stationary-rope-systems"
+    },
+    {
+     "id": "06-spiking",
+     "title": "Spiking",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=06-spiking"
+    },
+    {
+     "id": "07-work-positioning",
+     "title": "Work Positioning",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=07-work-positioning"
+    },
+    {
+     "id": "08-canopy-movement",
+     "title": "Canopy Movement",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=08-canopy-movement"
+    },
+    {
+     "id": "09-advanced-systems",
+     "title": "Advanced Systems",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=09-advanced-systems"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Review Questions",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Climbing Styles Evaluation",
+     "page": "/climbing-class/admin/academy/styles/lesson-plan/pages/lesson.html?course=styles&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/styles/index.txt",
+   "completion": "/climbing-class/public/guides/txt/styles/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=styles",
+   "planPage": "/climbing-class/admin/academy/styles/lesson-plan/index.html"
+  },
+  {
+   "key": "rappelling",
+   "title": "Professional Rappelling Academy",
+   "chapters": [
+    {
+     "id": "chapter-01-introduction",
+     "title": "Introduction",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-01-introduction.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/introduction.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/introduction.txt"
+    },
+    {
+     "id": "chapter-02-equipment",
+     "title": "Equipment",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-02-equipment.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/equipment.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/equipment.txt"
+    },
+    {
+     "id": "chapter-03-ropes-and-anchors",
+     "title": "Ropes and Anchors",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-03-ropes-and-anchors.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/ropes-and-anchors.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/ropes-and-anchors.txt"
+    },
+    {
+     "id": "chapter-04-knots-and-hitches",
+     "title": "Knots and Hitches",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-04-knots-and-hitches.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/knots-and-hitches.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/knots-and-hitches.txt"
+    },
+    {
+     "id": "chapter-05-friction-systems",
+     "title": "Friction Systems",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-05-friction-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/friction-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/friction-systems.txt"
+    },
+    {
+     "id": "chapter-06-body-positioning",
+     "title": "Body Positioning",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-06-body-positioning.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/body-positioning.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/body-positioning.txt"
+    },
+    {
+     "id": "chapter-07-descent-control",
+     "title": "Descent Control",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-07-descent-control.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/descent-control.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/descent-control.txt"
+    },
+    {
+     "id": "chapter-08-field-applications",
+     "title": "Field Applications",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-08-field-applications.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/field-applications.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/field-applications.txt"
+    },
+    {
+     "id": "chapter-09-common-mistakes",
+     "title": "Common Mistakes",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-09-common-mistakes.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/common-mistakes.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/common-mistakes.txt"
+    },
+    {
+     "id": "chapter-10-final-review",
+     "title": "Final Review",
+     "text": "/climbing-class/public/guides/txt/rappelling/chapter-10-final-review.txt",
+     "quiz": "/climbing-class/public/guides/txt/rappelling/quiz/final-review.txt",
+     "checklist": "/climbing-class/public/guides/txt/rappelling/checklist/final-review.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-introduction",
+     "title": "Introduction to Rappelling",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=01-introduction"
+    },
+    {
+     "id": "02-throwball",
+     "title": "Throwball and Throwline",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=02-throwball"
+    },
+    {
+     "id": "03-harnesses",
+     "title": "Climbing Harnesses",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=03-harnesses"
+    },
+    {
+     "id": "04-lifeline",
+     "title": "Your Lifeline",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=04-lifeline"
+    },
+    {
+     "id": "05-carabiners",
+     "title": "Carabiners and Connections",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=05-carabiners"
+    },
+    {
+     "id": "06-bowline",
+     "title": "The Bowline Knot",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=06-bowline"
+    },
+    {
+     "id": "07-blakes-hitch",
+     "title": "Blake's Hitch",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=07-blakes-hitch"
+    },
+    {
+     "id": "08-friction",
+     "title": "Friction and Knot Dressing",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=08-friction"
+    },
+    {
+     "id": "09-body-position",
+     "title": "Body Position and Center of Gravity",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=09-body-position"
+    },
+    {
+     "id": "10-descent",
+     "title": "Controlled Descent",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=10-descent"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Rappelling Evaluation",
+     "page": "/climbing-class/admin/academy/rappelling/lesson-plan/pages/lesson.html?course=rappelling&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/rappelling/index.txt",
+   "completion": "/climbing-class/public/guides/txt/rappelling/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=rappelling",
+   "planPage": "/climbing-class/admin/academy/rappelling/lesson-plan/index.html"
+  },
+  {
+   "key": "rigging",
+   "title": "Rigging Academy",
+   "chapters": [
+    {
+     "id": "chapter-01-rigging-fundamentals",
+     "title": "Rigging Fundamentals",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-01-rigging-fundamentals.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/rigging-fundamentals.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/rigging-fundamentals.txt"
+    },
+    {
+     "id": "chapter-02-equipment",
+     "title": "Equipment",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-02-equipment.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/equipment.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/equipment.txt"
+    },
+    {
+     "id": "chapter-03-lowering-systems",
+     "title": "Lowering Systems",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-03-lowering-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/lowering-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/lowering-systems.txt"
+    },
+    {
+     "id": "chapter-04-mechanical-advantage",
+     "title": "Mechanical Advantage",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-04-mechanical-advantage.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/mechanical-advantage.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/mechanical-advantage.txt"
+    },
+    {
+     "id": "chapter-05-speedlines",
+     "title": "Speedlines",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-05-speedlines.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/speedlines.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/speedlines.txt"
+    },
+    {
+     "id": "chapter-06-communication",
+     "title": "Communication",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-06-communication.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/communication.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/communication.txt"
+    },
+    {
+     "id": "chapter-07-load-analysis",
+     "title": "Load Analysis",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-07-load-analysis.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/load-analysis.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/load-analysis.txt"
+    },
+    {
+     "id": "chapter-08-advanced-techniques",
+     "title": "Advanced Techniques",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-08-advanced-techniques.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/advanced-techniques.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/advanced-techniques.txt"
+    },
+    {
+     "id": "chapter-09-common-mistakes",
+     "title": "Common Mistakes",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-09-common-mistakes.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/common-mistakes.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/common-mistakes.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/rigging/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/rigging/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/rigging/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-rigging-fundamentals",
+     "title": "Rigging Fundamentals",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=01-rigging-fundamentals"
+    },
+    {
+     "id": "02-equipment",
+     "title": "Equipment",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=02-equipment"
+    },
+    {
+     "id": "03-lowering-systems",
+     "title": "Lowering Systems",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=03-lowering-systems"
+    },
+    {
+     "id": "04-mechanical-advantage",
+     "title": "Mechanical Advantage",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=04-mechanical-advantage"
+    },
+    {
+     "id": "05-speedlines",
+     "title": "Speedlines",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=05-speedlines"
+    },
+    {
+     "id": "06-communication",
+     "title": "Communication",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=06-communication"
+    },
+    {
+     "id": "07-load-analysis",
+     "title": "Load Analysis",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=07-load-analysis"
+    },
+    {
+     "id": "08-advanced-techniques",
+     "title": "Advanced Techniques",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=08-advanced-techniques"
+    },
+    {
+     "id": "09-common-mistakes",
+     "title": "Common Mistakes",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=09-common-mistakes"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Review Questions",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Rigging Evaluation",
+     "page": "/climbing-class/admin/academy/rigging/lesson-plan/pages/lesson.html?course=rigging&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/rigging/index.txt",
+   "completion": "/climbing-class/public/guides/txt/rigging/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=rigging",
+   "planPage": "/climbing-class/admin/academy/rigging/lesson-plan/index.html"
+  },
+  {
+   "key": "cutting",
+   "title": "Cutting & Saw Operations",
+   "chapters": [
+    {
+     "id": "chapter-01-wood-fiber-basics",
+     "title": "Wood Fiber Basics",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-01-wood-fiber-basics.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/wood-fiber-basics.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/wood-fiber-basics.txt"
+    },
+    {
+     "id": "chapter-02-compression-tension",
+     "title": "Compression Tension",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-02-compression-tension.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/compression-tension.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/compression-tension.txt"
+    },
+    {
+     "id": "chapter-03-chainsaw-fundamentals",
+     "title": "Chainsaw Fundamentals",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-03-chainsaw-fundamentals.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/chainsaw-fundamentals.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/chainsaw-fundamentals.txt"
+    },
+    {
+     "id": "chapter-04-pruning-cuts",
+     "title": "Pruning Cuts",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-04-pruning-cuts.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/pruning-cuts.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/pruning-cuts.txt"
+    },
+    {
+     "id": "chapter-05-removal-cuts",
+     "title": "Removal Cuts",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-05-removal-cuts.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/removal-cuts.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/removal-cuts.txt"
+    },
+    {
+     "id": "chapter-06-piece-control",
+     "title": "Piece Control",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-06-piece-control.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/piece-control.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/piece-control.txt"
+    },
+    {
+     "id": "chapter-07-hazard-recognition",
+     "title": "Hazard Recognition",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-07-hazard-recognition.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/hazard-recognition.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/hazard-recognition.txt"
+    },
+    {
+     "id": "chapter-08-advanced-cutting",
+     "title": "Advanced Cutting",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-08-advanced-cutting.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/advanced-cutting.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/advanced-cutting.txt"
+    },
+    {
+     "id": "chapter-09-common-mistakes",
+     "title": "Common Mistakes",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-09-common-mistakes.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/common-mistakes.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/common-mistakes.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/cutting/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/cutting/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/cutting/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-wood-fiber-basics",
+     "title": "Wood Fiber Basics",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=01-wood-fiber-basics"
+    },
+    {
+     "id": "02-compression-tension",
+     "title": "Compression & Tension",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=02-compression-tension"
+    },
+    {
+     "id": "03-chainsaw-fundamentals",
+     "title": "Chainsaw Fundamentals",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=03-chainsaw-fundamentals"
+    },
+    {
+     "id": "04-pruning-cuts",
+     "title": "Pruning Cuts",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=04-pruning-cuts"
+    },
+    {
+     "id": "05-removal-cuts",
+     "title": "Removal Cuts",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=05-removal-cuts"
+    },
+    {
+     "id": "06-piece-control",
+     "title": "Piece Control",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=06-piece-control"
+    },
+    {
+     "id": "07-hazard-recognition",
+     "title": "Hazard Recognition",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=07-hazard-recognition"
+    },
+    {
+     "id": "08-advanced-cutting",
+     "title": "Advanced Cutting",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=08-advanced-cutting"
+    },
+    {
+     "id": "09-common-mistakes",
+     "title": "Common Mistakes",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=09-common-mistakes"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Review Questions",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Cutting & Saw Operations Evaluation",
+     "page": "/climbing-class/admin/academy/cutting/lesson-plan/pages/lesson.html?course=cutting&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/cutting/index.txt",
+   "completion": "/climbing-class/public/guides/txt/cutting/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=cutting",
+   "planPage": "/climbing-class/admin/academy/cutting/lesson-plan/index.html"
+  },
+  {
+   "key": "business",
+   "title": "Arborist Business Academy",
+   "chapters": [
+    {
+     "id": "chapter-01-business-foundations",
+     "title": "Business Foundations",
+     "text": "/climbing-class/public/guides/txt/business/chapter-01-business-foundations.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/business-foundations.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/business-foundations.txt"
+    },
+    {
+     "id": "chapter-02-sales",
+     "title": "Sales",
+     "text": "/climbing-class/public/guides/txt/business/chapter-02-sales.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/sales.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/sales.txt"
+    },
+    {
+     "id": "chapter-03-estimating",
+     "title": "Estimating",
+     "text": "/climbing-class/public/guides/txt/business/chapter-03-estimating.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/estimating.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/estimating.txt"
+    },
+    {
+     "id": "chapter-04-marketing",
+     "title": "Marketing",
+     "text": "/climbing-class/public/guides/txt/business/chapter-04-marketing.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/marketing.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/marketing.txt"
+    },
+    {
+     "id": "chapter-05-customer-service",
+     "title": "Customer Service",
+     "text": "/climbing-class/public/guides/txt/business/chapter-05-customer-service.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/customer-service.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/customer-service.txt"
+    },
+    {
+     "id": "chapter-06-scheduling",
+     "title": "Scheduling",
+     "text": "/climbing-class/public/guides/txt/business/chapter-06-scheduling.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/scheduling.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/scheduling.txt"
+    },
+    {
+     "id": "chapter-07-operations",
+     "title": "Operations",
+     "text": "/climbing-class/public/guides/txt/business/chapter-07-operations.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/operations.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/operations.txt"
+    },
+    {
+     "id": "chapter-08-growth-systems",
+     "title": "Growth Systems",
+     "text": "/climbing-class/public/guides/txt/business/chapter-08-growth-systems.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/growth-systems.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/growth-systems.txt"
+    },
+    {
+     "id": "chapter-09-leadership",
+     "title": "Leadership",
+     "text": "/climbing-class/public/guides/txt/business/chapter-09-leadership.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/leadership.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/leadership.txt"
+    },
+    {
+     "id": "chapter-10-review-questions",
+     "title": "Review Questions",
+     "text": "/climbing-class/public/guides/txt/business/chapter-10-review-questions.txt",
+     "quiz": "/climbing-class/public/guides/txt/business/quiz/review-questions.txt",
+     "checklist": "/climbing-class/public/guides/txt/business/checklist/review-questions.txt"
+    }
+   ],
+   "lessons": [
+    {
+     "id": "01-business-foundations",
+     "title": "Business Foundations",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=01-business-foundations"
+    },
+    {
+     "id": "02-sales",
+     "title": "Sales",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=02-sales"
+    },
+    {
+     "id": "03-estimating",
+     "title": "Estimating",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=03-estimating"
+    },
+    {
+     "id": "04-marketing",
+     "title": "Marketing",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=04-marketing"
+    },
+    {
+     "id": "05-customer-service",
+     "title": "Customer Service",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=05-customer-service"
+    },
+    {
+     "id": "06-scheduling",
+     "title": "Scheduling",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=06-scheduling"
+    },
+    {
+     "id": "07-operations",
+     "title": "Operations",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=07-operations"
+    },
+    {
+     "id": "08-growth-systems",
+     "title": "Growth Systems",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=08-growth-systems"
+    },
+    {
+     "id": "09-leadership",
+     "title": "Leadership",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=09-leadership"
+    },
+    {
+     "id": "10-review-questions",
+     "title": "Review Questions",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=10-review-questions"
+    },
+    {
+     "id": "11-evaluation",
+     "title": "Final Business Evaluation",
+     "page": "/climbing-class/admin/academy/business/lesson-plan/pages/lesson.html?course=business&lesson=11-evaluation"
+    }
+   ],
+   "intro": "/climbing-class/public/guides/txt/business/index.txt",
+   "completion": "/climbing-class/public/guides/txt/business/course-completion.txt",
+   "guidePage": "/climbing-class/public/guides/html/guide.html?course=business",
+   "planPage": "/climbing-class/admin/academy/business/lesson-plan/index.html"
+  }
+ ]
+}

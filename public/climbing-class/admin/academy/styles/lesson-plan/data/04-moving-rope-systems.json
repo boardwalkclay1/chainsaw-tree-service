@@ -1,0 +1,89 @@
+{
+  "id": "04",
+  "course": "Climbing Styles Academy",
+  "title": "Moving Rope Systems",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Climbing Styles",
+  "order": 4,
+  "description": "In a moving rope system, often called MRS, the climbing rope moves through an anchor or friction management point as the climber advances. Understanding the rope path and friction is essential before using the system.",
+  "objectives": [
+    "Explain moving rope systems and its limitations",
+    "Recognize relevant equipment and intended functions",
+    "Assess the site, tree, anchors, and rope path",
+    "Identify common errors and stop-work conditions",
+    "Explain transitions, descent, communication, and rescue planning"
+  ],
+  "sections": [
+    {
+      "heading": "Overview",
+      "content": "In a moving rope system, often called MRS, the climbing rope moves through an anchor or friction management point as the climber advances. Understanding the rope path and friction is essential before using the system."
+    },
+    {
+      "heading": "Follow The Rope",
+      "content": "Trace the rope from the climber through the anchor or approved friction management device and back through the rest of the system. Identify the working and returning portions and the friction component. Configurations vary; the instructor verifies the exact arrangement. The rope path must remain clear of sharp edges, abrasion, and moving equipment."
+    },
+    {
+      "heading": "Anchor And Friction",
+      "content": "A suitable anchor and appropriate friction management help control rope movement and limit damage to the tree and rope. An anchor must be assessed for the actual loading and direction of pull, not just its appearance. Friction can change with rope condition, contamination, moisture, and device adjustment. Follow the manufacturer instructions for the complete system."
+    },
+    {
+      "heading": "Movement And Positioning",
+      "content": "A moving rope system can support ascent, movement, and work positioning when correctly selected and used. The friction component must operate as intended and be within reach or managed as designed. Keep slack controlled and anticipate swings. A different route or additional approved positioning connection may be needed for the task."
+    },
+    {
+      "heading": "Descent And Retrieval",
+      "content": "Plan a controlled descent and a means of retrieving installed equipment before ascent. Verify that rope length and both ends are managed according to the equipment instructions and site plan. Do not assume a system is retrievable simply because it was easy to install. The instructor demonstrates descent and retrieval with the actual configuration."
+    },
+    {
+      "heading": "Common Mistakes",
+      "content": "Misidentifying the rope path Selecting an unassessed anchor Ignoring friction changes Rubbing rope over a sharp edge Allowing excessive slack Failing to plan descent and retrieval"
+    },
+    {
+      "heading": "Before Leaving The Ground",
+      "content": "Complete a site assessment with the crew. Look for overhead electrical hazards, damaged or unstable wood, falling material, traffic, weather, and obstacles. Do not approach electrical hazards; stop and coordinate with the utility or qualified personnel. A dead, damaged, or suspect tree may not be suitable for climbing at all. Inspect the harness, rope, connectors, and every component of the selected system. Remove suspect equipment from service for evaluation. Confirm compatibility, intended use, and current manufacturer instructions. Check the anchor and entire rope path for defects, sharp edges, and interference."
+    },
+    {
+      "heading": "Communication And Rescue",
+      "content": "Identify the ground crew, the work area, and a clear stop-work signal before climbing. Establish a site-specific emergency response and aerial rescue plan, including who will call for help, the location, access for responders, and a rescuer able and equipped to carry out the plan. Emergency services alone are not a complete rescue plan. Keep people clear of the drop zone. Stop when communication, weather, equipment condition, tree condition, or the plan changes. Reassess before continuing."
+    },
+    {
+      "heading": "Training And Limitations",
+      "content": "This chapter introduces concepts. It does not replace hands-on instruction or authorize independent climbing. Practice first at ground level with a qualified instructor. Any elevated exercise requires direct supervision, a suitable training site, an instructor-verified complete life-support system, and an established rescue plan. Follow applicable requirements and manufacturer instructions for the exact equipment and configuration. If compatibility, anchor integrity, or a method is uncertain, stop and ask the instructor. Never improvise a life-support connection."
+    }
+  ],
+  "equipment": [
+    "Instructor-approved training rope and connectors",
+    "Climbing harness and manufacturer instructions",
+    "Site assessment and rescue plan",
+    "Chapter checklist",
+    "Equipment appropriate to the instructor-selected demonstration"
+  ],
+  "instructor_demonstration": [
+    "Identify the system and its intended use",
+    "Inspect components and explain compatibility",
+    "Discuss hazards, anchor assessment, and stop-work conditions",
+    "Demonstrate the approved ground-level exercise",
+    "Explain descent, transitions, and site-specific rescue"
+  ],
+  "student_activities": [
+    "Identify equipment and trace the system",
+    "Complete the chapter checklist",
+    "Discuss common errors and appropriate responses",
+    "Trace both portions of an instructor-prepared rope system at ground level. Identify the friction component, anchor, possible abrasion point, and planned descent.",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Explains the method and its limitations",
+      "Identifies life-support components and compatibility requirements",
+      "Recognizes hazards and stop-work conditions",
+      "Explains continuous attachment, descent, and rescue planning",
+      "Completes the ground-level exercise to instructor satisfaction"
+    ]
+  },
+  "safety_note": "Ground-level exercises only until a qualified instructor verifies the complete system, site, and rescue plan. Elevated activity requires direct supervision and applicable manufacturer instructions. Course completion alone does not authorize independent climbing.",
+  "previous_lesson": "03-rope-walking",
+  "next_lesson": "05-stationary-rope-systems"
+}

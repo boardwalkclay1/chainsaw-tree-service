@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - RIGGING FUNDAMENTALS CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Identify the piece and intended movement.
+[ ] Assess the piece for balance, defects, and possible rotation.
+[ ] Trace the load path from piece to supporting structure.
+[ ] Identify the proposed anchor and who will assess it.
+[ ] Identify rope path, redirects, device, and contact points.
+[ ] Define the landing zone and foreseeable travel/recoil zones.
+[ ] Confirm compatible equipment and manufacturer instructions.
+[ ] Assign climber, operator, spotter, and communication roles.
+[ ] Agree on commands, acknowledgments, and stop-work signal.
+[ ] Confirm crew members can remain clear of the suspended load.
+[ ] Establish site-specific emergency communication and rescue plan.
+[ ] Stop if any assumption or condition cannot be verified.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

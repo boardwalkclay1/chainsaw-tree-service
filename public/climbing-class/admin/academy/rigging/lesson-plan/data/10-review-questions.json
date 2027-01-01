@@ -1,0 +1,85 @@
+{
+  "id": "10",
+  "course": "Rigging Academy",
+  "title": "Review Questions",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Review",
+  "order": 10,
+  "description": "Instruction in review questions, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain review questions in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Purpose Of The Review",
+      "content": "This final chapter reviews the course’s core ideas: rigging is a system; loads move dynamically; equipment must be compatible and inspected; anchor and line geometry matter; and communication and exclusion zones protect the crew. Review is not authorization for independent rigging. Students must demonstrate understanding and follow the instructor’s direction before participating in any practical operation."
+    },
+    {
+      "heading": "System Thinking",
+      "content": "Be able to trace a load from the cut piece through each attachment, rope, redirect, device, anchor, and supporting structure. Explain which components control movement and where friction, wear, or a change in direction can occur. Identify possible movement and failure consequences. If a component or force path is unknown, the correct answer is to stop and obtain qualified evaluation."
+    },
+    {
+      "heading": "Load And Movement",
+      "content": "Distinguish a piece’s estimated static weight from dynamic forces caused by slack, a drop, swing, snag, or abrupt stop. Explain why free fall and shock loading should be avoided. Describe how a two-leg support’s included angle and a redirect’s direction affect tension and anchor demand. Do not invent a force value; use a competent analysis and actual manufacturer WLL for the exact setup."
+    },
+    {
+      "heading": "Equipment Knowledge",
+      "content": "Identify the purpose and limitations of each rigging component. Know what must be inspected and how to respond to visible damage, unreadable markings, unknown history, or incompatible parts. Understand that manufacturer instructions govern specific use. A component’s breaking strength is not an operating target, and a rating from one configuration cannot be transferred to another by assumption."
+    },
+    {
+      "heading": "Communication And Work Zones",
+      "content": "Explain the crew briefing, roles, agreed commands, confirmation, and stop-work process. Show how a lost message or radio failure is handled. Identify the landing, travel, recoil, and pinch zones. Everyone should stay clear of a suspended load and loaded-line hazards. A stop call is immediate; work resumes only after the issue is resolved and the crew reconfirms the plan."
+    },
+    {
+      "heading": "Assessment Expectations",
+      "content": "A student should identify equipment, explain a load path, recognize a flawed plan, complete an inspection exercise, and communicate a safe stop decision. Practical demonstrations, if included, must remain within the instructor’s approved scope and supervision. If the student is uncertain, disclose that uncertainty. Guessing about a tree anchor, equipment capacity, or load is not acceptable."
+    },
+    {
+      "heading": "What To Do When Conditions Change",
+      "content": "The original plan must be reconsidered if a piece is heavier or less stable than expected, the rope path changes, an anchor moves, weather worsens, a person enters the zone, or communication becomes unreliable. Stop, keep people clear, and reassess the situation with the crew. Do not improvise a loaded correction. Use a safer revised plan or do not continue."
+    },
+    {
+      "heading": "Continuing Development",
+      "content": "Rigging competence develops through supervised learning, accurate equipment knowledge, repeated practice, and honest review. Keep manufacturer documentation available, maintain equipment records, and learn from near misses. Seek qualified instruction before using unfamiliar methods. The best rigging choice may be to simplify, make a smaller piece, choose another technique, or stop work entirely."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "09-common-mistakes",
+  "next_lesson": "11-evaluation"
+}

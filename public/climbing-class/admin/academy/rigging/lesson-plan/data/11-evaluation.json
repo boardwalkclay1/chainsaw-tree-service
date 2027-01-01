@@ -1,0 +1,97 @@
+{
+  "id": "11",
+  "course": "Rigging Academy",
+  "title": "Final Rigging Evaluation",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Final Assessment",
+  "order": 11,
+  "description": "Final evaluation of rigging fundamentals, equipment awareness, load-path analysis, communication, hazard recognition, and conservative decision-making.",
+  "objectives": [
+    "Evaluate understanding of rigging as a complete system",
+    "Verify equipment inspection and manufacturer-guidance awareness",
+    "Assess lowering-system and mechanical-advantage concepts",
+    "Evaluate speedline and geometry awareness",
+    "Assess communication and stop-work judgment",
+    "Identify load movement, anchor, and worker-exposure hazards",
+    "Document instructor observations and additional training needs"
+  ],
+  "sections": [
+    {
+      "heading": "Final Evaluation Overview",
+      "content": "Students demonstrate the knowledge and ground-level competencies covered in Rigging Academy. Evaluation includes instructor questions, equipment identification, system diagrams, communication practice, and safety judgment. No written score authorizes unsupervised rigging."
+    },
+    {
+      "heading": "Rigging Fundamentals",
+      "content": "Students explain rigging as a connected system, identify static versus dynamic loading, describe anchor and landing-zone considerations, and recognize when the plan must stop."
+    },
+    {
+      "heading": "Equipment and Inspection",
+      "content": "Students identify the purpose and limits of representative equipment, locate manufacturer guidance, check compatibility, recognize visible damage, and explain removal from service for uncertain gear."
+    },
+    {
+      "heading": "Lowering Systems",
+      "content": "Students trace a load path, explain the role of a lowering device, identify friction and rope-path concerns, and describe safe positioning and reassessment after a cycle."
+    },
+    {
+      "heading": "Mechanical Advantage and Geometry",
+      "content": "Students trace fixed and moving line parts, distinguish a redirect from a moving pulley, explain that real systems include friction, and describe how support geometry can affect tension."
+    },
+    {
+      "heading": "Speedlines and Specialized Methods",
+      "content": "Students explain a speedline’s guiding role, identify a separate vertical control method where needed, assess route and anchor questions, and recognize why complex methods require qualified review."
+    },
+    {
+      "heading": "Communication and Stop Work",
+      "content": "Students demonstrate a briefing, concise command, acknowledgment, lost-contact response, and immediate stop-work decision when the plan or conditions change."
+    },
+    {
+      "heading": "Load Analysis and Exposure",
+      "content": "Students identify uncertainties in piece movement, dynamic loading, anchor condition, force direction, and worker exposure without inventing a capacity or force value."
+    },
+    {
+      "heading": "Common Mistakes",
+      "content": "Students recognize assumptions about ratings, anchors, static weight, rope handling, communication, and loaded corrections, and state a conservative response."
+    },
+    {
+      "heading": "Final Instructor Review",
+      "content": "The instructor records areas demonstrated, identifies additional practice, and confirms that any practical observation occurred within an approved supervised scope and site-specific emergency plan."
+    }
+  ],
+  "equipment": [
+    "Course reference material and diagrams",
+    "Representative equipment examples for ground-level identification",
+    "Unloaded practice rope or mock-up",
+    "Manufacturer documentation for displayed equipment",
+    "Instructor evaluation record and site emergency plan"
+  ],
+  "instructor_demonstration": [
+    "Explain evaluation expectations and safety boundaries",
+    "Present a ground-level system diagram for students to trace",
+    "Demonstrate equipment inspection and manufacturer information lookup",
+    "Lead a closed-loop command and stop-work exercise",
+    "Review student answers and record competency observations"
+  ],
+  "student_activities": [
+    "Explain a complete load path from piece to support",
+    "Identify equipment limits and inspection concerns",
+    "Analyze a mock route, anchor direction, and worker exposure",
+    "Demonstrate clear commands, acknowledgment, and stop response",
+    "Complete written and oral review questions",
+    "State when to simplify, seek qualified help, or stop work"
+  ],
+  "evaluation": {
+    "type": "Instructor knowledge and ground-level competency assessment",
+    "passing_requirements": [
+      "Correctly explains rigging as a system and identifies dynamic-load concerns",
+      "Identifies equipment inspection, compatibility, and manufacturer WLL requirements",
+      "Traces a representative load path and recognizes geometry/anchor concerns",
+      "Identifies exclusion zones and gives an appropriate stop-work response",
+      "Communicates uncertainty rather than inventing ratings or force values",
+      "Completes required course lessons and instructor review"
+    ]
+  },
+  "safety_note": "Any practical evaluation must be ground-level and unloaded unless a qualified instructor separately approves an appropriate supervised activity. Course completion is not professional certification or authorization for unsupervised rigging. Follow manufacturer instructions and WLL for the exact equipment and configuration; use qualified assessment, an exclusion zone, independent appropriate climbing life support, and a site-specific emergency plan.",
+  "previous_lesson": "10-review-questions",
+  "next_lesson": null
+}

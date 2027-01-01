@@ -1,0 +1,83 @@
+{
+  "id": "03",
+  "course": "Cutting & Saw Operations",
+  "title": "Chainsaw Fundamentals",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 3,
+  "description": "Conservative instruction in chainsaw controls, inspection, personal protective equipment, kickback awareness, and controlled work zones, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to chainsaw controls, inspection, personal protective equipment, kickback awareness, and controlled work zones",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "A Powerful Tool",
+      "content": "A chainsaw can cause severe injury quickly. Safe operation requires task-specific training, a suitable and inspected saw, protective equipment, and a controlled work area. This lesson provides awareness only; use the exact operator manual and qualified hands-on instruction."
+    },
+    {
+      "heading": "Know This Model",
+      "content": "Identify the controls and safety features shown in the saw’s manual, including stop control, chain brake, throttle lockout, handles, and chain catcher when fitted. Models vary. Never assume a control is located or works like one on another saw."
+    },
+    {
+      "heading": "Pre-Use Inspection",
+      "content": "Inspect the body, handles, controls, chain, bar, guards, fasteners, and visible condition according to the manual. Check tension and lubrication using the manufacturer’s method. Look for leaks or damage. Remove defective equipment from service; do not improvise repairs."
+    },
+    {
+      "heading": "Protective Equipment",
+      "content": "Use protective equipment selected for the task and site procedure, which may include head, eye and hearing protection, hand protection, chainsaw protective legwear, and protective footwear. PPE reduces exposure; it does not make an unsafe position or untrained task acceptable."
+    },
+    {
+      "heading": "Handling and Position",
+      "content": "Start, carry, and handle a saw only as taught and as specified by its manual. Maintain stable footing, controlled grip, and awareness of people and objects. Do not reach beyond balance, work while impaired or distracted, or operate with a missing safety feature."
+    },
+    {
+      "heading": "Kickback Awareness",
+      "content": "Kickback is a rapid, dangerous saw movement that may occur when the moving chain contacts an object or is pinched. The bar nose is a particularly hazardous contact area. Follow trained practices and use safety features; reaction time alone is not protection."
+    },
+    {
+      "heading": "Work Zone",
+      "content": "Establish and maintain an exclusion area appropriate to the task. Agree on signals and stop-work communication. Pause if a person enters, visibility or footing changes, communication fails, or the plan no longer fits. Follow site rules for crew support and emergency response."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "With a saw shut off, secured, and cold, identify controls and inspection points from its manual. Verbalize a pre-use inspection and defect response. Do not start the saw or cut in this lesson; powered practice requires separate authorization and supervision."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "02-compression-tension",
+  "next_lesson": "04-pruning-cuts"
+}

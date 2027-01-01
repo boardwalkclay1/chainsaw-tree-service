@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 6
+COMMUNICATION
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+COMMUNICATION IS A SAFETY CONTROL
+========================================================
+
+Rigging depends on coordinated actions by the climber, ground operator, and crew. A clear plan can fail if a command is missed or assumed. Agree on concise commands, who may issue them, and what response confirms understanding. Communication is part of the system, not an afterthought.
+
+========================================================
+
+PRE-JOB BRIEFING
+========================================================
+
+Before work begins, identify roles, the planned sequence, equipment, anchor and rope path, landing area, exclusion zones, and stop-work procedure. Discuss tree and site hazards, changing conditions, emergency communication, and rescue arrangements. Make sure each person can explain their role and the intended movement of the piece. A briefing is not complete if a worker cannot hear or understand it.
+
+========================================================
+
+STANDARDIZED COMMANDS
+========================================================
+
+Use commands that are short, distinct, and specific to the task. Avoid vague phrases that can mean different things to different people. Decide what phrase means prepare, take up slack, hold, lower, and stop, and confirm the crew shares the meaning. Only the designated operator should act on movement instructions, while anyone can call an immediate stop.
+
+========================================================
+
+CLOSED-LOOP CONFIRMATION
+========================================================
+
+The sender gives a command, the receiver repeats or acknowledges it, and the sender confirms before the action proceeds. For a critical movement, the operator should state the current status and wait for an explicit next instruction. If the message is incomplete or contradictory, stop and clarify. Keep the line still and workers clear until everyone agrees on the next step.
+
+========================================================
+
+STOP-WORK AUTHORITY
+========================================================
+
+Every crew member must be able to call stop for a hazard, uncertainty, or lost communication. Stop commands should be treated as immediate and unconditional. Work resumes only after the hazard is understood, the plan is revised if needed, and the crew confirms readiness. A worker who feels pressured to continue may be the only person who sees a developing hazard.
+
+========================================================
+
+RADIO AND SIGNAL LIMITS
+========================================================
+
+Radios can fail, batteries can run low, and background noise can mask words. Hand signals may be blocked by a tree or line. Establish a backup method before entering a position where normal communication might be lost. If the climber and ground worker cannot reliably communicate, pause the operation.
+
+========================================================
+
+COMMUNICATE CHANGING CONDITIONS
+========================================================
+
+Report rope movement, device heat, anchor shifts, unexpected cracks, changing weather, a person entering the zone, or any mismatch between the plan and reality. State what was observed and where. Reassess before continuing. A ground worker may have a better view of the landing area while the climber sees the attachment point, so both perspectives matter.
+
+========================================================
+
+PRACTICE THE SEQUENCE
+========================================================
+
+At ground level, rehearse a briefing and a mock lowering cycle with no suspended load. Practice commands, acknowledgments, stop calls, and backup communications. Include a lost-contact scenario in which the correct response is to hold position and clarify. Do not turn a communication drill into an unapproved loaded exercise.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Run a ground-level command drill. One student gives a command, another repeats it, a third calls stop unexpectedly, and the group demonstrates that movement ceases until the plan is reconfirmed.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 6
+========================================================

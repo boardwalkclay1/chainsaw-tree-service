@@ -1,0 +1,85 @@
+{
+  "id": "09",
+  "course": "Rigging Academy",
+  "title": "Common Mistakes",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Risk Management",
+  "order": 9,
+  "description": "Instruction in common mistakes, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain common mistakes in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Why Mistakes Repeat",
+      "content": "Rigging errors often begin before a load moves: rushed planning, assumptions about equipment, unclear roles, or a failure to notice changing conditions. Familiarity can create false confidence. A setup that worked once is not proof that it is suitable for the next piece. Professional crews use deliberate checks, communicate concerns, and stop when the facts no longer match the plan."
+    },
+    {
+      "heading": "Underestimating Movement",
+      "content": "Treating a piece as a static weight ignores swing, rotation, snagging, rebound, and sudden stopping. A slack line can catch a falling piece and generate a severe dynamic event. Avoid uncontrolled drops and design the cut so movement is predictable and controlled. If the piece’s balance or attachment is uncertain, change the plan rather than expecting the rope to correct everything."
+    },
+    {
+      "heading": "Choosing Anchors By Appearance",
+      "content": "A large-looking limb or smooth stem does not guarantee sound structure or adequate capacity. Defects may be hidden, and the force direction can be different from what is visible at ground level. Redirects and angles can increase anchor demand. Evaluate the tree and component for the actual configuration. Do not proceed when the anchor’s condition or suitability cannot be established by a qualified person."
+    },
+    {
+      "heading": "Confusing Ratings",
+      "content": "Common rating errors include treating breaking strength as WLL, assuming every item with a similar label has the same purpose, or combining component values into an imagined system capacity. Ratings apply to specific products and conditions. Check manufacturer documentation and the real configuration. If identity, marking, or guidance is missing, quarantine the gear or select verified equipment; never fill the gap with a guess."
+    },
+    {
+      "heading": "Poor Rope Management",
+      "content": "Rope may be damaged by sharp edges, heat, contamination, abrasion, knots, or incompatible devices. A line can snag, cross, rub against a moving part, or become entangled with another system. Protect the rope path, keep it organized, and monitor it while operating. Do not step into a bight or handle a loaded line from an unsafe position. Inspect and retire equipment according to manufacturer guidance."
+    },
+    {
+      "heading": "Unclear Communication",
+      "content": "A command that is not heard or understood can cause movement at the wrong time. Silence is not confirmation. Use concise agreed commands, closed-loop acknowledgment, and a universal stop signal. If the crew loses communication, hold position and clarify. Anyone may call stop. Do not let schedule pressure override the need to verify that everyone is ready and clear."
+    },
+    {
+      "heading": "Ignoring Exposure",
+      "content": "Workers sometimes focus on the rope and forget the landing area, recoil path, nearby structures, or people who can enter the zone. Keep all personnel out of foreseeable travel and line-of-fire areas. Never stand under a suspended piece or between a loaded line and an obstacle. Secure an exclusion zone and reassess when the site changes. If exposure cannot be managed, do not make the cut."
+    },
+    {
+      "heading": "Correcting Without Stopping",
+      "content": "Trying to fix a moving or loaded system in the moment can place workers in greater danger. Stop the operation when a line shifts, device heats, anchor moves, communication fails, or the load behaves unexpectedly. Do not reach into pinch points or approach a suspended load to adjust a component. Use a planned safe method to release or secure the setup, inspect it, and revise the work plan before resuming."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "08-advanced-techniques",
+  "next_lesson": "10-review-questions"
+}

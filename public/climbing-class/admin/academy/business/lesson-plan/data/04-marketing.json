@@ -1,0 +1,78 @@
+{
+  "id": "04",
+  "course": "Arborist Business Academy",
+  "title": "Marketing",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 4,
+  "description": "Practical instruction in marketing for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain build a clear message",
+    "Explain choose useful channels",
+    "Explain show proof responsibly",
+    "Explain track lead sources",
+    "Explain measure what you spend",
+    "Explain follow up and protect trust"
+  ],
+  "sections": [
+    {
+      "heading": "Build A Clear Message",
+      "content": "Marketing tells the right people what you do and why they should contact you. Identify your service area, the customers you can serve, and the work you perform competently. Use a consistent business name and contact information so customers can recognize and reach you."
+    },
+    {
+      "heading": "Choose Useful Channels",
+      "content": "A straightforward website, local business listings, referrals, and community relationships can all create leads. Select channels your customers actually use and maintain them rather than opening accounts you cannot update. Confirm listing details and use your own authorized photographs."
+    },
+    {
+      "heading": "Show Proof Responsibly",
+      "content": "Explain your process and share accurate examples of completed work with customer permission. Do not imply credentials, licenses, insurance coverage, or results you cannot substantiate. Ask satisfied customers for honest reviews without offering misleading incentives or filtering out negative feedback."
+    },
+    {
+      "heading": "Track Lead Sources",
+      "content": "Ask how each prospect found you and record the answer consistently. Track inquiries, qualified leads, proposals, booked jobs, and revenue by source. Define each stage before comparing channels. A large number of inquiries has little value if the work is outside your service area."
+    },
+    {
+      "heading": "Measure What You Spend",
+      "content": "Track direct campaign expenses and the period measured. For example, $300 spent for ten attributable leads is $30 per lead; three booked jobs would be $100 in campaign spend per booked job, before other selling costs. Attribution is imperfect, so document assumptions."
+    },
+    {
+      "heading": "Follow Up And Protect Trust",
+      "content": "Respond promptly to inquiries during stated business hours. Request consent and follow applicable privacy and communication laws before sending marketing. Correct inaccurate information and respond professionally to public complaints without disclosing private customer details."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Create a sample local service message and a simple lead tracker. Calculate cost per lead for a $300 campaign generating ten attributable leads."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain build a clear message using a fictional tree service.",
+    "Work through the field exercise: Create a sample local service message and a simple lead tracker. Calculate cost per lead for a $300 campaign generating ten attributable leads.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Create a sample local service message and a simple lead tracker. Calculate cost per lead for a $300 campaign generating ten attributable leads.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "03-estimating",
+  "next_lesson": "05-customer-service"
+}

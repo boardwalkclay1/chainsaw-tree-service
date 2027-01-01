@@ -1,0 +1,110 @@
+============================================================
+TREE-CLIMBING AND RAPPELLING GLOSSARY
+============================================================
+
+ANCHOR
+A component or structure used to support or redirect a rope system.
+Its suitability must be assessed by a qualified person in context.
+
+ANCHOR SYSTEM
+The complete arrangement of anchor components, rope, connections,
+and supporting structure considered as one system.
+
+ARBORICULTURE
+The practice and study of caring for trees, including work performed
+by trained professionals.
+
+ASCENDER
+A device intended to travel along a rope upward when used as designed
+and according to its instructions.
+
+BACKUP SYSTEM
+An additional protective arrangement specified for a particular task.
+It is not a substitute for training or correct system design.
+
+BEND
+A knot used to join two rope ends or two ropes.
+
+BRAIDED ROPE
+Rope made with fibers interlaced in a braided construction. Features
+and intended uses vary by product.
+
+CARABINER
+A connector with a gate, made for specified uses and loading
+conditions. Follow markings and manufacturer instructions.
+
+DESCENDER
+A device used to manage movement along a rope in an intended system.
+Different devices have different instructions and limitations.
+
+DESCENT CONTROL
+Managing movement during rope-supported descent using an appropriate,
+compatible system and qualified training.
+
+EXCLUSION ZONE
+An area kept clear of people who are not meant to be exposed to a
+hazard, such as falling objects or active work overhead.
+
+FRICTION
+Resistance between surfaces in contact. In rope systems, friction
+influences movement and can change with equipment and conditions.
+
+FRICTION HITCH
+A hitch that grips a rope through friction in a particular system.
+Suitability depends on the hitch, ropes, and approved use.
+
+HARNESS
+Wearable equipment used as part of a compatible climbing or work-
+positioning system. Fit and attachment follow instructions.
+
+HITCH
+A knot that attaches a rope to an object or another rope and may hold
+through friction or the way it is configured.
+
+KERNMANTLE ROPE
+Rope construction with an inner core and an outer sheath. Product
+features and applications differ; follow manufacturer information.
+
+KNOT
+A configuration formed in rope. Select and check it for its specific
+purpose and compatible materials.
+
+LIFELINE
+A rope used as part of a personal fall-protection or climbing system,
+according to its design and applicable instructions.
+
+LOAD PATH
+The route through which forces travel across connected system
+components to the supporting structure.
+
+PERSONAL PROTECTIVE EQUIPMENT (PPE)
+Equipment worn to reduce exposure to identified workplace hazards.
+Selection depends on the task and applicable procedures.
+
+RAPPELLING
+Controlled descent along a rope using a suitable, compatible system
+and appropriate instruction.
+
+RIGGING ROPE
+Rope intended for specified material-handling or rigging tasks.
+Do not assume it is suitable for life support.
+
+ROPE ACCESS
+A work method using rope systems for access and positioning, carried
+out by trained people under task-appropriate procedures.
+
+ROPE INSPECTION
+Checking rope condition and product information for damage, wear,
+contamination, or other concerns as instructed.
+
+STOP-WORK AUTHORITY
+The responsibility and ability to pause work when a hazard, uncertainty,
+or unsafe condition is identified.
+
+WORK POSITIONING
+A system or method intended to support a worker in a work position.
+It is not synonymous with every form of fall protection.
+
+============================================================
+END OF GLOSSARY
+============================================================

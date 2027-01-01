@@ -1,0 +1,133 @@
+========================================================
+ISOLATION TECHNIQUES KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What does isolation mean?
+
+Answer:
+
+Managing line through intended path without unintended catches or crossings.
+
+----
+
+QUESTION 2
+
+Does isolation approve an anchor?
+
+Answer:
+
+No.
+
+----
+
+QUESTION 3
+
+What if resistance increases?
+
+Answer:
+
+Stop and identify the cause; do not pull harder.
+
+----
+
+QUESTION 4
+
+Why make small adjustments?
+
+Answer:
+
+To preserve control and observe line behavior.
+
+----
+
+QUESTION 5
+
+Name two possible damage causes.
+
+Answer:
+
+Abrasion, glazing, sharp edges, contamination, or knots.
+
+----
+
+QUESTION 6
+
+May you use body weight to recover a line?
+
+Answer:
+
+No.
+
+----
+
+QUESTION 7
+
+What if the route cannot be confirmed?
+
+Answer:
+
+Pause, communicate, and choose another route or get qualified assistance.
+
+----
+
+QUESTION 8
+
+Should multiple people pull in different directions?
+
+Answer:
+
+No. Coordinate one operator and clear commands.
+
+----
+
+QUESTION 9
+
+Why keep line away from the body?
+
+Answer:
+
+To prevent entanglement or injury during movement or sudden release.
+
+----
+
+QUESTION 10
+
+What after dragging over an unknown edge?
+
+Answer:
+
+Inspect and follow manufacturer guidance; isolate pending evaluation if needed.
+
+----
+
+========================================================
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+7-8 Correct
+
+Good Understanding
+
+5-6 Correct
+
+Review Recommended
+
+Below 5 Correct
+
+Repeat Chapter Before Continuing
+
+========================================================
+CHAPTER 6 COMPLETION
+========================================================
+
+Review objectives and complete the field exercise before continuing.
+
+========================================================
+END OF QUIZ
+========================================================

@@ -1,0 +1,90 @@
+{
+  "id": "03",
+  "course": "Knots & Hitches Academy",
+  "title": "Running Bowline",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Knots and Rope Systems",
+  "order": 3,
+  "description": "This lesson develops understanding of running bowline, its purpose, construction, limitations, inspection, and application within an approved rope system.",
+  "objectives": [
+    "Explain the purpose and limits of running bowline",
+    "Identify relevant rope parts and components",
+    "Recognize construction and inspection errors",
+    "Complete assigned ground-level practice with unloaded rope",
+    "Explain compatibility and verification requirements",
+    "Describe when to stop and seek guidance"
+  ],
+  "sections": [
+    {
+      "heading": "Lesson Overview",
+      "content": "This lesson develops understanding of running bowline, its purpose, construction, limitations, inspection, and application within an approved rope system."
+    },
+    {
+      "heading": "Purpose and Limitations",
+      "content": "Students learn to recognize running bowline and understand that its name alone does not establish suitability for a task."
+    },
+    {
+      "heading": "When the Knowledge Applies",
+      "content": "Practice only on unloaded rope at ground level. Actual climbing or rigging use requires qualified instructor verification of the full system."
+    },
+    {
+      "heading": "Structure and Components",
+      "content": "Identify the applicable rope parts and trace each strand. Follow the instructor-approved reference; do not guess a wrap count or alter a configuration."
+    },
+    {
+      "heading": "Inspection and Compatibility",
+      "content": "Check dressing, finish, tail, rope condition, connection, contact points, and compatibility. Follow manufacturer and employer procedures."
+    },
+    {
+      "heading": "Common Errors",
+      "content": "Avoid poor dressing, omitted approved finishes, unsuitable materials, guessing, and treating a casual tug as proof of suitability."
+    },
+    {
+      "heading": "Ground-Level Practice",
+      "content": "Students tie the assigned example on clean, unloaded practice rope and have a partner trace and inspect it."
+    },
+    {
+      "heading": "Field Judgment",
+      "content": "Students explain application limits, changed-condition triggers, and when to stop and request qualified guidance."
+    },
+    {
+      "heading": "Instructor Review",
+      "content": "Instructor checks student explanation and exercise against an approved reference, corrects errors, and assigns more practice where needed."
+    }
+  ],
+  "equipment": [
+    "Clean unloaded practice rope",
+    "Instructor-approved knot reference",
+    "Correct and flawed practice examples",
+    "Manufacturer documentation",
+    "Inspection checklist"
+  ],
+  "instructor_demonstration": [
+    "Explain vocabulary and limits",
+    "Demonstrate the approved ground-level example",
+    "Show dressing and inspection",
+    "Compare correct and incorrect practice examples",
+    "Explain compatibility and stop-work requirements"
+  ],
+  "student_activities": [
+    "Identify parts and trace rope path",
+    "Practice assigned configuration on unloaded rope",
+    "Complete partner inspection",
+    "Discuss field scenario and stop-work decision",
+    "Review questions with instructor"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level practical assessment",
+    "passing_requirements": [
+      "Explains lesson purpose and limits",
+      "Identifies assigned knot or rope parts",
+      "Demonstrates practice configuration with unloaded rope where applicable",
+      "Identifies common errors and inspection steps",
+      "Explains need for qualified verification before actual use"
+    ]
+  },
+  "safety_note": "Practice is ground-level with unloaded rope. No knot or hitch may be used for life support or rigging without qualified instructor verification of the complete system and applicable manufacturer guidance.",
+  "previous_lesson": "02-bowline",
+  "next_lesson": "04-blakes-hitch"
+}

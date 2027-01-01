@@ -1,0 +1,38 @@
+========================================================
+RIGGING ACADEMY - LOAD ANALYSIS CHECKLIST
+========================================================
+
+Complete before the supervised exercise or work briefing.
+
+[ ] Describe the piece without relying on appearance alone.
+[ ] Identify uncertainties in size, condition, and balance.
+[ ] Consider swing, rotation, snag, and sudden-stop potential.
+[ ] Trace the actual line path and force directions.
+[ ] Identify geometry and redirect effects.
+[ ] Review tree and anchor condition with qualified personnel.
+[ ] Check manufacturer WLL and instructions for exact configuration.
+[ ] Do not treat breaking strength as working limit.
+[ ] Map workers, targets, drop zone, and recoil exposure.
+[ ] Select a conservative method for uncertainty.
+[ ] Reassess after each removed piece or changed condition.
+[ ] Stop when the actual load differs from the plan.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+Practice the chapter skill at ground level without a suspended load.
+
+Exercise:
+1. Review the checklist with the instructor.
+2. Use a diagram or unloaded mock-up appropriate to this chapter.
+3. Explain the load path, hazards, and communication plan.
+4. Identify at least one stop-work condition.
+5. Correct any issue before the instructor closes the exercise.
+
+Instructor note: Do not create a loaded or elevated practice setup unless it is specifically approved, equipped, and directly supervised by a qualified instructor.
+
+========================================================
+END OF CHECKLIST
+========================================================

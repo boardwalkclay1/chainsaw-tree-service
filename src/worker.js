@@ -16,8 +16,20 @@ import * as equipment from "./modules/equipment.js";
 import * as forms from "./modules/forms-worker.js";
 
 import {
-  handleStaffApi
+  handleStaffApi,
+  authenticate
 } from "./modules/staff-worker.js";
+
+import { handleAcademyApi, isAdmin } from "./modules/academy.js";
+import { ensureSchema } from "./modules/academy-db.js";
+
+/* Business data that must never be readable without signing in. */
+const PRIVATE_ROUTES = new Set([
+  "/api/estimates", "/api/academy", "/api/commissions", "/api/events",
+  "/api/notifications", "/api/jobs", "/api/clock-in", "/api/clock-out",
+  "/api/leads", "/api/payroll", "/api/progress", "/api/certificates",
+  "/api/equipment", "/api/dashboard"
+]);
 
 export default {
 
@@ -40,6 +52,15 @@ export default {
     );
 
     try {
+
+      const academy = await handleAcademyApi(request, env);
+      if (academy) return academy;
+
+      if (PRIVATE_ROUTES.has(url.pathname)) {
+        if (!(await isAdmin(request, env)) && !(await authenticate(request, env))) {
+          return json({ success: false, error: "Sign in required" }, 401);
+        }
+      }
 
       /*
       =========================================
@@ -70,6 +91,8 @@ export default {
 
         const payload =
           await request.json();
+
+        await ensureSchema(env.DB_chainsaw);
 
         return json(
           await forms.processForm(
@@ -364,10 +387,12 @@ export default {
         request.method === "GET"
       ) {
 
+        await ensureSchema(env.DB_chainsaw);
+
         const { results } =
           await env.DB_chainsaw
             .prepare(`
-              SELECT *
+              SELECT id, name, stars, text
               FROM reviews
               ORDER BY id DESC
             `)
@@ -404,6 +429,8 @@ export default {
 
         const text =
           form.get("text");
+
+        await ensureSchema(env.DB_chainsaw);
 
         await env.DB_chainsaw
           .prepare(`

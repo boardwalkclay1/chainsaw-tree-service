@@ -1,0 +1,90 @@
+========================================================
+CHAPTER 2
+EQUIPMENT
+========================================================
+
+OVERVIEW
+
+This chapter introduces practical rigging concepts for arboricultural work. Rigging depends on tree condition, compatible equipment, planned movement, and clear crew communication. Learn under qualified supervision and follow the manufacturer instructions for the exact system.
+
+========================================================
+
+EQUIPMENT HAS SPECIFIC ROLES
+========================================================
+
+Rigging equipment is selected as a system, not as a collection of familiar-looking parts. A rope, sling, connector, block, and lowering device each have a particular purpose and limitations. A component marked or marketed for climbing is not automatically suitable for rigging, and one rigging component cannot be assumed compatible with another.
+
+========================================================
+
+RIGGING LINES
+========================================================
+
+Rigging lines are selected for the intended operation, handling needs, environment, and compatibility with other components. Inspect the entire accessible length for cuts, abrasion, glazing, flattening, contamination, damaged terminations, and other changes. Knots and terminations alter how a rope behaves and may affect its strength.
+
+========================================================
+
+SLINGS AND CONNECTORS
+========================================================
+
+Slings, shackles, and connectors must be suitable for the application, correctly attached, and loaded in an approved orientation. Check for wear, deformation, cracks, corrosion, damaged stitching, and incomplete closure. Avoid side loading or cross loading connectors unless the manufacturer explicitly allows the configuration.
+
+========================================================
+
+BLOCKS AND REDIRECTS
+========================================================
+
+A block or redirect changes the line’s direction and can concentrate force at the attachment. Inspect the body, side plates, sheave, axle, attachment point, and any locking feature according to manufacturer guidance. Check that the rope fits the device and runs freely without pinching or contacting an edge.
+
+========================================================
+
+LOWERING DEVICES
+========================================================
+
+Lowering devices help manage rope friction and movement. Select a device designed for the rope and operation, mount it as instructed, and protect the supporting surface from damage where required. Friction, wraps, rope diameter, line condition, and operator technique all influence control and heat.
+
+========================================================
+
+MARKINGS AND WORKING LOAD LIMIT
+========================================================
+
+Use the working load limit (WLL) and application information supplied by the manufacturer for the exact item and configuration. Do not treat breaking strength as an allowable working load, combine labels from different components into a guessed system rating, or assume a rating remains valid after alteration or damage. If markings are unreadable or the instructions are unavailable, remove the item from the proposed system until its identity and suitability are established.
+
+========================================================
+
+INSPECTION AND RETIREMENT
+========================================================
+
+Inspect before use, during work when conditions warrant, and after an event that could have damaged equipment. Look and feel for defects without dismantling equipment beyond allowed inspection. Quarantine suspect items so they cannot return to service by mistake.
+
+========================================================
+
+STORAGE AND COMPATIBILITY
+========================================================
+
+Store gear in a clean, dry, protected location and separate it from chemicals, heat, sharp tools, and damaging sunlight as directed. Label and manage equipment so its history is known. Check that rope diameter and construction are approved for the device, attachment methods fit, and components do not create sharp bends or abrasion points.
+
+========================================================
+
+FIELD APPLICATION
+========================================================
+
+Lay out a representative system on the ground, identify each component’s role and manufacturer guidance, then reject any piece whose identity, condition, or compatibility is uncertain.
+
+FIELD SAFETY REMINDER
+========================================================
+
+No lesson text establishes an equipment rating, tree-anchor capacity, or universal rigging method. Follow the exact manufacturer WLL and instructions for the equipment and configuration. A qualified person must assess the work site and tree. Students do not conduct loaded, elevated, or unsupervised exercises based only on this guide. Maintain an independent appropriate climbing life-support system, keep people clear of suspended loads and loaded-line hazards, and use the site-specific emergency plan.
+
+KEY TAKEAWAYS
+========================================================
+
+Rigging is a system, not a single device.
+Static weight does not predict every dynamic force.
+Angles, redirects, rope path, and tree condition matter.
+Equipment must be inspected, compatible, and used within manufacturer guidance.
+Communication and exclusion zones are essential.
+Stop and reassess when conditions change or remain uncertain.
+
+========================================================
+END OF CHAPTER 2
+========================================================

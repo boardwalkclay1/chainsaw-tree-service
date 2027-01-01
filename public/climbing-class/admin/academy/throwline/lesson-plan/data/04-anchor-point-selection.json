@@ -1,0 +1,80 @@
+{
+  "id": "04",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Anchor Point Selection",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Canopy Assessment",
+  "order": 4,
+  "description": "A candidate route is not an approved anchor; the qualified climber must independently assess the tree and complete system.",
+  "objectives": [
+    "Explain the purpose and limits of anchor point selection",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "Throwline helps explore a route, but cannot verify wood strength, attachment integrity, decay, or suitability for a climber. A visible branch is only a candidate for further qualified assessment. This lesson covers ground-level route planning and communication; it does not teach students to certify anchors from a distance.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "A route review can identify visible hazards, line contact, and possible access options before a climbing system is considered. Clear distinctions between observations and conclusions prevent an unverified target from being represented as safe. The qualified climber must assess the tree and complete system.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Look at the full visible path, possible target, unions, dead material, neighboring lines, structures, utilities, and work position. Do not choose by height, thickness, or appearance alone. If the route is hidden or the tree condition cannot be understood, pause, choose another option, or seek qualified assessment.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Describe a candidate by location and route, report what is visible, and identify what remains unknown. After placement, inspect the path for snags and contact hazards. Do not load the branch to test it or claim it is sound. The qualified climber independently evaluates the tree, anchor, rope arrangement, and system under training, manufacturer guidance, and site procedures. Accept a rejection without argument or schedule pressure.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "Ground observation is not a structural inspection. Note visible cracks, cavities, dead or broken limbs, hanging material, unusual movement, or signs of decay, while recognizing that absence of visible defects proves nothing. The climber must inspect the actual route and system before any loading.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "The critical error is treating a clean placement or throwline tension as proof of capacity. Other mistakes include judging by size alone, ignoring unions or utility exposure, failing to mention uncertainty, and silently changing a route after assessment. Never use a person or equipment load to test a candidate anchor.\n\nNever let speed, confidence, a customer request, or pressure to finish override a stop-work concern. Report mistakes and near misses honestly so the crew can restore control and prevent recurrence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Use photographs or an instructor-selected tree to compare possible routes. Students report visible facts and unknowns to the instructor, who acts as the climber. In a real operation, the ground operator provides route information only; the qualified climber makes the independent decision and may reject it.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "A candidate is not an approved anchor. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nAssess the full route and hazards.\nAppearance and line tension prove no strength.\nThe qualified climber verifies the system.\nCommunicate uncertainty and accept rejection."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: A candidate route is not an approved anchor; the qualified climber must independently assess the tree and complete system.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "03-throwball-selection",
+  "next_lesson": "05-throwing-techniques"
+}

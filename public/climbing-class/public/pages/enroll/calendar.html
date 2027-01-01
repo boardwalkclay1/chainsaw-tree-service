@@ -28,7 +28,7 @@ content="https://chainsawclay.com/img/climb-logo.jpg">
 content="website">
 
 <meta property="og:url"
-content="https://chainsawclay.com/climbing-class/public/pages/calendar.html">
+content="https://chainsawclay.com/climbing-class/public/pages/enroll/calendar.html">
 
 <meta name="twitter:card"
 content="summary_large_image">
@@ -197,29 +197,10 @@ margin-top:20px;
 let currentDate =
 new Date();
 
-const classes = [
+let classes = [];
 
-{
-title:"Gear Fundamentals",
-date:"2027-01-09"
-},
-
-{
-title:"Throwline Mastery",
-date:"2027-01-16"
-},
-
-{
-title:"Knots & Hitches",
-date:"2027-01-23"
-},
-
-{
-title:"Rigging Academy",
-date:"2027-01-30"
-}
-
-];
+const escapeHtml = value =>
+String(value).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 
 function renderCalendar(){
 
@@ -322,7 +303,7 @@ event.onclick = () => {
 
 window.location.href =
 
-`/climbing-class/public/pages/enrollment.html?course=${encodeURIComponent(cls.title)}&date=${cls.date}`;
+`/climbing-class/public/pages/enroll/enrollment.html?course=${encodeURIComponent(cls.course)}&date=${cls.date}`;
 
 };
 
@@ -371,28 +352,31 @@ renderCalendar();
 
 };
 
+async function loadClasses(){
+
+try{
+const response = await fetch("/api/classes");
+if(response.ok) classes = await response.json();
+}catch(error){
+console.error(error);
+}
+
 renderCalendar();
 
-const classList =
-document.getElementById(
-"classList"
-);
-
-classList.innerHTML =
+document.getElementById("classList").innerHTML =
 
 classes.map(
-
 c =>
 
 `
 <div class="category-card">
 
-<h3>${c.title}</h3>
+<h3>${escapeHtml(c.title)}</h3>
 
-<p>${c.date}</p>
+<p>${escapeHtml(c.date)} ${escapeHtml(c.time || "")} ${escapeHtml(c.location || "")}</p>
 
 <a
-href="/climbing-class/public/pages/enrollment.html?course=${encodeURIComponent(c.title)}&date=${c.date}"
+href="/climbing-class/public/pages/enroll/enrollment.html?course=${encodeURIComponent(c.course)}&date=${encodeURIComponent(c.date)}"
 class="btn primary">
 
 Enroll Now
@@ -402,7 +386,11 @@ Enroll Now
 </div>
 `
 
-).join("");
+).join("") || "<p>No classes are scheduled yet.</p>";
+
+}
+
+loadClasses();
 
 </script>
 

@@ -1,0 +1,135 @@
+========================================================
+ADVANCED TECHNIQUES KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What does a more complex technique add?
+A. More interactions and possible failure modes
+B. Automatic safety
+C. A guaranteed capacity
+D. Less need for a briefing
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+True or False: Multiple lines should be assumed to share load equally.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+What should a system sketch include?
+Short answer.
+
+Answer:
+
+Every piece, line, attachment, redirect, device, anchor, movement direction, and likely contact/pinch/recoil point.
+
+----
+
+QUESTION 4
+
+What is a safe first practice method for an unfamiliar technique?
+A. Loaded tree trial
+B. Diagram, tabletop model, or unloaded ground-level setup
+C. Fast field execution
+D. Ask an untrained worker
+
+Answer:
+
+B
+
+----
+
+QUESTION 5
+
+True or False: A line that guides lateral motion necessarily arrests the load.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 6
+
+What should be done if the crew cannot explain the full load path?
+A. Proceed carefully
+B. Stop and simplify or obtain qualified review
+C. Add a random connector
+D. Increase tension
+
+Answer:
+
+B
+
+----
+
+QUESTION 7
+
+Name two equipment compatibility details to verify.
+Short answer.
+
+Answer:
+
+Rope size/construction, attachment method, loading direction, manufacturer WLL, or approved configuration.
+
+----
+
+QUESTION 8
+
+Why are multiple lines not automatically backups for each other?
+Short answer.
+
+Answer:
+
+They may load at different times, transfer forces unexpectedly, conflict, or entangle; the configuration needs verification.
+
+----
+
+QUESTION 9
+
+True or False: The safest choice may be to simplify or stop work.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 10
+
+Who must supervise any operational use of a new advanced method by a student?
+Short answer.
+
+Answer:
+
+A qualified instructor/person under an approved plan, with suitable equipment and safeguards.
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

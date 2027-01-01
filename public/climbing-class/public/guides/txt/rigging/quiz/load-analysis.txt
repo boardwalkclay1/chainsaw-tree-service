@@ -1,0 +1,138 @@
+========================================================
+LOAD ANALYSIS KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+Load analysis includes more than what?
+A. Static weight estimate
+B. Equipment color
+C. Crew names
+D. Rope storage
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+True or False: Static piece weight alone predicts peak force in a dynamic catch.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Name two conditions that can create dynamic force.
+Short answer.
+
+Answer:
+
+Slack followed by a catch, a drop, swing, snag/release, abrupt stop, or branch movement.
+
+----
+
+QUESTION 4
+
+What can a redirect do?
+A. Change rope direction and increase demand at its attachment
+B. Eliminate anchor force
+C. Guarantee equal load sharing
+D. Make damaged equipment safe
+
+Answer:
+
+A
+
+----
+
+QUESTION 5
+
+True or False: Branch diameter alone establishes anchor capacity.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 6
+
+What should be done if piece size or condition is uncertain?
+Short answer.
+
+Answer:
+
+Reduce the piece, change the method, or obtain qualified assistance rather than relying on a guess.
+
+----
+
+QUESTION 7
+
+What equipment information is relevant to limits?
+A. Manufacturer WLL and instructions for exact item and use
+B. An online anecdote
+C. Breaking strength only
+D. A label from a different component
+
+Answer:
+
+A
+
+----
+
+QUESTION 8
+
+Name two exposure zones to consider.
+Short answer.
+
+Answer:
+
+Landing/drop zone, travel path, recoil path, pinch point, or line-of-fire zone.
+
+----
+
+QUESTION 9
+
+True or False: Conditions should be reassessed after material is removed.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 10
+
+What is the safe response to an unknown anchor condition?
+A. Use it for a smaller load without checking
+B. Stop and obtain qualified evaluation or choose another plan
+C. Ignore it if the rope is new
+D. Ask the client to approve
+
+Answer:
+
+B
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

@@ -1,0 +1,138 @@
+========================================================
+MECHANICAL ADVANTAGE KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What does mechanical advantage describe?
+A. A relationship between input effort and output force or movement
+B. Guaranteed system capacity
+C. Rope color
+D. Tree species
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+True or False: An ideal theoretical ratio accounts for all real-world friction and losses.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Does a redirect necessarily provide mechanical advantage?
+A. Yes, always
+B. No; it may only change direction
+C. Only when painted
+D. Only in a tree
+
+Answer:
+
+B
+
+----
+
+QUESTION 4
+
+Why trace each rope part?
+Short answer.
+
+Answer:
+
+To identify moving and fixed parts, actual load paths, direction changes, and possible friction or pinching.
+
+----
+
+QUESTION 5
+
+True or False: A modest hand effort proves that anchor forces are modest.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 6
+
+Name two factors that affect real system behavior.
+Short answer.
+
+Answer:
+
+Friction, rope bending, deflection, stretch, configuration, or equipment condition.
+
+----
+
+QUESTION 7
+
+How should equipment capacity be determined?
+A. Add all labels together
+B. Divide a component label by a theoretical ratio
+C. Use competent analysis and manufacturer information for the exact configuration
+D. Ask how hard the pull feels
+
+Answer:
+
+C
+
+----
+
+QUESTION 8
+
+What is a common error when reading a pulley arrangement?
+A. Tracing the line
+B. Confusing a fixed redirect with a moving pulley
+C. Checking attachments
+D. Marking force directions
+
+Answer:
+
+B
+
+----
+
+QUESTION 9
+
+True or False: A ground-level unloaded setup can help students learn to map a system.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 10
+
+What should happen if the system binds or a component shifts?
+Short answer.
+
+Answer:
+
+Stop movement, keep clear, and have a qualified person reassess before continuing.
+
+----
+
+SCORING
+========================================================
+
+9-10 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

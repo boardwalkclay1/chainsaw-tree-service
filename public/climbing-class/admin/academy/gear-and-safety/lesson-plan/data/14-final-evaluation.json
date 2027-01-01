@@ -224,28 +224,3 @@
   "previous_lesson": "13-jobsite-distractions",
   "next_lesson": "15-safety-review"
 }
-15. 15-safety-review.json
-
-
-{
-  "id": "15",
-  "course": "Tree Work Safety & Equipment",
-  "title": "Safety Review and Continuing Education",
-  "instructor": "Clayvonte Broach",
-  "academy": "Chainsaw Clay Climbing Academy",
-  "category": "Continuing Education",
-  "order": 15,
-  "description": "Reviewing essential safety practices, reinforcing hazard awareness, and encouraging continued learning after completion of the Tree Work Safety and Equipment course.",
-  "objectives": [
-    "Review essential safety principles",
-    "Reinforce fall prevention awareness",
-    "Review chainsaw safety",
-    "Reinforce equipment inspection habits",
-    "Review protective equipment requirements",
-    "Understand the importance of communication",
-    "Recognize changing workplace hazards",
-    "Understand continuing education",
-    "Develop a personal safety improvement plan"
-  ],
-  "sections": [
-    {

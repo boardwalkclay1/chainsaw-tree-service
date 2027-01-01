@@ -1,0 +1,123 @@
+========================================================
+OPERATIONS KNOWLEDGE CHECK
+========================================================
+
+Question 1
+
+What belongs in the sales-to-crew handoff?
+
+Answer:
+
+Authorized scope, tree locations, access,
+customer requirements, and known hazards.
+
+--------------------------------------------------------
+
+Question 2
+
+When should a site hazard assessment be
+revisited?
+
+Answer:
+
+When conditions or the scope change.
+
+--------------------------------------------------------
+
+Question 3
+
+Who should be able to stop unsafe work?
+
+Answer:
+
+Anyone on the crew.
+
+--------------------------------------------------------
+
+Question 4
+
+What emergency planning is needed?
+
+Answer:
+
+A site-specific response and aerial rescue plan
+appropriate to the work.
+
+--------------------------------------------------------
+
+Question 5
+
+What should happen to damaged equipment?
+
+Answer:
+
+Remove it from service until properly evaluated
+and addressed.
+
+--------------------------------------------------------
+
+Question 6
+
+How are electrical hazards handled?
+
+Answer:
+
+Follow applicable clearance rules and involve
+qualified workers and the utility as required.
+
+--------------------------------------------------------
+
+Question 7
+
+What happens when the requested scope changes?
+
+Answer:
+
+Stop affected work, escalate, and obtain
+documented approval.
+
+--------------------------------------------------------
+
+Question 8
+
+Name two closeout checks.
+
+Answer:
+
+Account for tools and verify agreed cleanup.
+
+--------------------------------------------------------
+
+Question 9
+
+Why record actual job hours?
+
+Answer:
+
+To compare performance with estimates and
+improve future planning.
+
+--------------------------------------------------------
+
+Question 10
+
+Can a production target override a safety
+procedure?
+
+Answer:
+
+No.
+
+--------------------------------------------------------
+
+========================================================
+SCORING
+========================================================
+
+9-10 correct: Excellent understanding. 7-8
+correct: Good understanding. Below 7 correct:
+Review the chapter and retake the quiz.
+
+========================================================
+END OF QUIZ
+========================================================

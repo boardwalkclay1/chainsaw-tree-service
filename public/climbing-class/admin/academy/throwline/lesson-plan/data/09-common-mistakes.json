@@ -1,0 +1,80 @@
+{
+  "id": "09",
+  "course": "Throwline & Throwball Mastery",
+  "title": "Common Mistakes",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Troubleshooting and Safety",
+  "order": 9,
+  "description": "Recognize and interrupt unsafe habits: rushed setup, crowded zones, forceful recovery, and treating placement as proof of anchor strength.",
+  "objectives": [
+    "Explain the purpose and limits of common mistakes",
+    "Identify relevant equipment, hazards, and inspection concerns",
+    "Demonstrate or describe a controlled ground-level process",
+    "Communicate uncertainty and follow stop-work direction",
+    "Understand that throwline placement does not verify anchor suitability"
+  ],
+  "sections": [
+    {
+      "heading": "Course Focus",
+      "content": "Many throwline failures begin before release: an unclear target, tangled line, crowded landing zone, poor communication, or uninspected equipment. Others develop during recovery when resistance is met with force. Students should learn to interrupt these patterns early rather than conceal or compound errors.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Why It Matters",
+      "content": "Recognizing mistakes protects people, property, trees, and equipment. A snag may release suddenly; loops may catch feet or hands; a missed ball may leave the zone. Honest reporting and calm correction are better than speed or a perfect-looking result.\n\nA deliberate pause before each attempt is a control, not a delay. Confirm who is operating, who is watching the zone, how to stop, and what information will be handed off after the ball settles."
+    },
+    {
+      "heading": "When to Apply the Skill",
+      "content": "Stop whenever line feed is irregular, the ball disappears, a snag develops, someone enters the zone, equipment damage is suspected, communication fails, or conditions change. Do not troubleshoot by pulling harder, climbing the line, or standing beneath suspended gear. Seek qualified help if ground recovery cannot be controlled.\n\nNo attempt should proceed merely because a route was successful earlier. Reassess whenever weather, crew position, public access, line behavior, or the work objective changes. A stop is appropriate when a hazard cannot be controlled."
+    },
+    {
+      "heading": "Equipment and Technique",
+      "content": "Use a simple sequence: stop movement, warn the crew, control the zone, locate the ball and line, inspect the setup and route, then choose a recovery or reset. A tangled line is untangled on the ground. A suspected defect is removed from service. An unsuitable or unclear route is abandoned. One coordinated operator and clear commands reduce confusion.\n\nKeep line payout controlled without wrapping it around hands, arms, waist, or legs. Never run beneath a moving ball, stand under a suspended ball, use body weight to pull a line free, or climb the throwline. Use only the process taught for the equipment at hand."
+    },
+    {
+      "heading": "Inspection and Judgment",
+      "content": "After an incident or near miss, inspect line, ball, connection, and contact areas; note contamination and unusual force. Follow manufacturer and employer procedures for evaluation, reporting, and retirement. Resume only after the hazard is resolved and controls restored.\n\nVisual checks do not replace manufacturer criteria or qualified evaluation. If a component has been damaged, contaminated, altered, or exposed to an unusual event, isolate it from use and follow the applicable product and employer procedure."
+    },
+    {
+      "heading": "Common Errors and Corrections",
+      "content": "========================================================\n\nOVERVIEW\n\nMany throwline failures begin before release: an unclear target, tangled line, crowded landing zone, poor communication, or uninspected equipment. Others develop during recovery when resistance is met with force. Students should learn to interrupt these patterns early rather than conceal or compound errors.\n\nStudents should keep the purpose narrow and clear: placement and route information only. Any eventual climbing operation has additional hazards, equipment checks, qualifications, and rescue considerations that are outside what a throw itself can establish."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Scenario cards can cover tangles, a snagged ball, rising wind, a person entering the zone, or suspected damage. Students state stop action, communication, equipment disposition, and safe next step. In real work, report near misses and improve controls rather than repeating the same hazard.\n\nThe qualified climber independently determines whether the tree, proposed anchor, rope path, and complete system are appropriate. The ground operator reports observations, not conclusions, and accepts a rejected route without pressure."
+    },
+    {
+      "heading": "Key Safety Principles",
+      "content": "Stop before troubleshooting a moving or snagged line. Throwline is not life-support equipment. Do not use it to test, load, or certify a tree part. Follow manufacturer instructions and qualified supervision. Keep people outside the ball path and landing area; stop if the route, zone, or equipment is uncertain.\nNever use force, body weight, or climbing for recovery.\nPlacement is not anchor proof.\nRemove questionable gear from use.\nRestore controls before resuming."
+    }
+  ],
+  "equipment": [
+    "Throwline and compatible throwball",
+    "Line storage or flaking container",
+    "Manufacturer instructions",
+    "Marked controlled practice area",
+    "Communication device"
+  ],
+  "instructor_demonstration": [
+    "Review lesson purpose, conditions, and stop-work expectations",
+    "Identify equipment and explain manufacturer-guided inspection",
+    "Demonstrate the approved ground-level process",
+    "Model clear communication and response to an unexpected result"
+  ],
+  "student_activities": [
+    "Complete the chapter field exercise: Recognize and interrupt unsafe habits: rushed setup, crowded zones, forceful recovery, and treating placement as proof of anchor strength.",
+    "Complete the knowledge check and discuss uncertain responses."
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains lesson objectives and equipment limits",
+      "Identifies relevant hazards and inspection concerns",
+      "Completes the assigned ground-level exercise under instructor direction",
+      "Communicates uncertainty and follows stop-work instructions"
+    ]
+  },
+  "safety_note": "Throwline and throwballs are placement tools, not life-support equipment, and cannot establish anchor strength. All practical activity is ground-level under qualified supervision. Follow manufacturer guidance, site procedures, utility controls, and the emergency plan; stop when conditions are not controlled.",
+  "previous_lesson": "08-field-applications",
+  "next_lesson": "10-review-questions"
+}

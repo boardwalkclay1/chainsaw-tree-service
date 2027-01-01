@@ -1,0 +1,85 @@
+{
+  "id": "05",
+  "course": "Rigging Academy",
+  "title": "Speedlines",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Specialized Rigging",
+  "order": 5,
+  "description": "Instruction in speedlines, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain speedlines in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "What A Speedline Does",
+      "content": "A speedline is a tensioned line used to guide or move material along a planned path, often away from an obstacle or toward a landing area. A speedline is not simply a slack rope between two points. The line and its anchors can experience significant forces as a load moves, especially when the line is highly tensioned or the load stops abruptly. This work requires careful site assessment and experienced supervision."
+    },
+    {
+      "heading": "Choose The Path",
+      "content": "Plan the route from attachment to landing, including clearance from people, structures, utilities, and other tree parts. Check for branch stubs, bark, edges, and obstacles that could snag or damage the line. Consider whether the piece can swing, roll, rotate, or hit the line at an angle. A path that appears open from one viewpoint may have hidden contact points. Revise the plan if the complete travel route cannot be controlled."
+    },
+    {
+      "heading": "Anchor And Line Geometry",
+      "content": "The anchors must be assessed for the actual line direction and load. Tension in a line and force at its supports are influenced by geometry; for a two-support line, a wider included angle between supporting legs raises tension in each leg for a given supported load. Tighter geometry can increase force at anchors. Do not select anchors using only the load’s weight or a rough visual guess. Use a qualified analysis and manufacturer WLL for the exact configuration."
+    },
+    {
+      "heading": "Attaching The Piece",
+      "content": "A piece should be attached in a way that suits its shape, balance, and intended movement. The attachment must prevent unintended release and avoid creating a cut or pinch hazard. Uneven pieces may rotate or shift as they begin moving. Never rely on an unverified knot, improvised sling, or friction against bark. Follow the approved method for the equipment and ensure the climber remains on a separate suitable life-support system."
+    },
+    {
+      "heading": "Tensioning And Movement",
+      "content": "Tensioning a line changes the loads on both anchors and the line. Do not over-tension to make the setup look rigid. A moving piece can add dynamic force, and an abrupt stop can transmit a severe shock through the system. Use a planned, controlled method and avoid uncontrolled acceleration. The people operating the line and receiving material must remain outside the projected travel and recoil zones."
+    },
+    {
+      "heading": "Lowering Or Guiding",
+      "content": "Some speedline arrangements guide a piece while a separate system controls lowering; others use different approved methods. Identify exactly what controls vertical movement, lateral movement, and stopping. Do not assume a speedline alone will arrest or lower a piece. Keep the route clear and maintain a safe position for each worker. The system must be explained in a briefing so nobody mistakes a guide line for a load-control or life-support line."
+    },
+    {
+      "heading": "Inspection And Stop Conditions",
+      "content": "Inspect the line, attachments, anchors, and contact surfaces before tensioning and after each movement. Watch for abrasion, unexpected sag, anchor movement, line damage, snagging, or changes in tree condition. Stop if the load begins to rotate unpredictably, the route becomes obstructed, or tension changes unexpectedly. Do not attempt to correct a loaded setup from an unsafe position. De-tension only through a planned safe method under competent direction."
+    },
+    {
+      "heading": "Training Boundary",
+      "content": "Students should first use diagrams, mock anchors, and unloaded ground-level lines to understand path and force direction. Tensioned overhead systems and moving loads are not beginner exercises. Any practical operation requires qualified direct supervision, suitable equipment, an established exclusion zone, and an emergency plan. If the crew cannot verify the anchors and line configuration, choose a simpler method or stop work."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "04-mechanical-advantage",
+  "next_lesson": "06-communication"
+}

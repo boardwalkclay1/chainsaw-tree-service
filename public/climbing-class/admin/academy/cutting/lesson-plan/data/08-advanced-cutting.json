@@ -1,0 +1,79 @@
+{
+  "id": "08",
+  "course": "Cutting & Saw Operations",
+  "title": "Advanced Cutting",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 8,
+  "description": "Conservative instruction in complex or restricted work, competence, supervision, method planning, system interactions, and stop-work triggers, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to complex or restricted work, competence, supervision, method planning, system interactions, and stop-work triggers",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Recognize Advanced Work",
+      "content": "Large or suspended material, severe lean, damaged or decayed structure, overhead work, tight targets, utilities, difficult access, multiple loads, and potential equipment trapping indicate complexity. Any such condition calls for higher-level assessment."
+    },
+    {
+      "heading": "Competence and Supervision",
+      "content": "Only trained, qualified, authorized personnel should conduct complex cutting. The lead verifies worker competence and assigns a suitable level of direct supervision. Observation, a quiz, or experience on a different task is not proof of competence."
+    },
+    {
+      "heading": "Method and Contingencies",
+      "content": "A qualified lead develops the method, decision points, and realistic contingencies. Plans must be communicated and supported by suitable equipment and people. If actual conditions differ from the plan, stop; do not invent a new method while exposed."
+    },
+    {
+      "heading": "Systems Interact",
+      "content": "Cutting can interact with climbing, rigging, lifting, and traffic control. Load changes can affect ropes, anchors, workers, and nearby structures. Competent personnel check compatibility and keep workers outside one another’s hazard paths."
+    },
+    {
+      "heading": "Stop-Work Triggers",
+      "content": "Stop for unplanned movement, binding, cracking, unexpected decay, equipment concerns, lost communication, an intruding person, worsening weather, or uncertainty about the load. Secure the area without approaching unstable material. Resume only after qualified reassessment."
+    },
+    {
+      "heading": "After Complex Work",
+      "content": "Review changed conditions, controls, equipment concerns, and near misses under site procedures. Document and report appropriately. Learning from work does not replace formal training or authorization."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Review a complex-work scenario. Identify reasons to decline or pause, information needed by the lead, and limits of your role. Practice communicating a stop. No powered cutting, climbing, or load handling occurs."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "07-hazard-recognition",
+  "next_lesson": "09-common-mistakes"
+}

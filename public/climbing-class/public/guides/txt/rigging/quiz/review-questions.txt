@@ -1,0 +1,260 @@
+========================================================
+REVIEW QUESTIONS KNOWLEDGE CHECK
+========================================================
+
+QUESTION 1
+
+What is rigging best understood as?
+A. A system for planned movement and load control
+B. A rope alone
+C. A substitute for training
+D. A way to ignore tree condition
+
+Answer:
+
+A
+
+----
+
+QUESTION 2
+
+True or False: Estimated static weight always equals peak force.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 3
+
+Name three components or points in a load path.
+Short answer.
+
+Answer:
+
+Piece attachment, line, redirect, device, anchor, supporting structure, or landing zone.
+
+----
+
+QUESTION 4
+
+What effect can slack followed by an abrupt catch have?
+A. Dynamic force and shock loading
+B. Lower anchor demand always
+C. Better rope condition
+D. No effect
+
+Answer:
+
+A
+
+----
+
+QUESTION 5
+
+For a two-leg support, what happens to leg tension as the included angle widens for the same supported load?
+A. It can increase
+B. It always disappears
+C. It remains zero
+D. It is unrelated to geometry
+
+Answer:
+
+A
+
+----
+
+QUESTION 6
+
+True or False: A redirect can increase load demand at its attachment.
+Answer in one word.
+
+Answer:
+
+TRUE
+
+----
+
+QUESTION 7
+
+What should a worker do if a component’s identity or suitability is unknown?
+Short answer.
+
+Answer:
+
+Keep it out of the proposed system until verified; use known compatible equipment or obtain qualified evaluation.
+
+----
+
+QUESTION 8
+
+What does manufacturer WLL refer to in this course?
+A. The applicable manufacturer working-load information for the exact item/configuration
+B. Breaking strength
+C. A number guessed from appearance
+D. A universal system rating
+
+Answer:
+
+A
+
+----
+
+QUESTION 9
+
+True or False: The crew should assume silence means a command was understood.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 10
+
+Who may call stop?
+A. Any crew member
+B. Only the operator
+C. Only the climber
+D. Only the client
+
+Answer:
+
+A
+
+----
+
+QUESTION 11
+
+Name two zones from which workers should be excluded.
+Short answer.
+
+Answer:
+
+Drop/landing area, travel path, recoil path, pinch point, or line-of-fire zone.
+
+----
+
+QUESTION 12
+
+True or False: A speedline always provides vertical lowering control.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 13
+
+Why must a tree anchor be evaluated for the actual configuration?
+Short answer.
+
+Answer:
+
+Tree condition and force direction/geometry affect anchor demand; appearance alone cannot establish suitability.
+
+----
+
+QUESTION 14
+
+What is a common mechanical-advantage misunderstanding?
+A. A redirect always provides the expected advantage
+B. Friction matters
+C. Moving parts should be traced
+D. Anchors need review
+
+Answer:
+
+A
+
+----
+
+QUESTION 15
+
+True or False: Multiple rigging lines can be assumed to share loads equally.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 16
+
+What should happen when the load behaves unexpectedly?
+A. Stop and reassess from safe positions
+B. Move into the drop zone
+C. Pull harder
+D. Ignore it
+
+Answer:
+
+A
+
+----
+
+QUESTION 17
+
+Name two items to inspect on a rigging device or connector.
+Short answer.
+
+Answer:
+
+Cracks, deformation, corrosion, closure/locking function, wear, sheave/body condition, or manufacturer-required items.
+
+----
+
+QUESTION 18
+
+True or False: Rigging equipment automatically substitutes for climbing life support.
+Answer in one word.
+
+Answer:
+
+FALSE
+
+----
+
+QUESTION 19
+
+What must be confirmed before resuming after communication is lost?
+Short answer.
+
+Answer:
+
+Communication is restored, the hazard and status are understood, and the crew reconfirms the revised plan and readiness.
+
+----
+
+QUESTION 20
+
+What is an appropriate choice when a method exceeds crew competence or site controls?
+A. Continue more slowly
+B. Simplify, seek qualified assistance, or stop work
+C. Add unverified gear
+D. Rely on habit
+
+Answer:
+
+B
+
+----
+
+SCORING
+========================================================
+
+18-20 Correct
+
+Excellent Understanding
+
+Review any missed topics with the instructor before proceeding.
+
+========================================================
+END OF QUIZ
+========================================================

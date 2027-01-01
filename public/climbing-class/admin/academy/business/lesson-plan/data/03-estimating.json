@@ -1,0 +1,78 @@
+{
+  "id": "03",
+  "course": "Arborist Business Academy",
+  "title": "Estimating",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Business Fundamentals",
+  "order": 3,
+  "description": "Practical instruction in estimating for an arborist business, including planning, communication, and responsible decision-making.",
+  "objectives": [
+    "Explain estimates are decisions",
+    "Explain assess the site",
+    "Explain build the cost",
+    "Explain price for the business",
+    "Explain document assumptions",
+    "Explain compare estimate to actual"
+  ],
+  "sections": [
+    {
+      "heading": "Estimates Are Decisions",
+      "content": "An estimate translates an understood scope into resources, risk, and price. Identify each tree, work specification, site constraints, and disposal method before calculating. An estimate is not a guess based on trunk diameter alone; two similar trees may require very different resources."
+    },
+    {
+      "heading": "Assess The Site",
+      "content": "Observe tree condition, drop zones, structures, traffic, ground conditions, access, and nearby conductors from a safe location. Do not assume a wire is harmless or approach it to inspect. Work near electrical hazards requires applicable clearance rules and qualified personnel; contact the utility when necessary."
+    },
+    {
+      "heading": "Build The Cost",
+      "content": "Estimate crew hours by role and multiply by the fully burdened labor rate, including applicable payroll costs. Add equipment time, transport, fuel, disposal, permits, subcontractors, and overhead allocation. Use realistic productive hours rather than assuming every paid hour can be billed."
+    },
+    {
+      "heading": "Price For The Business",
+      "content": "Add a planned profit to complete cost while considering market conditions and business goals. Markup and margin are different: on $1,000 cost, a 25 percent markup produces a $1,250 price and a 20 percent gross margin on that cost basis. Define which costs your margin calculation includes."
+    },
+    {
+      "heading": "Document Assumptions",
+      "content": "Write the scope, exclusions, access conditions, debris handling, price, payment terms, and expiration or scheduling conditions. Identify uncertainty that may require an approved change order. Avoid implying that a visual inspection reveals hidden decay or guarantees a particular result."
+    },
+    {
+      "heading": "Compare Estimate To Actual",
+      "content": "After completion, record crew time, equipment use, disposal charges, and changes. Compare these with the original estimate and note why differences occurred. Use the results to update future production assumptions; do not make a crew rush or skip a safety step to meet an estimate."
+    },
+    {
+      "heading": "Field Exercise",
+      "content": "Estimate a sample job using $600 labor, $200 equipment, and $200 disposal and allocated overhead. Apply a 25 percent markup, then calculate the resulting gross margin and identify one excluded risk."
+    },
+    {
+      "heading": "Knowledge Check",
+      "content": "Complete the 10-question assessment and review any missed answers with the instructor."
+    }
+  ],
+  "equipment": [
+    "Chapter guide and knowledge check",
+    "Checklist and sample job information",
+    "Paper or digital planning worksheet"
+  ],
+  "instructor_demonstration": [
+    "Explain estimates are decisions using a fictional tree service.",
+    "Work through the field exercise: Estimate a sample job using $600 labor, $200 equipment, and $200 disposal and allocated overhead. Apply a 25 percent markup, then calculate the resulting gross margin and identify one excluded risk.",
+    "Review answers and discuss when to seek qualified local advice."
+  ],
+  "student_activities": [
+    "Estimate a sample job using $600 labor, $200 equipment, and $200 disposal and allocated overhead. Apply a 25 percent markup, then calculate the resulting gross margin and identify one excluded risk.",
+    "Complete the checklist and knowledge check.",
+    "Identify one action to apply and one question for a qualified professional."
+  ],
+  "evaluation": {
+    "type": "Knowledge and practical exercise assessment",
+    "passing_requirements": [
+      "Answer at least 7 of 10 knowledge questions correctly.",
+      "Complete the field exercise and explain the decisions made.",
+      "Correct missed concepts with instructor guidance."
+    ]
+  },
+  "safety_note": "Use fictional records for exercises. Follow applicable safety requirements and verify licensing, insurance, employment, and tax rules locally with qualified professionals. No classroom exercise authorizes hazardous tree work.",
+  "previous_lesson": "02-sales",
+  "next_lesson": "04-marketing"
+}

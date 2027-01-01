@@ -1,0 +1,83 @@
+{
+  "id": "07",
+  "course": "Cutting & Saw Operations",
+  "title": "Hazard Recognition",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Cutting & Saw Operations",
+  "order": 7,
+  "description": "Conservative instruction in site, tree, weather, equipment, people, and human-factor hazards with reassessment, emphasizing hazard awareness, qualified supervision, and safe learning boundaries.",
+  "objectives": [
+    "Explain key principles related to site, tree, weather, equipment, people, and human-factor hazards with reassessment",
+    "Identify relevant hazards and uncertainty",
+    "State appropriate stop-work and escalation responses",
+    "Complete the ground-level learning activity safely"
+  ],
+  "sections": [
+    {
+      "heading": "Continuous Awareness",
+      "content": "Hazard recognition is ongoing. Weather, equipment, fatigue, new information, and work progress can change risk. Notice concerns, communicate them, and stop if risk is uncontrolled. A checklist helps but cannot replace observation."
+    },
+    {
+      "heading": "Site Hazards",
+      "content": "Look for traffic, pedestrians, buildings, fences, slopes, water, unstable footing, restricted access, and poor visibility. Treat overhead lines as a serious hazard; use required utility procedures and qualified personnel. Never approach or work near a line without required authorization and assessment."
+    },
+    {
+      "heading": "Tree and Wood Hazards",
+      "content": "From a safe position, note hanging limbs, cracks, cavities, decay, unstable roots, lean, entanglement, and suspended material. These signs do not reveal exactly how a tree may fail. Keep clear and refer assessment to a qualified person."
+    },
+    {
+      "heading": "Weather and Environment",
+      "content": "Wind, rain, heat, cold, lightning, darkness, and changing ground conditions can affect visibility, footing, equipment, and movement. Follow site limits and stop-work rules. Do not continue merely because a task is nearly complete."
+    },
+    {
+      "heading": "People and Equipment",
+      "content": "Account for operators, climbers, ground workers, the public, and other crews. Prevent conflicting operations, communicate clearly, and check equipment condition and compatibility. An intact-looking tool can still be unsuitable for the task."
+    },
+    {
+      "heading": "Human Factors",
+      "content": "Fatigue, stress, distraction, illness, pressure, and unclear roles increase error risk. Check in, speak up early, take breaks, and request help. No production target overrides a stop-work decision."
+    },
+    {
+      "heading": "Controls and Review",
+      "content": "Identify who may be exposed, how exposure will be prevented or reduced, and who verifies each control. Reassess when tree, weather, site, crew, or task changes. Withdraw if hazards exceed crew competence."
+    },
+    {
+      "heading": "Field Practice",
+      "content": "Review a safe site sketch or instructor scenario. List hazards, affected people, controls, and uncertainties. Practice reporting a concern and calling stop; do not enter a hazard area or operate a saw."
+    }
+  ],
+  "equipment": [
+    "Instructor-prepared diagrams or photographs",
+    "Ground-level samples where appropriate",
+    "Applicable operator manual where appropriate",
+    "Hazard and communication checklist",
+    "Task-appropriate PPE for any separately approved demonstration"
+  ],
+  "instructor_demonstration": [
+    "Review lesson objective and work limits",
+    "Explain hazards and stop-work expectations",
+    "Model the ground-level exercise",
+    "Use only approved, inspected materials and equipment",
+    "Correct misunderstandings before practical progression"
+  ],
+  "student_activities": [
+    "Participate in instructor-led discussion",
+    "Complete the chapter field exercise at ground level",
+    "Identify uncertainties and communicate stop-work conditions",
+    "Complete the chapter knowledge check"
+  ],
+  "evaluation": {
+    "type": "Knowledge check and instructor-observed ground-level exercise",
+    "passing_requirements": [
+      "Explains the lesson’s core concepts",
+      "Identifies relevant hazards and uncertainty",
+      "States an appropriate stop-work response",
+      "Completes the exercise without unsafe action",
+      "Understands that this lesson does not authorize unsupervised cutting"
+    ]
+  },
+  "safety_note": "No student may perform live cutting, climbing, felling, or load handling as part of this lesson unless separately trained and specifically authorized under qualified direct supervision, a suitable site plan, appropriate PPE, inspected equipment, and an established emergency response plan. Follow manufacturer instructions and stop whenever conditions are uncertain.",
+  "previous_lesson": "06-piece-control",
+  "next_lesson": "08-advanced-cutting"
+}

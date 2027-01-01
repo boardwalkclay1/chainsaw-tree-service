@@ -1,0 +1,43 @@
+========================================================
+ADVANCED SYSTEMS CHECKLIST
+========================================================
+
+[ ] Identify the purpose of each component.
+
+[ ] Trace all load paths and shared failure points.
+
+[ ] Review each transition and the matching rescue plan.
+
+[ ] Assess site, tree, weather, and electrical hazards.
+
+[ ] Inspect all equipment and verify compatibility.
+
+[ ] Confirm continuous appropriate life-support attachment.
+
+[ ] Confirm communication, stop-work signal, and rescue plan.
+
+[ ] Obtain qualified instructor approval before elevated work.
+
+========================================================
+FIELD EXERCISE
+========================================================
+
+Objective:
+
+Apply the chapter concepts without leaving the
+ground.
+
+Exercise:
+
+Use a ground-level system diagram to identify two
+load paths and any shared anchor or edge. Explain
+whether the paths are truly independent and propose
+a safer plan for instructor review.
+
+Discuss findings with the instructor. Do not load a
+practice setup or climb without verification and
+direct supervision.
+
+========================================================
+END OF CHECKLIST
+========================================================

@@ -1,0 +1,70 @@
+========================================================
+CHAPTER 3
+RUNNING BOWLINE
+========================================================
+
+OVERVIEW
+========================================================
+
+A running bowline is a bowline-based loop that can travel around an object. Its movement differs from a fixed loop.
+
+WHY IT MATTERS
+========================================================
+
+Understanding this topic supports sound rope-system decisions and clear communication. A knot is not an isolated object: rope construction, condition, connection, loading, environment, task, and user all affect whether a configuration is appropriate. Recognition and inspection help identify uncertainty, but do not replace qualified review.
+
+WHEN TO APPLY THE KNOWLEDGE
+========================================================
+
+Learn this material before practicing running bowline, when inspecting a rope system, and whenever the task or equipment changes. Practice only on unloaded rope at ground level. Any actual climbing, life-support, or live-rigging use requires qualified instructor verification of the full system and applicable manufacturer guidance.
+
+HOW IT WORKS / COMPONENTS
+========================================================
+
+Assess object, contact surface, loop movement, loading direction, finish, abrasion, and retrieval. Do not assume friction makes a setup secure. Trace the standing part, fixed knot structure, tail, finish, and moving loop on unloaded rope. Identify each rope segment by name and follow its path from one end to the other. Dress the structure as taught, without unwanted twists, crossings, loose sections, or hidden parts. Exact construction, finish, hitch cord, and host rope must match an approved reference; never guess a wrap count or modify a configuration independently.
+
+INSPECTION
+========================================================
+
+Inspect before loading, after disturbance, and whenever conditions change. Follow manufacturer and employer procedure. Check rope and cord for cuts, abrasion, glazing, contamination, deformation, and identification; check knot path, dressing, crossings, tails, finish, connectors, contact points, and compatibility. A second competent check is required where site procedure calls for it. Remove questionable equipment from use for qualified evaluation.
+
+COMMON MISTAKES
+========================================================
+
+Common errors include confusing rope ends, copying a knot silhouette without tracing the path, poor dressing, a short or unsecured tail, omitted approved finish, unsuitable rope combinations, and assuming a knot is appropriate because it held once. Do not test a questionable setup on a person, conceal damage, or replace formal inspection with a casual tug.
+
+FIELD APPLICATIONS
+========================================================
+
+Start with the task and intended load path. Confirm the approved system, equipment, attachment, loading direction, clearances, contact surfaces, crew roles, communication, exclusion zone, and emergency plan. Use closed-loop communication so the crew confirms the same instructions. If the task, load, or conditions change, stop and reassess before continuing.
+
+KEY TAKEAWAYS
+========================================================
+
+Know the purpose and limits of the configuration. Identify components and trace every strand. Use the approved finish and compatible equipment. Inspect before use and after disturbance. Stop for damage, unexpected movement, unclear instructions, or doubt. A lesson or quiz does not authorize field use.
+
+FIELD EXERCISE
+========================================================
+
+Trace the standing part, fixed knot structure, tail, finish, and moving loop on unloaded rope.
+
+1. Lay out clean practice rope.
+
+2. Identify the assigned components and explain the intended application.
+
+3. Tie only the instructor-approved practice example, unloaded and at ground level.
+
+4. Have a partner trace the rope path and inspect the finish and condition.
+
+5. Describe one error that requires stopping and asking for help.
+
+6. Do not load the exercise or use it for life support or rigging.
+
+CHAPTER COMPLETION
+========================================================
+
+The student should explain the topic, recognize common errors, and complete the ground-level exercise. The instructor decides whether more practice is needed before progression.
+
+========================================================
+END OF CHAPTER 3
+========================================================

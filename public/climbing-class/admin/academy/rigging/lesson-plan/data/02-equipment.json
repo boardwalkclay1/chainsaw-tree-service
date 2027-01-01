@@ -1,0 +1,85 @@
+{
+  "id": "02",
+  "course": "Rigging Academy",
+  "title": "Equipment",
+  "instructor": "Clayvonte Broach",
+  "academy": "Chainsaw Clay Climbing Academy",
+  "category": "Rigging Equipment",
+  "order": 2,
+  "description": "Instruction in equipment, including system awareness, equipment limitations, hazard recognition, and conservative supervised practice.",
+  "objectives": [
+    "Explain equipment in a rigging system",
+    "Identify relevant hazards and changing conditions",
+    "Recognize equipment compatibility and manufacturer guidance needs",
+    "Describe safe communication and stop-work expectations",
+    "Complete the chapter ground-level exercise under instructor direction"
+  ],
+  "sections": [
+    {
+      "heading": "Equipment Has Specific Roles",
+      "content": "Rigging equipment is selected as a system, not as a collection of familiar-looking parts. A rope, sling, connector, block, and lowering device each have a particular purpose and limitations. A component marked or marketed for climbing is not automatically suitable for rigging, and one rigging component cannot be assumed compatible with another. Read the manufacturer’s instructions, identify intended use, and verify that the complete setup follows those instructions."
+    },
+    {
+      "heading": "Rigging Lines",
+      "content": "Rigging lines are selected for the intended operation, handling needs, environment, and compatibility with other components. Inspect the entire accessible length for cuts, abrasion, glazing, flattening, contamination, damaged terminations, and other changes. Knots and terminations alter how a rope behaves and may affect its strength. Do not use a line with unknown history or questionable condition. Keep lines clean and stored as directed by the manufacturer."
+    },
+    {
+      "heading": "Slings And Connectors",
+      "content": "Slings, shackles, and connectors must be suitable for the application, correctly attached, and loaded in an approved orientation. Check for wear, deformation, cracks, corrosion, damaged stitching, and incomplete closure. Avoid side loading or cross loading connectors unless the manufacturer explicitly allows the configuration. Gate closure is not proof of correct loading. Keep connectors aligned, secured against unintended movement, and protected from sharp edges."
+    },
+    {
+      "heading": "Blocks And Redirects",
+      "content": "A block or redirect changes the line’s direction and can concentrate force at the attachment. Inspect the body, side plates, sheave, axle, attachment point, and any locking feature according to manufacturer guidance. Check that the rope fits the device and runs freely without pinching or contacting an edge. A redirect is not a harmless pulley: its placement and angle affect both the device and supporting tree. The support must be assessed for the resulting load."
+    },
+    {
+      "heading": "Lowering Devices",
+      "content": "Lowering devices help manage rope friction and movement. Select a device designed for the rope and operation, mount it as instructed, and protect the supporting surface from damage where required. Friction, wraps, rope diameter, line condition, and operator technique all influence control and heat. A device does not make an unsuitable anchor safe, guarantee a particular force, or replace a capable operator. Never exceed a manufacturer limit or use an improvised attachment."
+    },
+    {
+      "heading": "Markings And Working Load Limit",
+      "content": "Use the working load limit (WLL) and application information supplied by the manufacturer for the exact item and configuration. Do not treat breaking strength as an allowable working load, combine labels from different components into a guessed system rating, or assume a rating remains valid after alteration or damage. If markings are unreadable or the instructions are unavailable, remove the item from the proposed system until its identity and suitability are established."
+    },
+    {
+      "heading": "Inspection And Retirement",
+      "content": "Inspect before use, during work when conditions warrant, and after an event that could have damaged equipment. Look and feel for defects without dismantling equipment beyond allowed inspection. Quarantine suspect items so they cannot return to service by mistake. Follow the manufacturer’s retirement criteria and have competent personnel evaluate uncertain gear. A clean appearance does not prove serviceability; history, exposure, age guidance, and prior loading may matter."
+    },
+    {
+      "heading": "Storage And Compatibility",
+      "content": "Store gear in a clean, dry, protected location and separate it from chemicals, heat, sharp tools, and damaging sunlight as directed. Label and manage equipment so its history is known. Check that rope diameter and construction are approved for the device, attachment methods fit, and components do not create sharp bends or abrasion points. If the manufacturer’s guidance is unclear, stop and obtain clarification rather than testing a questionable system under load."
+    }
+  ],
+  "equipment": [
+    "Chapter reference material and diagrams",
+    "Ground-level unloaded training rope or mock-up as appropriate",
+    "Manufacturer instructions for any demonstrated equipment",
+    "Personal protective equipment appropriate to the training site",
+    "Site-specific emergency communication information"
+  ],
+  "instructor_demonstration": [
+    "Review the chapter objective and work-area hazards",
+    "Explain the complete load path relevant to this lesson",
+    "Demonstrate an unloaded ground-level example using approved equipment",
+    "Identify common errors and safe stop conditions",
+    "Model crew briefing and closed-loop communication"
+  ],
+  "student_activities": [
+    "Participate in an instructor-led discussion",
+    "Trace or diagram the relevant load path",
+    "Identify hazards and state a stop-work response",
+    "Complete a chapter checklist and short field exercise",
+    "Explain any unresolved question before proceeding"
+  ],
+  "evaluation": {
+    "type": "Knowledge and ground-level instructor assessment",
+    "passing_requirements": [
+      "Explains the chapter’s core rigging concepts",
+      "Identifies key hazards and safe stop conditions",
+      "Uses manufacturer guidance rather than inventing equipment limits",
+      "Completes the chapter ground-level activity under instructor direction",
+      "Communicates uncertainty and follows instructor safety directions"
+    ]
+  },
+  "safety_note": "All practical activities are ground-level and unloaded unless a qualified instructor specifically approves a suitable controlled exercise. This lesson does not establish equipment ratings or tree-anchor capacity. Follow manufacturer WLL and instructions, maintain appropriate independent climbing life support, keep people clear of loads and line-of-fire hazards, and follow the site-specific emergency plan.",
+  "previous_lesson": "01-rigging-fundamentals",
+  "next_lesson": "03-lowering-systems"
+}
